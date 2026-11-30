@@ -1,9 +1,9 @@
 {
   "dictionary_hash": "6c4e4587cd47bc3a80a4fdde996b073fd5e6b466a18d59403a57e15d0c24dcc2",
-  "feed_hash": "0299523b71f758a179825e17564eb93371f5ec833a0dc9d512abfbdf95191163",
+  "feed_hash": "8e21946b27f676438f153bf0bf90a62de009ecc693ca8837b7399c6442dbcf59",
   "overrides_hash": "0d992d4d01497343ff80456d76e7a37a4eae2ae39f3d5e0c0d1b087dbf3d59b3",
-  "output_hash": "8f9115ebb58672a122d9321cd22466be0a5e33a9ac4842b1f6be3b86f4cd1769",
-  "last_release": "2026-11-23",
+  "output_hash": "ca578d89d0180919ecb899a0642ef3fc17fefc14d161ab519da810b34be5a918",
+  "last_release": "2026-11-30",
   "entries": 887,
-  "revision": "2026-11-23"
+  "revision": "2026-11-30"
 }
