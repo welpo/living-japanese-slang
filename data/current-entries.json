@@ -18724,7 +18724,55 @@
     "raw_hash": "3aec3199daee25342a472de3db2ee573ccdce093f69edff8e971e1b0fae9b509"
   },
   {
-    "id": "capsule-0374-7bc0b83921",
+    "id": "capsule-0374-6437827904",
+    "expression": "~ザウルス",
+    "reading": "",
+    "types": [
+      {
+        "number": null,
+        "value": "Ending"
+      }
+    ],
+    "meanings": [
+      {
+        "number": null,
+        "value": "A sentence-final ending which can function as any form of ~ます or ~です that adds a light, silly feeling"
+      }
+    ],
+    "examples": [
+      {
+        "number": null,
+        "value": "「残業ザウルス？」「そうだよ。悲しザウルス。」(“Are you working late-a-saurus?” “Yeah… I’m sad-a-saurus.”)"
+      }
+    ],
+    "notes": [],
+    "field_sequence": [
+      {
+        "kind": "type",
+        "number": null,
+        "value": "Ending"
+      },
+      {
+        "kind": "meaning",
+        "number": null,
+        "value": "A sentence-final ending which can function as any form of ~ます or ~です that adds a light, silly feeling"
+      },
+      {
+        "kind": "example",
+        "number": null,
+        "value": "「残業ザウルス？」「そうだよ。悲しザウルス。」(“Are you working late-a-saurus?” “Yeah… I’m sad-a-saurus.”)"
+      }
+    ],
+    "source": {
+      "url": "https://wesleycrobertson.wordpress.com/2026/12/08/explaining-the-2026-gyaru-words-of-the-year-list/#Zaurus",
+      "post_id": 26724,
+      "fragment": "Zaurus"
+    },
+    "raw_source_url": "https://wesleycrobertson.wordpress.com/?p=26724#Zaurus",
+    "raw_hash": "35056b33b85613336bf8949f4d76a5fc97ae62321400428d63967fffd71c90b8"
+  },
+  {
+    "id": "capsule-0375-7bc0b83921",
     "expression": "座席ガチャ",
     "reading": "ざせきがちゃ",
     "types": [
@@ -18772,7 +18820,7 @@
     "raw_hash": "002a316703c0320090ef695fd7e428beb4d8ce87da1baa2e5c7f5e248d1ddc75"
   },
   {
-    "id": "capsule-0375-8c4f8b24e0",
+    "id": "capsule-0376-8c4f8b24e0",
     "expression": "ざっくばらん",
     "reading": "",
     "types": [
@@ -18820,7 +18868,7 @@
     "raw_hash": "61932a166555b626e1e6a117c485453984ca109be0f2d9e470737ccf1b53e84a"
   },
   {
-    "id": "capsule-0376-a4cdc2358c",
+    "id": "capsule-0377-a4cdc2358c",
     "expression": "ざまあ系",
     "reading": "ざまあけい",
     "types": [
@@ -18868,7 +18916,7 @@
     "raw_hash": "10a24d114c0d8b35f488540c2536027ccc455423b9a5ac7d2f143ca9e1d03b23"
   },
   {
-    "id": "capsule-0377-62d46e75f1",
+    "id": "capsule-0378-62d46e75f1",
     "expression": "残当",
     "reading": "ざんとう",
     "types": [
@@ -18916,7 +18964,7 @@
     "raw_hash": "b495024363c0e5f5d064b594d33a6097e3e141a4401349f86fb8a86f2bc0bd50"
   },
   {
-    "id": "capsule-0378-007998e990",
+    "id": "capsule-0379-007998e990",
     "expression": "[X]しか勝たん",
     "reading": "しかかたん",
     "types": [
@@ -18964,7 +19012,7 @@
     "raw_hash": "f3fac2753ee7910d69fca3d61e39ab002831d0f63071382dc9cbd3c255a8a74f"
   },
   {
-    "id": "capsule-0379-5eb91198de",
+    "id": "capsule-0380-5eb91198de",
     "expression": "シコい",
     "reading": "",
     "types": [
@@ -19066,7 +19114,7 @@
     "raw_hash": "f2ccfc63253aaf431afd5bc2db4e345105c8c71d25bf6ffee3648428a4739e67"
   },
   {
-    "id": "capsule-0380-3901a56bf6",
+    "id": "capsule-0381-3901a56bf6",
     "expression": "しごでき",
     "reading": "",
     "types": [
@@ -19114,7 +19162,7 @@
     "raw_hash": "8f50bc9ef270cd885bdda2b5467d0a2b30ba843c6ba3da8f96e2affc88b8189b"
   },
   {
-    "id": "capsule-0381-abca9d929c",
+    "id": "capsule-0382-abca9d929c",
     "expression": "私信",
     "reading": "ししん",
     "types": [
@@ -19162,7 +19210,7 @@
     "raw_hash": "06c5184b0ab1d6da89409fb9e9b497542a357040794bfc3de94652e00a4fa5a9"
   },
   {
-    "id": "capsule-0382-de512bb537",
+    "id": "capsule-0383-de512bb537",
     "expression": "自然界隈",
     "reading": "しぜんかいわい",
     "types": [
@@ -19210,7 +19258,7 @@
     "raw_hash": "bc2865a18e79fd8ac7bf310d5d3629a93b1b8121f5c498215df570eced57d00b"
   },
   {
-    "id": "capsule-0383-abb0c7057b",
+    "id": "capsule-0384-abb0c7057b",
     "expression": "死体蹴り",
     "reading": "したいけり",
     "types": [
@@ -19294,7 +19342,7 @@
     "raw_hash": "a37b212d7f31855a6a6cd7af5a56e81873607287432be6bce67c2aae8e8ef891"
   },
   {
-    "id": "capsule-0384-12adadb069",
+    "id": "capsule-0385-12adadb069",
     "expression": "[VERB]したいだけの人生だった",
     "reading": "したいたけのじんせいだった",
     "types": [
@@ -19342,7 +19390,7 @@
     "raw_hash": "b646484d4ed3a3972890fe9fce6c5e5ee55672a317ac9541fd26544f6b28b6e4"
   },
   {
-    "id": "capsule-0385-4f182d803d",
+    "id": "capsule-0386-4f182d803d",
     "expression": "[VERB]していくスタイル",
     "reading": "",
     "types": [
@@ -19390,7 +19438,7 @@
     "raw_hash": "6194a2cb6bc72d63092b13ed7306e8d6db307f44354ad01fa26bcdf92468c0f6"
   },
   {
-    "id": "capsule-0386-6a67986540",
+    "id": "capsule-0387-6a67986540",
     "expression": "死ぬ前に見る夢？",
     "reading": "しぬまえにみるゆめ？",
     "types": [
@@ -19438,7 +19486,7 @@
     "raw_hash": "3370cbc976ca5b5bd7cbf8fd936c2f8f8f947eeacb9b8dbd1d5e22a13e6b78a4"
   },
   {
-    "id": "capsule-0387-433da72c7b",
+    "id": "capsule-0388-433da72c7b",
     "expression": "支部",
     "reading": "しぶ",
     "types": [
@@ -19486,7 +19534,7 @@
     "raw_hash": "b66b5bda40d424ded40102e37915d8840ceb897f9dcea4f879d7d607e97c8a86"
   },
   {
-    "id": "capsule-0388-4ce9d3f489",
+    "id": "capsule-0389-4ce9d3f489",
     "expression": "死にゲー",
     "reading": "しにげー",
     "types": [
@@ -19534,7 +19582,7 @@
     "raw_hash": "763cdaadc129c6291b4bf42870b21d183a1b8bda9f260d2b3be601cbb66315d0"
   },
   {
-    "id": "capsule-0389-83162f607a",
+    "id": "capsule-0390-83162f607a",
     "expression": "しまパト",
     "reading": "",
     "types": [
@@ -19582,7 +19630,7 @@
     "raw_hash": "f731d64e1bc74616e16d6acb4568aa5ff1e9c97252f06670763bfb73b84d9f26"
   },
   {
-    "id": "capsule-0390-6485c56d67",
+    "id": "capsule-0391-6485c56d67",
     "expression": "シミラールック",
     "reading": "",
     "types": [
@@ -19630,7 +19678,7 @@
     "raw_hash": "725d8299b7ca879a3d753297931e20192ae7e474f04b4172dd8e2426d273f958"
   },
   {
-    "id": "capsule-0391-c9f1380132",
+    "id": "capsule-0392-c9f1380132",
     "expression": "写真へたくそ選手権",
     "reading": "しゃしんへたくそせんしゅけん",
     "types": [
@@ -19678,7 +19726,7 @@
     "raw_hash": "f310fa9efb806a85b1f1ac841df45d44f2f68da8f7c54df986d647ceada366d4"
   },
   {
-    "id": "capsule-0392-72ffa183a3",
+    "id": "capsule-0393-72ffa183a3",
     "expression": "シャバい",
     "reading": "",
     "types": [
@@ -19726,7 +19774,7 @@
     "raw_hash": "d35dda8c15d4485ddc49a6f5486d81fc27ceb59c10e890524d1f3d2e8c4ef2ea"
   },
   {
-    "id": "capsule-0393-b0b71e238d",
+    "id": "capsule-0394-b0b71e238d",
     "expression": "社不",
     "reading": "しゃふ",
     "types": [
@@ -19774,7 +19822,7 @@
     "raw_hash": "69bf99d8f504357b8778749924b8bf62abc73f9845bdbb757bbd8780bf24753f"
   },
   {
-    "id": "capsule-0394-9d6a4902e4",
+    "id": "capsule-0395-9d6a4902e4",
     "expression": "シャフ度",
     "reading": "しゃふど",
     "types": [
@@ -19822,7 +19870,7 @@
     "raw_hash": "2da0fb2484964ddd30a7ad5b0009018ec2292b5ede03866a10f9d2e9acee0b41"
   },
   {
-    "id": "capsule-0395-ea9cc57005",
+    "id": "capsule-0396-ea9cc57005",
     "expression": "シャボン玉映え",
     "reading": "しゃぼんだめばえ",
     "types": [
@@ -19870,7 +19918,7 @@
     "raw_hash": "3a5ccd383edae84a45bad81f251e9ad032d888ab0ff421c7d19f869d18108240"
   },
   {
-    "id": "capsule-0396-b2d26f972b",
+    "id": "capsule-0397-b2d26f972b",
     "expression": "集団幻覚",
     "reading": "しゅうだんげんかく",
     "types": [
@@ -19918,7 +19966,7 @@
     "raw_hash": "7a714ace79298962cc5d7f4f5c9d9be84c0d682bf298e58ade24342e0349651c"
   },
   {
-    "id": "capsule-0397-1a4f00ddca",
+    "id": "capsule-0398-1a4f00ddca",
     "expression": "シュバる",
     "reading": "",
     "types": [
@@ -19966,7 +20014,7 @@
     "raw_hash": "48a8964b860fcdbaa2b73785a0af89702c2eedba5130457429a865134a079e55"
   },
   {
-    "id": "capsule-0398-00d25a42c4",
+    "id": "capsule-0399-00d25a42c4",
     "expression": "正直ベース",
     "reading": "しょうじきベース",
     "types": [
@@ -20014,7 +20062,7 @@
     "raw_hash": "4633b6915cd99d548cdce9ab4e45ba6bc306a37a5f4972b134d2e35411ee2a36"
   },
   {
-    "id": "capsule-0399-14df28a96c",
+    "id": "capsule-0400-14df28a96c",
     "expression": "知らんけど",
     "reading": "しらんけど",
     "types": [
@@ -20062,7 +20110,7 @@
     "raw_hash": "c954a479534b3189aa769691b66c3fb7e7fabea52725728e65d1e134dc180b98"
   },
   {
-    "id": "capsule-0400-a421a168a2",
+    "id": "capsule-0401-a421a168a2",
     "expression": "シル活",
     "reading": "しるかつ",
     "types": [
@@ -20137,7 +20185,7 @@
     "raw_hash": "ceaa7ff28d61305c9195a9f115b42c84bcfc5768c753c01647e75cc8bb8cb0fa"
   },
   {
-    "id": "capsule-0401-676d92ef88",
+    "id": "capsule-0402-676d92ef88",
     "expression": "白って２００色あんねん",
     "reading": "しろってにひゃくいろあんねん",
     "types": [
@@ -20185,7 +20233,7 @@
     "raw_hash": "993c7069ea8959d5078ae1c7ee3f7b134acdd2c02ff4625a4f9dcde067d0a35d"
   },
   {
-    "id": "capsule-0402-e1f5f975dd",
+    "id": "capsule-0403-e1f5f975dd",
     "expression": "シワシワネーム",
     "reading": "",
     "types": [
@@ -20233,7 +20281,7 @@
     "raw_hash": "adbe88c94d7d93e0db2a50b5060336302a3903c40a22815bef5901d36cec42d5"
   },
   {
-    "id": "capsule-0403-d1a0612c4b",
+    "id": "capsule-0404-d1a0612c4b",
     "expression": "しんどw/しんどい",
     "reading": "",
     "types": [
@@ -20281,7 +20329,7 @@
     "raw_hash": "8a2acc346299d5aa10ae95b66e0945c50c87dca9ae05f7ce9582d28c91ee0542"
   },
   {
-    "id": "capsule-0404-d9b4fe1861",
+    "id": "capsule-0405-d9b4fe1861",
     "expression": "シンデレラフィット",
     "reading": "",
     "types": [
@@ -20329,7 +20377,7 @@
     "raw_hash": "78d3b4997903aaf0ca23388b9c78bc12bbd2d3ff44dde8a04bd0413cba3363ed"
   },
   {
-    "id": "capsule-0405-0eb43b2dc2",
+    "id": "capsule-0406-0eb43b2dc2",
     "expression": "ジオブロ",
     "reading": "",
     "types": [
@@ -20377,7 +20425,7 @@
     "raw_hash": "fdbca35371f5fb7e04e455c8f5532d644e717526c168d85388beb299842f7d64"
   },
   {
-    "id": "capsule-0406-deda8a6cf5",
+    "id": "capsule-0407-deda8a6cf5",
     "expression": "自己投影",
     "reading": "じことうえい",
     "types": [
@@ -20425,7 +20473,7 @@
     "raw_hash": "0055899615a50408db29c18e07512a4a96d92b25612e605555b3bdec9c743954"
   },
   {
-    "id": "capsule-0407-2d9cb20df3",
+    "id": "capsule-0408-2d9cb20df3",
     "expression": "事後界隈",
     "reading": "じごかいわい",
     "types": [
@@ -20473,7 +20521,7 @@
     "raw_hash": "bbc37001aa561f80c37d4d501d88e637a15388aa0e983655c40a0e6155427fa8"
   },
   {
-    "id": "capsule-0408-f9ebeba40e",
+    "id": "capsule-0409-f9ebeba40e",
     "expression": "事後ラー",
     "reading": "じごらー",
     "types": [
@@ -20521,7 +20569,7 @@
     "raw_hash": "f299c5e256355a419c0214cfd10b93aac10f63e77d83782da1c02dab68da9c85"
   },
   {
-    "id": "capsule-0409-b4ae4eecb4",
+    "id": "capsule-0410-b4ae4eecb4",
     "expression": "自サバ女",
     "reading": "じさばじょ",
     "types": [
@@ -20569,7 +20617,7 @@
     "raw_hash": "ffcdce478fa6d8f8f592ffe7ceb0e3c1a5122cf76e2a358e227b2550224380f3"
   },
   {
-    "id": "capsule-0410-2bcfdd87cb",
+    "id": "capsule-0411-2bcfdd87cb",
     "expression": "時代イン",
     "reading": "じだいいん",
     "types": [
@@ -20617,7 +20665,7 @@
     "raw_hash": "d2a1769d6efc0fef80637adf53d551cf430df0bea6e4511e2c2ffe10c9bddf45"
   },
   {
-    "id": "capsule-0411-d7954dcc50",
+    "id": "capsule-0412-d7954dcc50",
     "expression": "自認[NAME]",
     "reading": "じにん",
     "types": [
@@ -20665,7 +20713,7 @@
     "raw_hash": "25d72e60c58a0b397dc696a852b5dade51105db0fb2fc2efae523d413e4f6966"
   },
   {
-    "id": "capsule-0412-10dffbda5f",
+    "id": "capsule-0413-10dffbda5f",
     "expression": "自発光メーク",
     "reading": "じはっこうめーく",
     "types": [
@@ -20703,7 +20751,7 @@
     "raw_hash": "74a1efbec93ad80b3b698d743e1e8103d98fc4f0b75b6076f4d1ea24dce50c8d"
   },
   {
-    "id": "capsule-0413-7579055454",
+    "id": "capsule-0414-7579055454",
     "expression": "ジバ",
     "reading": "",
     "types": [
@@ -20769,7 +20817,7 @@
     "raw_hash": "d4ffb6206673e785af1c06aa3ae3b1e4341a04a0ce1185f03e4f91bde0fb61ec"
   },
   {
-    "id": "capsule-0414-c56a2a4775",
+    "id": "capsule-0415-c56a2a4775",
     "expression": "自引く",
     "reading": "じびき",
     "types": [
@@ -20817,7 +20865,7 @@
     "raw_hash": "bee77cd4642e6b8e2080bf1e683bffcc7a26c449bff814bc4020c76d3a62e705"
   },
   {
-    "id": "capsule-0415-6ccca25e54",
+    "id": "capsule-0416-6ccca25e54",
     "expression": "ジャスト回避",
     "reading": "じゃすとかいひ",
     "types": [
@@ -20865,7 +20913,7 @@
     "raw_hash": "b9b512bfa71c6772d0aebd047323fccf3e78b549e42d553e36366bb71c7624c8"
   },
   {
-    "id": "capsule-0416-80d8122fd0",
+    "id": "capsule-0417-80d8122fd0",
     "expression": "じゃないほう",
     "reading": "",
     "types": [
@@ -20913,103 +20961,7 @@
     "raw_hash": "619a0d82b1a06dbef7b6559243f1ad48c38a70e518e2f72e62e488217096aa8a"
   },
   {
-    "id": "capsule-0417-2968fe802c",
-    "expression": "情弱",
-    "reading": "じょうじゃく",
-    "types": [
-      {
-        "number": null,
-        "value": "Noun"
-      }
-    ],
-    "meanings": [
-      {
-        "number": null,
-        "value": "Bad at using the internet to find information, easily deceived by false information online, or just unaware of recent information"
-      }
-    ],
-    "examples": [
-      {
-        "number": null,
-        "value": "Twitterでデマに釣られる情弱多過ぎ。(There are far too many people on Twitter who fall for blatant misinformation.)"
-      }
-    ],
-    "notes": [],
-    "field_sequence": [
-      {
-        "kind": "type",
-        "number": null,
-        "value": "Noun"
-      },
-      {
-        "kind": "meaning",
-        "number": null,
-        "value": "Bad at using the internet to find information, easily deceived by false information online, or just unaware of recent information"
-      },
-      {
-        "kind": "example",
-        "number": null,
-        "value": "Twitterでデマに釣られる情弱多過ぎ。(There are far too many people on Twitter who fall for blatant misinformation.)"
-      }
-    ],
-    "source": {
-      "url": "https://wesleycrobertson.wordpress.com/2021/10/30/japanese-slang-review-october-2021/#Jo",
-      "post_id": 2056,
-      "fragment": "Jo"
-    },
-    "raw_source_url": "https://wesleycrobertson.wordpress.com/2021/10/30/japanese-slang-review-october-2021/#Jo",
-    "raw_hash": "991ec075611022324ad17faf46dec6eb23fa4b34b74019bc29b5feb0312c93ba"
-  },
-  {
-    "id": "capsule-0418-c4738f5421",
-    "expression": "状態いいね",
-    "reading": "じょうたいいいね",
-    "types": [
-      {
-        "number": null,
-        "value": "Phrase"
-      }
-    ],
-    "meanings": [
-      {
-        "number": null,
-        "value": "A trend on TikTok, used to mean that someone is attractive"
-      }
-    ],
-    "examples": [
-      {
-        "number": null,
-        "value": "彼は最近状態いいね。(He’s looking good recently.)"
-      }
-    ],
-    "notes": [],
-    "field_sequence": [
-      {
-        "kind": "type",
-        "number": null,
-        "value": "Phrase"
-      },
-      {
-        "kind": "meaning",
-        "number": null,
-        "value": "A trend on TikTok, used to mean that someone is attractive"
-      },
-      {
-        "kind": "example",
-        "number": null,
-        "value": "彼は最近状態いいね。(He’s looking good recently.)"
-      }
-    ],
-    "source": {
-      "url": "https://wesleycrobertson.wordpress.com/2022/02/28/japanese-slang-review-february-2022/#iine",
-      "post_id": 3014,
-      "fragment": "iine"
-    },
-    "raw_source_url": "https://wesleycrobertson.wordpress.com/2022/02/28/japanese-slang-review-february-2022/#iine",
-    "raw_hash": "a82d5dff2aa813a9d40711f093dee1b23dd73e6ceef4f18d45846a91222dd200"
-  },
-  {
-    "id": "capsule-0419-381784bf64",
+    "id": "capsule-0418-381784bf64",
     "expression": "情緒ジェットコースター",
     "reading": "じょうちょじぇっとこーすたー",
     "types": [
@@ -21057,7 +21009,151 @@
     "raw_hash": "47859a09140395d9e973d42b9e7d9319b78cb795eb8849db0f2e2e665630c430"
   },
   {
-    "id": "capsule-0420-7dd1304bd1",
+    "id": "capsule-0419-2968fe802c",
+    "expression": "情弱",
+    "reading": "じょうじゃく",
+    "types": [
+      {
+        "number": null,
+        "value": "Noun"
+      }
+    ],
+    "meanings": [
+      {
+        "number": null,
+        "value": "Bad at using the internet to find information, easily deceived by false information online, or just unaware of recent information"
+      }
+    ],
+    "examples": [
+      {
+        "number": null,
+        "value": "Twitterでデマに釣られる情弱多過ぎ。(There are far too many people on Twitter who fall for blatant misinformation.)"
+      }
+    ],
+    "notes": [],
+    "field_sequence": [
+      {
+        "kind": "type",
+        "number": null,
+        "value": "Noun"
+      },
+      {
+        "kind": "meaning",
+        "number": null,
+        "value": "Bad at using the internet to find information, easily deceived by false information online, or just unaware of recent information"
+      },
+      {
+        "kind": "example",
+        "number": null,
+        "value": "Twitterでデマに釣られる情弱多過ぎ。(There are far too many people on Twitter who fall for blatant misinformation.)"
+      }
+    ],
+    "source": {
+      "url": "https://wesleycrobertson.wordpress.com/2021/10/30/japanese-slang-review-october-2021/#Jo",
+      "post_id": 2056,
+      "fragment": "Jo"
+    },
+    "raw_source_url": "https://wesleycrobertson.wordpress.com/2021/10/30/japanese-slang-review-october-2021/#Jo",
+    "raw_hash": "991ec075611022324ad17faf46dec6eb23fa4b34b74019bc29b5feb0312c93ba"
+  },
+  {
+    "id": "capsule-0420-c4738f5421",
+    "expression": "状態いいね",
+    "reading": "じょうたいいいね",
+    "types": [
+      {
+        "number": null,
+        "value": "Phrase"
+      }
+    ],
+    "meanings": [
+      {
+        "number": null,
+        "value": "A trend on TikTok, used to mean that someone is attractive"
+      }
+    ],
+    "examples": [
+      {
+        "number": null,
+        "value": "彼は最近状態いいね。(He’s looking good recently.)"
+      }
+    ],
+    "notes": [],
+    "field_sequence": [
+      {
+        "kind": "type",
+        "number": null,
+        "value": "Phrase"
+      },
+      {
+        "kind": "meaning",
+        "number": null,
+        "value": "A trend on TikTok, used to mean that someone is attractive"
+      },
+      {
+        "kind": "example",
+        "number": null,
+        "value": "彼は最近状態いいね。(He’s looking good recently.)"
+      }
+    ],
+    "source": {
+      "url": "https://wesleycrobertson.wordpress.com/2022/02/28/japanese-slang-review-february-2022/#iine",
+      "post_id": 3014,
+      "fragment": "iine"
+    },
+    "raw_source_url": "https://wesleycrobertson.wordpress.com/2022/02/28/japanese-slang-review-february-2022/#iine",
+    "raw_hash": "a82d5dff2aa813a9d40711f093dee1b23dd73e6ceef4f18d45846a91222dd200"
+  },
+  {
+    "id": "capsule-0421-9ac7c4a312",
+    "expression": "上等界隈",
+    "reading": "じょうとうかいわい",
+    "types": [
+      {
+        "number": null,
+        "value": "Noun"
+      }
+    ],
+    "meanings": [
+      {
+        "number": null,
+        "value": "People who are aggressive and confrontational, bad boys and bad girls, ruffians and people with a minor criminal past"
+      }
+    ],
+    "examples": [
+      {
+        "number": null,
+        "value": "上等界隈と付き合いたい？ (Do you want to date a baddie?)"
+      }
+    ],
+    "notes": [],
+    "field_sequence": [
+      {
+        "kind": "type",
+        "number": null,
+        "value": "Noun"
+      },
+      {
+        "kind": "meaning",
+        "number": null,
+        "value": "People who are aggressive and confrontational, bad boys and bad girls, ruffians and people with a minor criminal past"
+      },
+      {
+        "kind": "example",
+        "number": null,
+        "value": "上等界隈と付き合いたい？ (Do you want to date a baddie?)"
+      }
+    ],
+    "source": {
+      "url": "https://wesleycrobertson.wordpress.com/2026/12/08/explaining-the-2026-gyaru-words-of-the-year-list/#Joto",
+      "post_id": 26724,
+      "fragment": "Joto"
+    },
+    "raw_source_url": "https://wesleycrobertson.wordpress.com/?p=26724#Joto",
+    "raw_hash": "2365ee99289bb3321a42756111bcb4cc6aaeb8acc5678233c4bec87e412ef594"
+  },
+  {
+    "id": "capsule-0422-7dd1304bd1",
     "expression": "じわる・ジワる",
     "reading": "",
     "types": [
@@ -21105,7 +21201,7 @@
     "raw_hash": "f83995880359042a5bf22b5bed92589f25115815d8f4c704bd0b73e22cabd3fa"
   },
   {
-    "id": "capsule-0421-9a90c3572f",
+    "id": "capsule-0423-9a90c3572f",
     "expression": "仁義を切る",
     "reading": "じんぎをきる",
     "types": [
@@ -21153,7 +21249,7 @@
     "raw_hash": "fd21118c6fa0e58bbe0107f2892795cb4e98933a9ba908bf147e146f38b07589"
   },
   {
-    "id": "capsule-0422-87fed8a71d",
+    "id": "capsule-0424-87fed8a71d",
     "expression": "人生何周目",
     "reading": "じんせいなんしゅうめ",
     "types": [
@@ -21211,7 +21307,7 @@
     "raw_hash": "cd8b28135075d658c2e6701374b993268298c97875acb5150f4f353b5a51564b"
   },
   {
-    "id": "capsule-0423-73407e65eb",
+    "id": "capsule-0425-73407e65eb",
     "expression": "人柱",
     "reading": "じんちゅう",
     "types": [
@@ -21269,7 +21365,7 @@
     "raw_hash": "c4ad47bd6b5616493c4f18769a1301f4202fa810640b53fdc9b5733ebf126377"
   },
   {
-    "id": "capsule-0424-9f58a931c5",
+    "id": "capsule-0426-9f58a931c5",
     "expression": "スイーツ（笑）",
     "reading": "",
     "types": [
@@ -21344,7 +21440,7 @@
     "raw_hash": "2a19531077651c41bdd4942200b68f36621b46aec5ed21a41e8bb52133d173f6"
   },
   {
-    "id": "capsule-0425-23de64cb8a",
+    "id": "capsule-0427-23de64cb8a",
     "expression": "水素の音ォ",
     "reading": "すいそのおとぉ",
     "types": [
@@ -21392,7 +21488,7 @@
     "raw_hash": "f09c2c94adafda5300babc553bd9df5cb05149339f3c3dd74b1e6c07ee1e7306"
   },
   {
-    "id": "capsule-0426-8fd8c97782",
+    "id": "capsule-0428-8fd8c97782",
     "expression": "水蜜桃メイク",
     "reading": "すいみつとうメイク",
     "types": [
@@ -21430,7 +21526,7 @@
     "raw_hash": "190d45792d26f3a1a3c8a936e00fd9ae26db950d4ec1ca3209e14c96bc9f0a07"
   },
   {
-    "id": "capsule-0427-da4fe05746",
+    "id": "capsule-0429-da4fe05746",
     "expression": "スカポンタヌキ",
     "reading": "",
     "types": [
@@ -21478,7 +21574,7 @@
     "raw_hash": "258d800bdbda5fd1c490cbbd33b836450785d4eebc346cb33f7e379714a9134f"
   },
   {
-    "id": "capsule-0428-0f92dea7b7",
+    "id": "capsule-0430-0f92dea7b7",
     "expression": "隙間バイト",
     "reading": "スキマバイト",
     "types": [
@@ -21526,7 +21622,7 @@
     "raw_hash": "980ba0ad2dfc44201b222a9b25d021f341bd9530f542f837bc4dab2287f31aa6"
   },
   {
-    "id": "capsule-0429-34cb7f77cc",
+    "id": "capsule-0431-34cb7f77cc",
     "expression": "好きな惣菜発表ドラゴン",
     "reading": "すぎなそうざいはっぴょうどらごん",
     "types": [
@@ -21574,7 +21670,7 @@
     "raw_hash": "1f717a2c843559f509031f446de3cadc99b9acaa0dfc43a17f33c87de5d316a8"
   },
   {
-    "id": "capsule-0430-8ea0523509",
+    "id": "capsule-0432-8ea0523509",
     "expression": "杉",
     "reading": "すぎ",
     "types": [
@@ -21622,7 +21718,7 @@
     "raw_hash": "7d62411815bc44ec8a020f1fe307fcb8e308d682f2f433e9ebcf13fe50396904"
   },
   {
-    "id": "capsule-0431-0379156a1d",
+    "id": "capsule-0433-0379156a1d",
     "expression": "素クール",
     "reading": "すくーる",
     "types": [
@@ -21670,7 +21766,7 @@
     "raw_hash": "99f34a1b3c7038ba6743521aa3f7479f7fe0ff9c7d904167edbfbd483e36be48"
   },
   {
-    "id": "capsule-0432-e925e747ef",
+    "id": "capsule-0434-e925e747ef",
     "expression": "スクショ",
     "reading": "",
     "types": [
@@ -21718,7 +21814,7 @@
     "raw_hash": "96faf3202a37cb7db0cddf8024052aef33fcdd0cbc109130dd03b6f72089f0bb"
   },
   {
-    "id": "capsule-0433-2118c4303a",
+    "id": "capsule-0435-2118c4303a",
     "expression": "少なくともファッション誌には載っていた服だぞ",
     "reading": "すくなくともファッションざしにはのっていたふくだぞ",
     "types": [
@@ -21766,7 +21862,7 @@
     "raw_hash": "22329ba2ab488fed17c062cf9078d3b2c2580459489b199e6a55043a8e731630"
   },
   {
-    "id": "capsule-0434-6b4645e3fc",
+    "id": "capsule-0436-6b4645e3fc",
     "expression": "スクロールバー仕事しろ",
     "reading": "スクロールバーしごとしろ",
     "types": [
@@ -21814,7 +21910,7 @@
     "raw_hash": "a173587ffcd7b3df79a1ce3f6af43f556808f9ee3a9a9c029df40dc7adf983f9"
   },
   {
-    "id": "capsule-0435-27ffbb4a01",
+    "id": "capsule-0437-27ffbb4a01",
     "expression": "すこ",
     "reading": "",
     "types": [
@@ -21889,7 +21985,7 @@
     "raw_hash": "15c8183a0e2b5a64286aa4dc16bde8fa1f8af70d9929045cf2af434a2b28e26f"
   },
   {
-    "id": "capsule-0436-96cc4a659b",
+    "id": "capsule-0438-96cc4a659b",
     "expression": "筋通しましょうや",
     "reading": "すじとおしましょうや",
     "types": [
@@ -21937,7 +22033,7 @@
     "raw_hash": "e359527a8d955f426b7a03ef1aa1897dc835ca3d4ea4fb0e7ca9a1c49124b1f3"
   },
   {
-    "id": "capsule-0437-b8820e1d53",
+    "id": "capsule-0439-b8820e1d53",
     "expression": "捨てハン",
     "reading": "すてはん",
     "types": [
@@ -21985,7 +22081,7 @@
     "raw_hash": "3f8473e961e949423b06ed6a3880e953e2109471dcd078f1e571822f8cfbaad3"
   },
   {
-    "id": "capsule-0438-f76d1277a8",
+    "id": "capsule-0440-f76d1277a8",
     "expression": "ステマ",
     "reading": "",
     "types": [
@@ -22033,7 +22129,7 @@
     "raw_hash": "08c449693cfac9dd0e0507de359af793e1b07d79c5f7dbc770650514510c669c"
   },
   {
-    "id": "capsule-0439-6cf19c3000",
+    "id": "capsule-0441-6cf19c3000",
     "expression": "ステルス家電",
     "reading": "すてるすかでん",
     "types": [
@@ -22081,7 +22177,7 @@
     "raw_hash": "ef9ff27f1aad4067f63fbd81d96488a8c4851b6bfb3871b1a05c885e2d3b7182"
   },
   {
-    "id": "capsule-0440-db3634292f",
+    "id": "capsule-0442-db3634292f",
     "expression": "スナ系女子",
     "reading": "すなけいじょし",
     "types": [
@@ -22139,7 +22235,7 @@
     "raw_hash": "31e23199c5cb4211986afe596dc7c48a154551c6c2c51a9df9c6fbb7a0c3f1e4"
   },
   {
-    "id": "capsule-0441-bb98919606",
+    "id": "capsule-0443-bb98919606",
     "expression": "砂を吐く",
     "reading": "すなをはく",
     "types": [
@@ -22187,7 +22283,7 @@
     "raw_hash": "b91d319caed35d267bfa283960ed8216e2f229beaecfc203ac773c77c7e3bc7a"
   },
   {
-    "id": "capsule-0442-0f5908825c",
+    "id": "capsule-0444-0f5908825c",
     "expression": "スヌン禁止曲",
     "reading": "すぬんきんしきょく",
     "types": [
@@ -22235,7 +22331,7 @@
     "raw_hash": "65720d59aef3147fb4ae819071d0a56b930ddd43bbdc6ec408c94dbff42a5a81"
   },
   {
-    "id": "capsule-0443-1ac6e10b8e",
+    "id": "capsule-0445-1ac6e10b8e",
     "expression": "スパダリ",
     "reading": "",
     "types": [
@@ -22283,7 +22379,7 @@
     "raw_hash": "4dfb574c6a9c3a99ed2f56a510587d1c798c34bf09100f9791a1f88c50c5140b"
   },
   {
-    "id": "capsule-0444-a634392190",
+    "id": "capsule-0446-a634392190",
     "expression": "スピ活",
     "reading": "すぴかつ",
     "types": [
@@ -22331,7 +22427,7 @@
     "raw_hash": "cc773cdd862800feb3bb98d1e8d01cb7e71b8a9478e4044920869252818435da"
   },
   {
-    "id": "capsule-0445-8b032935d4",
+    "id": "capsule-0447-8b032935d4",
     "expression": "スピる",
     "reading": "",
     "types": [
@@ -22379,7 +22475,7 @@
     "raw_hash": "ae35b7174d765db3c7c26b50ebce1940b1822bb092d882b891ce2a6ace552eba"
   },
   {
-    "id": "capsule-0446-ebf1340206",
+    "id": "capsule-0448-ebf1340206",
     "expression": "宇宙猫",
     "reading": "スペースキャット",
     "types": [
@@ -22437,7 +22533,7 @@
     "raw_hash": "0e6278c4370d13ab492e5d2eb5c26031d951bfaa58135d9938b2ecfc05003f40"
   },
   {
-    "id": "capsule-0447-a56917e759",
+    "id": "capsule-0449-a56917e759",
     "expression": "スルメ曲",
     "reading": "するめきょく",
     "types": [
@@ -22495,7 +22591,7 @@
     "raw_hash": "6ab4aa5d6ec7b5eb2f9a8ef56f80e6699813a8a161b6a1c06c594d6b2183befa"
   },
   {
-    "id": "capsule-0448-91d544b5ab",
+    "id": "capsule-0450-91d544b5ab",
     "expression": "スレ主",
     "reading": "すれぬし",
     "types": [
@@ -22543,7 +22639,7 @@
     "raw_hash": "ef1cac2f44ae5f2356570c2c4b30a61c05f34bdb17c92d78b84330cfb5c6dfc2"
   },
   {
-    "id": "capsule-0449-594854b14c",
+    "id": "capsule-0451-594854b14c",
     "expression": "ずっしょ",
     "reading": "",
     "types": [
@@ -22591,7 +22687,7 @@
     "raw_hash": "13cfd50066ada2f3f5d3657f6c526cf14af6eac85e36672eb36e9cdcdf6fcd7e"
   },
   {
-    "id": "capsule-0450-6b213bc465",
+    "id": "capsule-0452-6b213bc465",
     "expression": "ずっと俺のターン",
     "reading": "ずっとおれのたーん",
     "types": [
@@ -22639,7 +22735,7 @@
     "raw_hash": "39a73df064a47f895c69fe09cb97dabc6b05744a2effee1ce83762311a100708"
   },
   {
-    "id": "capsule-0451-ca314fd022",
+    "id": "capsule-0453-ca314fd022",
     "expression": "責任転換",
     "reading": "せきにんてんかん・せきにんてんか",
     "types": [
@@ -22687,7 +22783,7 @@
     "raw_hash": "1e116e09077c469e2f426114817d951e60d92566efc9721532a7bc1530ca4374"
   },
   {
-    "id": "capsule-0452-e026a52bdc",
+    "id": "capsule-0454-e026a52bdc",
     "expression": "セクマイ",
     "reading": "",
     "types": [
@@ -22735,7 +22831,7 @@
     "raw_hash": "b375fb134b7cca7edcfed90fd77d932ca9c6993d207209733421d8db1ad81899"
   },
   {
-    "id": "capsule-0453-1129211c72",
+    "id": "capsule-0455-1129211c72",
     "expression": "セロトニンおじさん",
     "reading": "",
     "types": [
@@ -22793,7 +22889,7 @@
     "raw_hash": "7c3a429df5f263a3df64b9949e6939ca523dfd0dff0ba1fa5d894be89c4a99ce"
   },
   {
-    "id": "capsule-0454-e0688ef779",
+    "id": "capsule-0456-e0688ef779",
     "expression": "センイル広告",
     "reading": "せんいるこうこく",
     "types": [
@@ -22841,7 +22937,7 @@
     "raw_hash": "dd05e70a2ef6367dc33bdea21632909b74773e8fa0cdb6c108fae3be938b5415"
   },
   {
-    "id": "capsule-0455-3f8e844a32",
+    "id": "capsule-0457-3f8e844a32",
     "expression": "千金メイク",
     "reading": "せんきんメイク",
     "types": [
@@ -22879,7 +22975,7 @@
     "raw_hash": "4074801c91a639477745bc41dd0a3b88e7226285e643ea99ac4c6f2fe92494e5"
   },
   {
-    "id": "capsule-0456-eb1b979f4b",
+    "id": "capsule-0458-eb1b979f4b",
     "expression": "絶起",
     "reading": "ぜっき",
     "types": [
@@ -22927,7 +23023,7 @@
     "raw_hash": "6866c774698a12660c66907a860138f303736e043b92262eeb3a5d86dfe9ccfc"
   },
   {
-    "id": "capsule-0457-df985f8d1f",
+    "id": "capsule-0459-df985f8d1f",
     "expression": "ぜってぇ巻き返す",
     "reading": "ぜってぇまきかえす",
     "types": [
@@ -22975,7 +23071,7 @@
     "raw_hash": "d3ae69fc77cab2ea6aeaf9988d64b453014bc9a2a1e116f0bb3319fe09578c3e"
   },
   {
-    "id": "capsule-0458-0d542f70b6",
+    "id": "capsule-0460-0d542f70b6",
     "expression": "ゼニガメ顔",
     "reading": "ぜにがめがお",
     "types": [
@@ -23023,7 +23119,7 @@
     "raw_hash": "59cff082752108d1fa9c4fc6ed6ceb032d8bfad9a9957c51b140b3b1c1452a0e"
   },
   {
-    "id": "capsule-0459-443c0f0c9b",
+    "id": "capsule-0461-443c0f0c9b",
     "expression": "全ア",
     "reading": "ぜんあ",
     "types": [
@@ -23098,7 +23194,7 @@
     "raw_hash": "02cf56bedeba0945ae087d69db909a3c7121d26f46a2cbd84546ce1a5c31631f"
   },
   {
-    "id": "capsule-0460-18a2906a39",
+    "id": "capsule-0462-18a2906a39",
     "expression": "全員野球",
     "reading": "ぜんいんやきゅう",
     "types": [
@@ -23146,7 +23242,7 @@
     "raw_hash": "8ff737da93a7456efdffd3cdc6bd743ae008a9e020bdb428f61bc8efa0f6730b"
   },
   {
-    "id": "capsule-0461-145da301ce",
+    "id": "capsule-0463-145da301ce",
     "expression": "全落ち",
     "reading": "ぜんおち",
     "types": [
@@ -23194,7 +23290,7 @@
     "raw_hash": "4d6409e93531cac81021b0e2ba0df8d778bb4f73670d645c9d0900f4a66af78d"
   },
   {
-    "id": "capsule-0462-e1bb8f2a4f",
+    "id": "capsule-0464-e1bb8f2a4f",
     "expression": "全肯定bot",
     "reading": "ぜんこうていぼっと",
     "types": [
@@ -23251,7 +23347,7 @@
     "raw_hash": "f165b6289dd8aadb2ec5a1e7fcd2f483ca5553df2b5a2303850c228491633e57"
   },
   {
-    "id": "capsule-0463-da1e1e8124",
+    "id": "capsule-0465-da1e1e8124",
     "expression": "全財産つぎ込ませてほしいし保証人にもなれる",
     "reading": "ぜんざいつぎこませてほしいしほしょうにんにもなれる",
     "types": [
@@ -23299,7 +23395,7 @@
     "raw_hash": "2568d936c7a52e5699f7925c6e5e8e4811e673e1f64234a700ef07623eeedd16"
   },
   {
-    "id": "capsule-0464-9162cd1bf4",
+    "id": "capsule-0466-9162cd1bf4",
     "expression": "全人類見て",
     "reading": "ぜんじんるいみて",
     "types": [
@@ -23347,7 +23443,7 @@
     "raw_hash": "574ff817c42a91f324baaec1929942cdb922de5ad429e8c8b58638f6481d4b87"
   },
   {
-    "id": "capsule-0465-b29da54b14",
+    "id": "capsule-0467-b29da54b14",
     "expression": "全ステ",
     "reading": "ぜんすて",
     "types": [
@@ -23395,7 +23491,7 @@
     "raw_hash": "075c15c1ed600e1602a6c54142b42c1a7882579c1327798a6e461d5ec95285fb"
   },
   {
-    "id": "capsule-0466-ae1fc14395",
+    "id": "capsule-0468-ae1fc14395",
     "expression": "僧侶枠",
     "reading": "そうりょわく",
     "types": [
@@ -23443,7 +23539,7 @@
     "raw_hash": "a20f2063d9ef1a2a7ba0044d938bc6df1fcdafbdc4508cd6803431854ea25cbb"
   },
   {
-    "id": "capsule-0467-0bd2bff9ad",
+    "id": "capsule-0469-0bd2bff9ad",
     "expression": "即堕ち or 即落ち",
     "reading": "そくおち",
     "types": [
@@ -23518,7 +23614,7 @@
     "raw_hash": "bdce5e6d7f7b3ca38f7317e48fadbea599e72cc583171325792b0360dec5da42"
   },
   {
-    "id": "capsule-0468-8db75c5b3f",
+    "id": "capsule-0470-8db75c5b3f",
     "expression": "粗品の呪い",
     "reading": "そしなののろい",
     "types": [
@@ -23566,7 +23662,7 @@
     "raw_hash": "0f3d52d9e8e1d3d40cf356b3880c1fc8186bd462565e938c62e26a77e3168f4b"
   },
   {
-    "id": "capsule-0469-e7166a3c9b",
+    "id": "capsule-0471-e7166a3c9b",
     "expression": "ソフラン",
     "reading": "",
     "types": [
@@ -23624,7 +23720,7 @@
     "raw_hash": "b1443ef470dd5612afd3d54453666a99751ef70d2623b45a3568828c8a832b37"
   },
   {
-    "id": "capsule-0470-f78b7291b8",
+    "id": "capsule-0472-f78b7291b8",
     "expression": "その日、人類は思い出した",
     "reading": "そのひ、じんるいはおもいだした",
     "types": [
@@ -23681,7 +23777,7 @@
     "raw_hash": "c46174ff20334ca8f8a09d1a2a6bd3f78493a82934c18ee7a4b8865ab9ffe174"
   },
   {
-    "id": "capsule-0471-4bb0e6e14e",
+    "id": "capsule-0473-4bb0e6e14e",
     "expression": "それな界隈",
     "reading": "それなかいわい",
     "types": [
@@ -23729,7 +23825,7 @@
     "raw_hash": "02b7e25425d087fbc27cdaee2a7c6545754f3f5504b3aa9e6dafb0601dcad5a4"
   },
   {
-    "id": "capsule-0472-0d1b757944",
+    "id": "capsule-0474-0d1b757944",
     "expression": "それは流石に嘘だよ",
     "reading": "それはさすがにうそだよ",
     "types": [
@@ -23777,7 +23873,7 @@
     "raw_hash": "4e2be83c16b9ccf7bf77413f133c292613b2c28c7764435c355712cad0611447"
   },
   {
-    "id": "capsule-0473-c186a562cc",
+    "id": "capsule-0475-c186a562cc",
     "expression": "それガーチャー！ほんまごめんやで",
     "reading": "",
     "types": [
@@ -23825,7 +23921,7 @@
     "raw_hash": "d2a483f5c6b0fbf6d34babeb1c167a2206da660fcff123c4a189a83b8e09e4a7"
   },
   {
-    "id": "capsule-0474-87939760f8",
+    "id": "capsule-0476-87939760f8",
     "expression": "ソンムル",
     "reading": "",
     "types": [
@@ -23873,7 +23969,7 @@
     "raw_hash": "42147cb27fd9614fced4e4ce42bdb82c80451109eccd58feaba214231cd3bebb"
   },
   {
-    "id": "capsule-0476-17add013f1",
+    "id": "capsule-0478-17add013f1",
     "expression": "ターンエンド",
     "reading": "",
     "types": [
@@ -23921,7 +24017,7 @@
     "raw_hash": "9c58e314d19d805ee595fb7d6895e6974dbb40b51c411b31e3628054a5abc151"
   },
   {
-    "id": "capsule-0477-874c5d1a3f",
+    "id": "capsule-0479-874c5d1a3f",
     "expression": "鯛男",
     "reading": "たいおとこ",
     "types": [
@@ -23969,7 +24065,7 @@
     "raw_hash": "a071839284f3a041a42cc52528580c87ff5747ba3f7a3d61375850060d782bd8"
   },
   {
-    "id": "capsule-0478-4d5e38c67f",
+    "id": "capsule-0480-4d5e38c67f",
     "expression": "タイパ",
     "reading": "",
     "types": [
@@ -24017,7 +24113,7 @@
     "raw_hash": "4dc504cc45f77e4c82cd6b90dd7582ba6e986ebf4b1ca2a69e44ea3f4514a6de"
   },
   {
-    "id": "capsule-0479-3bbda264c6",
+    "id": "capsule-0481-3bbda264c6",
     "expression": "タクボる",
     "reading": "",
     "types": [
@@ -24065,7 +24161,7 @@
     "raw_hash": "fb67a820e41e9fe33ea06bacc39f459c010eea52f5b9544e7fc50335e39b9d37"
   },
   {
-    "id": "capsule-0480-3835b25d74",
+    "id": "capsule-0482-3835b25d74",
     "expression": "他グル担",
     "reading": "たぐるたん",
     "types": [
@@ -24123,7 +24219,7 @@
     "raw_hash": "dffedc5d58bdd846be05b1f907ccb8e58abec6a6bc34aa8e5450c8f6dfe1e694"
   },
   {
-    "id": "capsule-0481-fd9bf7a180",
+    "id": "capsule-0483-fd9bf7a180",
     "expression": "タゴサク構文",
     "reading": "たごさくこうぶん",
     "types": [
@@ -24171,7 +24267,7 @@
     "raw_hash": "a623898c456d8237cbd4914b65591b3a85a9587f96998e4407869a9b29d20689"
   },
   {
-    "id": "capsule-0482-8eee2bfb9f",
+    "id": "capsule-0484-8eee2bfb9f",
     "expression": "助けて",
     "reading": "たすけて",
     "types": [
@@ -24219,7 +24315,7 @@
     "raw_hash": "cf46f9c7545abc1d71ff960223fd23703f562504c2dd6e19f88ecec3a0553ead"
   },
   {
-    "id": "capsule-0483-639dcaf1c7",
+    "id": "capsule-0485-639dcaf1c7",
     "expression": "たこシあ",
     "reading": "",
     "types": [
@@ -24267,7 +24363,7 @@
     "raw_hash": "7a04311e307b2c6dd9212301bc699d0ed78a39f2d40d0d7163fa2eec3b24392b"
   },
   {
-    "id": "capsule-0484-4bdf0fd2be",
+    "id": "capsule-0486-4bdf0fd2be",
     "expression": "多ステ",
     "reading": "たすて",
     "types": [
@@ -24315,7 +24411,7 @@
     "raw_hash": "584083735aee8edc0657727427e55aade7dad0c2425ca0bc410ce7d38343dd86"
   },
   {
-    "id": "capsule-0485-ddf8bafdfb",
+    "id": "capsule-0487-ddf8bafdfb",
     "expression": "畳配信",
     "reading": "たたみはいしん",
     "types": [
@@ -24363,7 +24459,7 @@
     "raw_hash": "d7d92047b2d030b4d5d9ab0c0f508aa8dd819fcc9ac48efc252ce3c7cbc909fd"
   },
   {
-    "id": "capsule-0486-2a5fdbc59f",
+    "id": "capsule-0488-2a5fdbc59f",
     "expression": "立ち絵",
     "reading": "たちえ",
     "types": [
@@ -24421,7 +24517,7 @@
     "raw_hash": "cf0b14341dc44b71471830c03397d892326ad5baaac1c499a26743ffd700ef2d"
   },
   {
-    "id": "capsule-0487-cbc9929f5f",
+    "id": "capsule-0489-cbc9929f5f",
     "expression": "魂募集",
     "reading": "たましいぼしゅう",
     "types": [
@@ -24469,7 +24565,7 @@
     "raw_hash": "9304be20cd35dcf436e84bff1d8324cd532789ee7a08aa08cbd3523f36696890"
   },
   {
-    "id": "capsule-0488-75ee4d4b45",
+    "id": "capsule-0490-75ee4d4b45",
     "expression": "担降り",
     "reading": "たんおり",
     "types": [
@@ -24517,7 +24613,7 @@
     "raw_hash": "1c762178d77d96270451d7f5792826233356597de3b52d23ff1d1c1f79cc0f51"
   },
   {
-    "id": "capsule-0489-e968a061d8",
+    "id": "capsule-0491-e968a061d8",
     "expression": "暗黒微笑",
     "reading": "ダークネススマイリング",
     "types": [
@@ -24565,7 +24661,7 @@
     "raw_hash": "0664950da218f3b43f54ded0f42abbfbfda74a8c7b64a389fd33c90b670584ff"
   },
   {
-    "id": "capsule-0490-af49e4d01a",
+    "id": "capsule-0492-af49e4d01a",
     "expression": "大感謝長光",
     "reading": "だいかんしゃながみつ",
     "types": [
@@ -24613,7 +24709,7 @@
     "raw_hash": "5f9905f42152a3f12c20eeac6674f8b06c234736915275702ab44f05ac841228"
   },
   {
-    "id": "capsule-0491-25733e8915",
+    "id": "capsule-0493-25733e8915",
     "expression": "だいしてる",
     "reading": "",
     "types": [
@@ -24671,7 +24767,7 @@
     "raw_hash": "912bbc47e04b2d52e1d267d3868d1a17fdfd87d9a65964a839f03664872fd596"
   },
   {
-    "id": "capsule-0492-46da47386e",
+    "id": "capsule-0494-46da47386e",
     "expression": "大団円",
     "reading": "だいだんえん",
     "types": [
@@ -24729,7 +24825,7 @@
     "raw_hash": "827721e9a46aae42100e35fa38d413d444adfe6fd1a6c6d0071222d7e6f711f1"
   },
   {
-    "id": "capsule-0493-02e2d929f7",
+    "id": "capsule-0495-02e2d929f7",
     "expression": "ダウナス",
     "reading": "",
     "types": [
@@ -24777,7 +24873,7 @@
     "raw_hash": "a28df9a6f711f3b2341a06d36b95d2c41336fa1e973f466009b0d519a4c83054"
   },
   {
-    "id": "capsule-0494-455311572f",
+    "id": "capsule-0496-455311572f",
     "expression": "抱き合わせ",
     "reading": "だきあわせ",
     "types": [
@@ -24825,7 +24921,7 @@
     "raw_hash": "871e0eef5e9dfaaa2d7f385bc5af3af6d7ef5f447d5c0d680d64539f7b7ce089"
   },
   {
-    "id": "capsule-0495-057bdba9ed",
+    "id": "capsule-0497-057bdba9ed",
     "expression": "だ㌔",
     "reading": "だきろ",
     "types": [
@@ -24883,7 +24979,7 @@
     "raw_hash": "a482b4ab91d28e73bc0ad856a69b7caefb59cb882088856340c22ca32d695e02"
   },
   {
-    "id": "capsule-0496-6853dc8cba",
+    "id": "capsule-0498-6853dc8cba",
     "expression": "だってマスク",
     "reading": "",
     "types": [
@@ -24941,7 +25037,7 @@
     "raw_hash": "caf43b3a6be75988f54e452f93e66ee493d6ccb64caacf6ecceaa23fcb7535bb"
   },
   {
-    "id": "capsule-0497-381f55ff35",
+    "id": "capsule-0499-381f55ff35",
     "expression": "ダブスタクソ親父",
     "reading": "だぶすたんくそおやじ",
     "types": [
@@ -25007,7 +25103,7 @@
     "raw_hash": "8b90b1b4a2467ef02e70fb69cddfccfabd81b15936f37a811798cd1ae4165dfb"
   },
   {
-    "id": "capsule-0498-c118e09091",
+    "id": "capsule-0500-c118e09091",
     "expression": "ダマでやる",
     "reading": "",
     "types": [
@@ -25055,7 +25151,7 @@
     "raw_hash": "91a09d3b972e848039f099c861c5eba7ee5e875f60af8000d4ee2844f620417b"
   },
   {
-    "id": "capsule-0499-a62be217ce",
+    "id": "capsule-0501-a62be217ce",
     "expression": "ダメ絶対音感",
     "reading": "だめぜったいおんかん",
     "types": [
@@ -25103,7 +25199,7 @@
     "raw_hash": "ccee3d2ccb6931b552de6210a21951ff14977885b7887b02f88dbf3ffa9f2804"
   },
   {
-    "id": "capsule-0500-7dff71f3a1",
+    "id": "capsule-0502-7dff71f3a1",
     "expression": "誰得する",
     "reading": "だれとくする",
     "types": [
@@ -25188,7 +25284,7 @@
     "raw_hash": "8c7e5929d2a9f75d1895c9acdb7e021c349421cc563738300f3698115746792d"
   },
   {
-    "id": "capsule-0501-f3e2e1f51c",
+    "id": "capsule-0503-f3e2e1f51c",
     "expression": "だるぅ",
     "reading": "",
     "types": [
@@ -25236,7 +25332,7 @@
     "raw_hash": "15dc17bd192e65ca60569d1beda2176ab9af7a10173ad12de75ba7e2e7773224"
   },
   {
-    "id": "capsule-0502-6deb5dde3a",
+    "id": "capsule-0504-6deb5dde3a",
     "expression": "ダル着",
     "reading": "だるぎ",
     "types": [
@@ -25284,7 +25380,7 @@
     "raw_hash": "c35cc27d0a1707d3b8611fe83021425670eb2b0ad7124151d3fa4e37d705bd9a"
   },
   {
-    "id": "capsule-0503-445dc26d77",
+    "id": "capsule-0505-445dc26d77",
     "expression": "ダンパ",
     "reading": "",
     "types": [
@@ -25332,7 +25428,7 @@
     "raw_hash": "02fe18ee46a419fb0ea834b653b311de34ab80edaec5b02a94a8c120a8f8feb6"
   },
   {
-    "id": "capsule-0504-432499d730",
+    "id": "capsule-0506-432499d730",
     "expression": "治安が悪い",
     "reading": "ちあんがわるい",
     "types": [
@@ -25398,7 +25494,7 @@
     "raw_hash": "a8bfe7a34388472f8ae6eb9d39def42b3dffc1df8de8e5ac1f4778fd0124f9f3"
   },
   {
-    "id": "capsule-0505-9a50996518",
+    "id": "capsule-0507-9a50996518",
     "expression": "チー牛",
     "reading": "ちーぎゅう",
     "types": [
@@ -25455,7 +25551,7 @@
     "raw_hash": "8ff692b153c4e134ad6c5dca9f85e0ff2d00af840b4081d5571ab9f692e21e85"
   },
   {
-    "id": "capsule-0506-06db2f44c1",
+    "id": "capsule-0508-06db2f44c1",
     "expression": "チェケラー・チェケラ",
     "reading": "",
     "types": [
@@ -25503,7 +25599,7 @@
     "raw_hash": "f37530550706ca9e83b147edc10a7df874a6199774bb7518a87b499a98da3f2f"
   },
   {
-    "id": "capsule-0507-58d9132db2",
+    "id": "capsule-0509-58d9132db2",
     "expression": "チェリーピース",
     "reading": "",
     "types": [
@@ -25551,7 +25647,7 @@
     "raw_hash": "ab0832333beb3d0ecd6f3999c8668b4104840db2ea22fff3aeb2a62be3930074"
   },
   {
-    "id": "capsule-0508-c2e952a8b1",
+    "id": "capsule-0510-c2e952a8b1",
     "expression": "力こそパワー",
     "reading": "ちからこそぱわー",
     "types": [
@@ -25599,7 +25695,7 @@
     "raw_hash": "2c72e17ee82694d2063c0ca1394a6a27b3047cecc0a867c1f56d2efd8de25e64"
   },
   {
-    "id": "capsule-0509-7468c764a7",
+    "id": "capsule-0511-7468c764a7",
     "expression": "ちくわ大明神",
     "reading": "ちくわだいみょうじん",
     "types": [
@@ -25647,7 +25743,7 @@
     "raw_hash": "277b63cf10419818471b5e21e04206c2181baec9329ade0ad38bd9d2ad7a613d"
   },
   {
-    "id": "capsule-0510-a9b64b674a",
+    "id": "capsule-0512-a9b64b674a",
     "expression": "チタタプ",
     "reading": "",
     "types": [
@@ -25695,7 +25791,7 @@
     "raw_hash": "33819d69ae23fe9f0973b14bd0ebbd5215811fdc3e87693b4af7b7aab164260f"
   },
   {
-    "id": "capsule-0511-d97bb2e174",
+    "id": "capsule-0513-d97bb2e174",
     "expression": "チッケム",
     "reading": "",
     "types": [
@@ -25753,7 +25849,7 @@
     "raw_hash": "b7a0a2d7f8170ce1f75f69c5758218298bd8cc4fe3d5a7f0598dee76a5038b92"
   },
   {
-    "id": "capsule-0512-48d83a9ea1",
+    "id": "capsule-0514-48d83a9ea1",
     "expression": "チピチピチャパチャパ",
     "reading": "",
     "types": [
@@ -25801,7 +25897,7 @@
     "raw_hash": "027531d6905a3e5771ab43be5d1a1abcde86691c79294658fb5cad0a5d47d4a1"
   },
   {
-    "id": "capsule-0513-cc3b4c0ef5",
+    "id": "capsule-0515-cc3b4c0ef5",
     "expression": "チベスナ顔",
     "reading": "ちべすながお",
     "types": [
@@ -25849,7 +25945,7 @@
     "raw_hash": "9e25edfe3237fae84888838e2676e53854e62d434bb0af52746a219763993371"
   },
   {
-    "id": "capsule-0514-4ed5c3ea56",
+    "id": "capsule-0516-4ed5c3ea56",
     "expression": "チラ裏",
     "reading": "ちらうら",
     "types": [
@@ -25933,7 +26029,7 @@
     "raw_hash": "26aeab33c669ca84554aec019a85fa4d52b25e4eb05484a043287e7c3106d2de"
   },
   {
-    "id": "capsule-0515-f254adeb2e",
+    "id": "capsule-0517-f254adeb2e",
     "expression": "チルい",
     "reading": "",
     "types": [
@@ -25981,7 +26077,7 @@
     "raw_hash": "05f3dfb90051ac326abaef6942b280a8de89adc23ca04a8fa78df4d94e621f03"
   },
   {
-    "id": "capsule-0516-d7b3e7d5ed",
+    "id": "capsule-0518-d7b3e7d5ed",
     "expression": "チルする・チルる",
     "reading": "",
     "types": [
@@ -26029,7 +26125,7 @@
     "raw_hash": "07b89da61d0c88caace12dbd9472f1db436858047170bc39d72ef144ab6d78c0"
   },
   {
-    "id": "capsule-0517-56066e7d91",
+    "id": "capsule-0519-56066e7d91",
     "expression": "チル消費",
     "reading": "",
     "types": [
@@ -26077,7 +26173,7 @@
     "raw_hash": "b2162d3ac0180acbe9dbbd2ebb9243c4f35c777d05ee417a3a1cbc50c58cf37c"
   },
   {
-    "id": "capsule-0518-9211e5b054",
+    "id": "capsule-0520-9211e5b054",
     "expression": "チャHする",
     "reading": "ちゃえーち",
     "types": [
@@ -26125,7 +26221,7 @@
     "raw_hash": "0c96d4cfcbcb8ae5e63de6c282783518353cb188a13d722a49952145cdb04f35"
   },
   {
-    "id": "capsule-0519-990303ae95",
+    "id": "capsule-0521-990303ae95",
     "expression": "チャッピー",
     "reading": "",
     "types": [
@@ -26173,7 +26269,7 @@
     "raw_hash": "85ad4e89083438f4ec5de66167710d568cf9cd5e44bca3a0a4f079d8c3523de5"
   },
   {
-    "id": "capsule-0520-ae5bba31ef",
+    "id": "capsule-0522-ae5bba31ef",
     "expression": "チャッピー構文",
     "reading": "ちゃっぴーこうぶん",
     "types": [
@@ -26221,7 +26317,7 @@
     "raw_hash": "268c26ec91a68f7d556b16bf05a0b192e2b91ca489c091f20c1853c204eed809"
   },
   {
-    "id": "capsule-0521-d590ee0026",
+    "id": "capsule-0523-d590ee0026",
     "expression": "ちゃむ",
     "reading": "",
     "types": [
@@ -26269,7 +26365,7 @@
     "raw_hash": "90765aee77d09e6b536f0336d6ac32997db534a577ccea70fac8bd31827e6612"
   },
   {
-    "id": "capsule-0522-0eeed6bad4",
+    "id": "capsule-0524-0eeed6bad4",
     "expression": "厨",
     "reading": "ちゅう",
     "types": [
@@ -26317,7 +26413,7 @@
     "raw_hash": "70f83bea3d37e2cc31143d9074df335a225c39bc94a151cd2b94ad48f90097d9"
   },
   {
-    "id": "capsule-0523-65bb5bf08b",
+    "id": "capsule-0525-65bb5bf08b",
     "expression": "ちゅきちゅき",
     "reading": "",
     "types": [
@@ -26365,7 +26461,7 @@
     "raw_hash": "a579c04e9d0de31e4f3a5672f2686ef4712c55e40013f36fe495fd6d60f2e02f"
   },
   {
-    "id": "capsule-0524-6626ed9397",
+    "id": "capsule-0526-6626ed9397",
     "expression": "ちゅきぴ",
     "reading": "",
     "types": [
@@ -26413,7 +26509,7 @@
     "raw_hash": "d02ea2eb9392eb29aea44b1fa3ead0b49f9f82fafdb931694beb9fff3944b6cd"
   },
   {
-    "id": "capsule-0525-87a476afbe",
+    "id": "capsule-0527-87a476afbe",
     "expression": "超今風",
     "reading": "ちょういまふう",
     "types": [
@@ -26461,7 +26557,55 @@
     "raw_hash": "3d9c85e5890b97a0499e6dc475ee14c028cc572795dd3c49875298e007e0c72c"
   },
   {
-    "id": "capsule-0526-c11d9094d4",
+    "id": "capsule-0528-76f76bac5e",
+    "expression": "ちょー盛れてる",
+    "reading": "ちょーもれてる",
+    "types": [
+      {
+        "number": null,
+        "value": "Phrase"
+      }
+    ],
+    "meanings": [
+      {
+        "number": null,
+        "value": "Looks very good, attractive, and/or sexy."
+      }
+    ],
+    "examples": [
+      {
+        "number": null,
+        "value": "ねぇ、ちょー盛れてない？ (Don’t they look great?)"
+      }
+    ],
+    "notes": [],
+    "field_sequence": [
+      {
+        "kind": "type",
+        "number": null,
+        "value": "Phrase"
+      },
+      {
+        "kind": "meaning",
+        "number": null,
+        "value": "Looks very good, attractive, and/or sexy."
+      },
+      {
+        "kind": "example",
+        "number": null,
+        "value": "ねぇ、ちょー盛れてない？ (Don’t they look great?)"
+      }
+    ],
+    "source": {
+      "url": "https://wesleycrobertson.wordpress.com/2026/12/08/explaining-the-2026-gyaru-words-of-the-year-list/#More",
+      "post_id": 26724,
+      "fragment": "More"
+    },
+    "raw_source_url": "https://wesleycrobertson.wordpress.com/?p=26724#More",
+    "raw_hash": "3df39d683886bd0b00b6e815b3aa7cf9cb75f05ed8372a8dbdb66094b4fe1663"
+  },
+  {
+    "id": "capsule-0529-c11d9094d4",
     "expression": "ちょえ",
     "reading": "",
     "types": [
@@ -26509,7 +26653,7 @@
     "raw_hash": "3f88d68a45be4fa798029c49a86c5e3400f9f7880e85d4132103e397582123e4"
   },
   {
-    "id": "capsule-0527-5e5f0ae226",
+    "id": "capsule-0530-5e5f0ae226",
     "expression": "チョッパズ",
     "reading": "",
     "types": [
@@ -26557,7 +26701,7 @@
     "raw_hash": "2f38ac126f46e1110b639ccb726b6eadb70731a85f97ce2aa37e644b37d81200"
   },
   {
-    "id": "capsule-0528-d315f93a7e",
+    "id": "capsule-0531-d315f93a7e",
     "expression": "チョメチョメ",
     "reading": "",
     "types": [
@@ -26614,7 +26758,7 @@
     "raw_hash": "940e3df56279bed637535babd32f2b6b1438bf175f544507a4feee7223f02005"
   },
   {
-    "id": "capsule-0529-bbee6cf898",
+    "id": "capsule-0532-bbee6cf898",
     "expression": "チョリーッス or チョリッス",
     "reading": "",
     "types": [
@@ -26662,7 +26806,7 @@
     "raw_hash": "ad95d2c31ca4445f08c75c2d13e0335fae87042abfc382f6a7f246c9c0fa7cad"
   },
   {
-    "id": "capsule-0530-21ecf99764",
+    "id": "capsule-0533-21ecf99764",
     "expression": "チョワヨー",
     "reading": "",
     "types": [
@@ -26710,7 +26854,7 @@
     "raw_hash": "fa5373eff72c3f31514148789f705eb136f99e4556a82956a3199368005b3e69"
   },
   {
-    "id": "capsule-0531-38f6de5ebc",
+    "id": "capsule-0534-38f6de5ebc",
     "expression": "ちょんバレ",
     "reading": "",
     "types": [
@@ -26758,7 +26902,7 @@
     "raw_hash": "8c98eb12c92f5f8f9b00410d8f708bc14dfc0d8c1caabd66fd0a592269bb1e79"
   },
   {
-    "id": "capsule-0532-830ef99320",
+    "id": "capsule-0535-830ef99320",
     "expression": "チン騎士",
     "reading": "ちんきし",
     "types": [
@@ -26806,7 +26950,7 @@
     "raw_hash": "adbf069dcb5df65fdf3d6e0d20ae5c93f0606e7630048ce73b7fb82e77000a0b"
   },
   {
-    "id": "capsule-0533-c58d0bd4da",
+    "id": "capsule-0536-c58d0bd4da",
     "expression": "チン凸・マン凸・パイ凸",
     "reading": "ちんとつ・まんとつ・ぱいとつ",
     "types": [
@@ -26854,7 +26998,7 @@
     "raw_hash": "dcde68d2a8deab76c9173ec646ae232fe6d1e370713a51e9be6af8fb22c53a11"
   },
   {
-    "id": "capsule-0534-9599e78923",
+    "id": "capsule-0537-9599e78923",
     "expression": "チンピク",
     "reading": "",
     "types": [
@@ -26902,7 +27046,7 @@
     "raw_hash": "25ad6010946c0ff26f1258d822e760be4fc3b70209cb206cbbdb5bb4fcac3ae7"
   },
   {
-    "id": "capsule-0535-abff2bf8e8",
+    "id": "capsule-0538-abff2bf8e8",
     "expression": "つ",
     "reading": "",
     "types": [
@@ -26960,7 +27104,7 @@
     "raw_hash": "e4c7c93c416704c3577684e4cd758e6fadc9e4213b9424f91868106f869a6923"
   },
   {
-    "id": "capsule-0536-b0919d180e",
+    "id": "capsule-0539-b0919d180e",
     "expression": "ついえら",
     "reading": "",
     "types": [
@@ -27008,7 +27152,7 @@
     "raw_hash": "5aa4a6fa6dd260d8e6f6aba32a971142aeea4ffe2d6f0825853fe47e32bec869"
   },
   {
-    "id": "capsule-0537-44c8f6b352",
+    "id": "capsule-0540-44c8f6b352",
     "expression": "ツーカー",
     "reading": "",
     "types": [
@@ -27056,7 +27200,7 @@
     "raw_hash": "085b466bf2d48c3d65aa53ee5ba32dfa6bb4fb7c6ea818dc97da33aa10623ba2"
   },
   {
-    "id": "capsule-0538-8ffe09c286",
+    "id": "capsule-0541-8ffe09c286",
     "expression": "月イチプリ",
     "reading": "つきいちぷり",
     "types": [
@@ -27104,7 +27248,7 @@
     "raw_hash": "a3a1ad9cd32a893e13d02d3a6edd4fb76631abb5a271461aef203c2bf1e6b9e5"
   },
   {
-    "id": "capsule-0539-65058ef9f7",
+    "id": "capsule-0542-65058ef9f7",
     "expression": "伝われ",
     "reading": "つたわれ",
     "types": [
@@ -27152,7 +27296,7 @@
     "raw_hash": "5a08a46f84dfcabc33f08ea55492c0df9a6305ddc5ffb0c1a3797adbeb6eb861"
   },
   {
-    "id": "capsule-0540-52aa24e506",
+    "id": "capsule-0543-52aa24e506",
     "expression": "詰む・詰んだ",
     "reading": "つむ・つんだ",
     "types": [
@@ -27200,7 +27344,7 @@
     "raw_hash": "e5b8bb9f8fbdabac4b27a1588624731bb32c85f81fdc845d4042781cc620871c"
   },
   {
-    "id": "capsule-0541-c57440a2ce",
+    "id": "capsule-0544-c57440a2ce",
     "expression": "つよつよ",
     "reading": "",
     "types": [
@@ -27248,7 +27392,7 @@
     "raw_hash": "a7be0300f6139acb46449c8635c3f254fee126ec21fc6e1578e067d3759a33e4"
   },
   {
-    "id": "capsule-0542-2e9987adad",
+    "id": "capsule-0545-2e9987adad",
     "expression": "強火",
     "reading": "つよび",
     "types": [
@@ -27296,7 +27440,7 @@
     "raw_hash": "8653ee85587cbeab9a1ca83eae002613eb4d741a3c6c0b6386428793e51edad1"
   },
   {
-    "id": "capsule-0543-36230c0352",
+    "id": "capsule-0546-36230c0352",
     "expression": "釣りスレ",
     "reading": "つりすれ",
     "types": [
@@ -27344,7 +27488,7 @@
     "raw_hash": "efc37cbe71017e6cad1c06efbb052cb9e701aab708bedba99c537e437ecfebb6"
   },
   {
-    "id": "capsule-0544-099d5efb63",
+    "id": "capsule-0547-099d5efb63",
     "expression": "釣り堀",
     "reading": "つりぼり",
     "types": [
@@ -27401,7 +27545,7 @@
     "raw_hash": "2f1074f5f764016c114980f96f40b4d05589d979942ff00dfe771ac8a3ee08ce"
   },
   {
-    "id": "capsule-0545-d3dcf7f865",
+    "id": "capsule-0548-d3dcf7f865",
     "expression": "ツンウル",
     "reading": "",
     "types": [
@@ -27449,7 +27593,7 @@
     "raw_hash": "3455828ca2310cc51be7ee698e42fefcfc7aeedacc7f211e47a970fa75861ce7"
   },
   {
-    "id": "capsule-0546-93f5c14356",
+    "id": "capsule-0549-93f5c14356",
     "expression": "ツンギレ",
     "reading": "",
     "types": [
@@ -27497,7 +27641,7 @@
     "raw_hash": "2c754a9af79ebe36b174ed755647868ca024430ae3f8405f62407de0342e944a"
   },
   {
-    "id": "capsule-0547-04178b337c",
+    "id": "capsule-0550-04178b337c",
     "expression": "低浮上",
     "reading": "ていふじょう",
     "types": [
@@ -27545,7 +27689,7 @@
     "raw_hash": "f7e2006847499911da131ddc3fb05f4a8234ceef41599c2b61590549dcf95ac3"
   },
   {
-    "id": "capsule-0548-55a29ad4ca",
+    "id": "capsule-0551-55a29ad4ca",
     "expression": "てぇてぇ",
     "reading": "",
     "types": [
@@ -27603,7 +27747,7 @@
     "raw_hash": "71316f76172faf44744f70e1d18d1a0ea2a48c8393766c94de4ec1552cdb4ec5"
   },
   {
-    "id": "capsule-0549-9a89b718ac",
+    "id": "capsule-0552-9a89b718ac",
     "expression": "テクい",
     "reading": "",
     "types": [
@@ -27651,7 +27795,7 @@
     "raw_hash": "15a666057e58684cdb8df02e4c7a0f67c262c68d8a7e6e31f71ff3258296a6d2"
   },
   {
-    "id": "capsule-0550-167cc7d5ad",
+    "id": "capsule-0553-167cc7d5ad",
     "expression": "手のひらドリル",
     "reading": "てのひらどりる",
     "types": [
@@ -27709,7 +27853,7 @@
     "raw_hash": "c6a3bad611164ad1de8adc228530f4c2a6f3f5129cbdb713caa659b60f111abb"
   },
   {
-    "id": "capsule-0551-faa23a4620",
+    "id": "capsule-0554-faa23a4620",
     "expression": "てへぺろ",
     "reading": "",
     "types": [
@@ -27757,7 +27901,7 @@
     "raw_hash": "29c839b4473f424959b0c4a469ab05dbb365d857a96bf2ee515b64df1ead45f7"
   },
   {
-    "id": "capsule-0552-c0533e4559",
+    "id": "capsule-0555-c0533e4559",
     "expression": "~てり・~てりゅ",
     "reading": "",
     "types": [
@@ -27805,7 +27949,7 @@
     "raw_hash": "2923097c3e6780cd34cefe54dbb501c4935f47ea97fbc0b9464a9c57ec0a27fe"
   },
   {
-    "id": "capsule-0553-a6cf2738ae",
+    "id": "capsule-0556-a6cf2738ae",
     "expression": "手渡し",
     "reading": "てわたし",
     "types": [
@@ -27853,7 +27997,7 @@
     "raw_hash": "ff918654f0adcc1a7a7a80406d0faa9d9b7429f2652da9f14b3b132ed534ec0f"
   },
   {
-    "id": "capsule-0554-a1f4d1c0cb",
+    "id": "capsule-0557-a1f4d1c0cb",
     "expression": "天最高",
     "reading": "てんさいこう",
     "types": [
@@ -27901,7 +28045,7 @@
     "raw_hash": "1caad271be1c20f4cb2b8ef56665484f406118257c07e0deced49538410f495c"
   },
   {
-    "id": "capsule-0555-494b1aee97",
+    "id": "capsule-0558-494b1aee97",
     "expression": "転生モノ",
     "reading": "てんせいもの",
     "types": [
@@ -27949,7 +28093,7 @@
     "raw_hash": "386ff3ebf4dedb098f95880f7e036454f721b388f20531f6a8edc97338dc0fb4"
   },
   {
-    "id": "capsule-0556-81c2f2aa5a",
+    "id": "capsule-0559-81c2f2aa5a",
     "expression": "出会い厨",
     "reading": "であいちゅう",
     "types": [
@@ -28015,7 +28159,7 @@
     "raw_hash": "f2165f7c10e3611354a650b52953b059d05b34ecfa1092c76f0b9466dafe45c4"
   },
   {
-    "id": "capsule-0557-f29e01e181",
+    "id": "capsule-0560-f29e01e181",
     "expression": "ディグる",
     "reading": "",
     "types": [
@@ -28063,7 +28207,7 @@
     "raw_hash": "7f49626328e8658924f5fc1bfb157f58c12eb2234fe92d46e76312d515a3cc0e"
   },
   {
-    "id": "capsule-0558-1140df9dc0",
+    "id": "capsule-0561-1140df9dc0",
     "expression": "ディズる",
     "reading": "",
     "types": [
@@ -28111,7 +28255,7 @@
     "raw_hash": "407278560423719a974701aef4d49a10d0d22d0dbd9c37ed857537c1c2b9ea00"
   },
   {
-    "id": "capsule-0559-979533707f",
+    "id": "capsule-0562-979533707f",
     "expression": "デカドリンク",
     "reading": "",
     "types": [
@@ -28159,7 +28303,7 @@
     "raw_hash": "069ce8797f75dd52098081f770ef25b57d3aa49ae401b1797d6545635a8de16f"
   },
   {
-    "id": "capsule-0560-7f104673f3",
+    "id": "capsule-0563-7f104673f3",
     "expression": "溺愛 or 溺愛系",
     "reading": "できあいけい",
     "types": [
@@ -28207,7 +28351,7 @@
     "raw_hash": "cf3c598124e0b2a0d1065aa14ab78f69c539cf518d13dd31c19db53d8fb8a3c3"
   },
   {
-    "id": "capsule-0561-9812c032aa",
+    "id": "capsule-0564-9812c032aa",
     "expression": "できるとできないの間",
     "reading": "できるとできないのあいだ",
     "types": [
@@ -28255,7 +28399,7 @@
     "raw_hash": "317f9646ffc94e8de62b281988d7a8fc4e673fe8760eb2b77dbc8d82b4d2307f"
   },
   {
-    "id": "capsule-0562-2d8b3bc0b5",
+    "id": "capsule-0565-2d8b3bc0b5",
     "expression": "凸凹コンビ",
     "reading": "でこぼここんび",
     "types": [
@@ -28303,7 +28447,7 @@
     "raw_hash": "93fffa68c13e114f7bf8424c0b51e6ba35e58d9bd003274519abfc41e1dc13cb"
   },
   {
-    "id": "capsule-0563-9c8cfe233e",
+    "id": "capsule-0566-9c8cfe233e",
     "expression": "デニる",
     "reading": "",
     "types": [
@@ -28351,7 +28495,7 @@
     "raw_hash": "be6e02d48b2dfe349659cfeddc039bd63ae2e46484650ebf16e37668d172a3f1"
   },
   {
-    "id": "capsule-0564-ea9bf70cb0",
+    "id": "capsule-0567-ea9bf70cb0",
     "expression": "デフォ",
     "reading": "",
     "types": [
@@ -28453,7 +28597,7 @@
     "raw_hash": "2439744f07440412e187754012f532a0ee4403fae61ac932cb850e7ff21f8458"
   },
   {
-    "id": "capsule-0565-e53cd8c51c",
+    "id": "capsule-0568-e53cd8c51c",
     "expression": "デブラー",
     "reading": "",
     "types": [
@@ -28501,7 +28645,7 @@
     "raw_hash": "667a471b1a1ff969d4880d25cfc31bd8f50b48dcda40054d795377f8d181a5aa"
   },
   {
-    "id": "capsule-0566-04d0f461dc",
+    "id": "capsule-0569-04d0f461dc",
     "expression": "デマッター",
     "reading": "",
     "types": [
@@ -28549,7 +28693,7 @@
     "raw_hash": "1a2262b445fd7503f4f6547d4f3578208c62a78e7568359988981e4003ffd605"
   },
   {
-    "id": "capsule-0567-6e90c18f76",
+    "id": "capsule-0570-6e90c18f76",
     "expression": "天使界隈",
     "reading": "てんしかいわい",
     "types": [
@@ -28597,7 +28741,7 @@
     "raw_hash": "2b572fff07c54641c34e5e328a70969b45e1e35f009951ba18442bcfe8bc8597"
   },
   {
-    "id": "capsule-0568-60a94b11b8",
+    "id": "capsule-0571-60a94b11b8",
     "expression": "甜妹メイク",
     "reading": "てんめいめいく",
     "types": [
@@ -28635,7 +28779,7 @@
     "raw_hash": "6b3095026d5eb07ff36a387435efc7bbcf7281377ec7b559f4d771a8559711cc"
   },
   {
-    "id": "capsule-0569-dab2a7804f",
+    "id": "capsule-0572-dab2a7804f",
     "expression": "電凸",
     "reading": "でんとつ",
     "types": [
@@ -28683,7 +28827,7 @@
     "raw_hash": "8f8bbbe707cf6486a5169714a756709708f91fc15c0e20e06e2716a4a5c96a7f"
   },
   {
-    "id": "capsule-0570-02bbd60bb8",
+    "id": "capsule-0573-02bbd60bb8",
     "expression": "トゥアトゥン",
     "reading": "",
     "types": [
@@ -28731,7 +28875,7 @@
     "raw_hash": "9b047df3de71c34aa4dec8378b8ddbfc142b70cc07cdaf58f2b22d7b28a12fc1"
   },
   {
-    "id": "capsule-0571-217dec5d57",
+    "id": "capsule-0574-217dec5d57",
     "expression": "渡韓ごっこ",
     "reading": "とかんごっこ",
     "types": [
@@ -28779,7 +28923,7 @@
     "raw_hash": "eedb84ace1e5b14bec1543018735e5acf68f6028858e56d6b3d372b4ff06d3d3"
   },
   {
-    "id": "capsule-0572-f001b9f5d2",
+    "id": "capsule-0575-f001b9f5d2",
     "expression": "搭乗する",
     "reading": "とうじょうする",
     "types": [
@@ -28827,7 +28971,7 @@
     "raw_hash": "9a2632c82b5a4f0356a35ab56f472ed2f4395427e49fc1a7d04f1a54782f8cca"
   },
   {
-    "id": "capsule-0573-c9eebcaeb3",
+    "id": "capsule-0576-c9eebcaeb3",
     "expression": "蜥蜴の尻尾切り",
     "reading": "とかげのしっぽぎり",
     "types": [
@@ -28874,7 +29018,7 @@
     "raw_hash": "debd65afb36b1b683cb87b7109c861a9f6d23995abb3d7bb4459d53b50bdbefe"
   },
   {
-    "id": "capsule-0574-82b1b837c9",
+    "id": "capsule-0577-82b1b837c9",
     "expression": "特定班",
     "reading": "とくていはん",
     "types": [
@@ -28922,7 +29066,7 @@
     "raw_hash": "984a5041ff4670531b2840c743ab801af2cf881b0b4e3df459f03bab0f8312a9"
   },
   {
-    "id": "capsule-0575-ac8b944372",
+    "id": "capsule-0578-ac8b944372",
     "expression": "凸待ち",
     "reading": "とつまち",
     "types": [
@@ -28970,7 +29114,7 @@
     "raw_hash": "a0079496e0240c4f0946cff5e87257a19477f24d8cb72fb3c936fc82bb8c92db"
   },
   {
-    "id": "capsule-0576-a83bd9fb37",
+    "id": "capsule-0579-a83bd9fb37",
     "expression": "凸る",
     "reading": "とつる",
     "types": [
@@ -29018,7 +29162,7 @@
     "raw_hash": "96a7fa1469c9b0a1a60beb7864572418124c1fafd027808f3bf5f5da1cf11558"
   },
   {
-    "id": "capsule-0577-eb52395332",
+    "id": "capsule-0580-eb52395332",
     "expression": "突貫工事",
     "reading": "とっかんこうじ",
     "types": [
@@ -29066,7 +29210,7 @@
     "raw_hash": "3d736b698ab61125153387d4606b3516eefa319d16e414de05de06e543223f9c"
   },
   {
-    "id": "capsule-0578-16d95c8351",
+    "id": "capsule-0581-16d95c8351",
     "expression": "特級呪物",
     "reading": "とっきゅうじゅぶつ",
     "types": [
@@ -29114,7 +29258,7 @@
     "raw_hash": "db0e4ba4668ca2071941988202d597ae4507625e545ab0a61ba52eea5e2357fc"
   },
   {
-    "id": "capsule-0579-a4e56a6b8b",
+    "id": "capsule-0582-a4e56a6b8b",
     "expression": "ととのう",
     "reading": "",
     "types": [
@@ -29162,7 +29306,7 @@
     "raw_hash": "a65fa3b4cbfe108eca7b003a92792ddbfd5ba8e31170b9071a6dcd001cf422d4"
   },
   {
-    "id": "capsule-0580-370eeb048f",
+    "id": "capsule-0583-370eeb048f",
     "expression": "飛ぶぞ",
     "reading": "とぶぞ",
     "types": [
@@ -29210,7 +29354,7 @@
     "raw_hash": "3a5f42dbaa5f3c79cd54552d42c645cb3e26b53331d28e736d604a88f3e2a603"
   },
   {
-    "id": "capsule-0581-97a9cf86ba",
+    "id": "capsule-0584-97a9cf86ba",
     "expression": "トレカデコ",
     "reading": "",
     "types": [
@@ -29268,7 +29412,7 @@
     "raw_hash": "5cfa77496354c0999a2001fcc1cc751911c5897289b30e3c6c2f7c550e1dfe76"
   },
   {
-    "id": "capsule-0582-3eb40cd45d",
+    "id": "capsule-0585-3eb40cd45d",
     "expression": "撮れ高",
     "reading": "とれだか",
     "types": [
@@ -29326,7 +29470,7 @@
     "raw_hash": "f40fc37ba681eba56a3d34b5b11fac7f6717f3451e00ed43ed52a52e4e1c7030"
   },
   {
-    "id": "capsule-0583-cce4991761",
+    "id": "capsule-0586-cce4991761",
     "expression": "トレパク",
     "reading": "",
     "types": [
@@ -29384,7 +29528,7 @@
     "raw_hash": "9d5ecf4bcd54fad6987e23dc51e150659a18d2ec6e0095b4fa63ccc143b9b8e0"
   },
   {
-    "id": "capsule-0584-4410299a74",
+    "id": "capsule-0587-4410299a74",
     "expression": "友達推し活",
     "reading": "ともだちおしかつ",
     "types": [
@@ -29432,7 +29576,7 @@
     "raw_hash": "34650ac65ffd44b40243fc6008c806c75d3d2b6315d4e2d9840fb65ea9ddbd5e"
   },
   {
-    "id": "capsule-0585-5ad99eaa01",
+    "id": "capsule-0588-5ad99eaa01",
     "expression": "㌧クス",
     "reading": "",
     "types": [
@@ -29480,7 +29624,7 @@
     "raw_hash": "32d15beef5ec2f59f3f575d22eabafd7e307cf3d68fefafdae5590fef16b686c"
   },
   {
-    "id": "capsule-0586-a7ddce78f7",
+    "id": "capsule-0589-a7ddce78f7",
     "expression": "ドカ鬱横転ちゃんねるでしぬ",
     "reading": "どかうつおうてんちゃねるでしぬ",
     "types": [
@@ -29528,7 +29672,7 @@
     "raw_hash": "a98c72b42394a76f01e95f7a3e05c3def3014734266d6c1c86b9bbc03628c9a3"
   },
   {
-    "id": "capsule-0587-fb4c7594d1",
+    "id": "capsule-0590-fb4c7594d1",
     "expression": "ドカメロ or ドカメロい",
     "reading": "",
     "types": [
@@ -29576,7 +29720,7 @@
     "raw_hash": "61c23381e21fc58494295e4f36ec64bce4f8169b90742ff14634ca5518d250f2"
   },
   {
-    "id": "capsule-0588-8d2e7c010f",
+    "id": "capsule-0591-8d2e7c010f",
     "expression": "毒男",
     "reading": "どくおとこ",
     "types": [
@@ -29624,7 +29768,7 @@
     "raw_hash": "f14b953179461230ca375fd652ae28c1e984296ee42b7bc7e1ae728a5d885cbc"
   },
   {
-    "id": "capsule-0589-76bf8a3054",
+    "id": "capsule-0592-76bf8a3054",
     "expression": "どしはな",
     "reading": "",
     "types": [
@@ -29690,7 +29834,7 @@
     "raw_hash": "d135d82c9b4736687c9ad7e7b458118d84be48efd55858cdf697fcb5f9ec1bb2"
   },
   {
-    "id": "capsule-0590-823ea0bff2",
+    "id": "capsule-0593-823ea0bff2",
     "expression": "どっちの女の子にするか迷っている110年前の絵",
     "reading": "どっちのおんなのこにするかまよっている110ねんまえのえ",
     "types": [
@@ -29738,7 +29882,7 @@
     "raw_hash": "a102ac871a0cf1bd681a7ec6c6f506ea278ef029013c2a01b60a69a21fc81533"
   },
   {
-    "id": "capsule-0591-2704db0bc0",
+    "id": "capsule-0594-2704db0bc0",
     "expression": "ドトる",
     "reading": "",
     "types": [
@@ -29786,7 +29930,7 @@
     "raw_hash": "5fcf13e33d0694793cfc14739d0ecc18b1f9b2413629c03c3d1dfbacf6358ab4"
   },
   {
-    "id": "capsule-0592-3baf5617fd",
+    "id": "capsule-0595-3baf5617fd",
     "expression": "ドパい",
     "reading": "",
     "types": [
@@ -29834,7 +29978,7 @@
     "raw_hash": "cb4117d0b6f0ae12d3778a38040ebc40ca6b49176ae536ace5830db08b494f99"
   },
   {
-    "id": "capsule-0593-3df45e6f4a",
+    "id": "capsule-0596-3df45e6f4a",
     "expression": "ドパガキ",
     "reading": "",
     "types": [
@@ -29882,7 +30026,7 @@
     "raw_hash": "31f30cb216bfe91dfee72137c96ba2c62440d5a855932fdffe5d3a59ca64ed2b"
   },
   {
-    "id": "capsule-0594-a9bd90f3a8",
+    "id": "capsule-0597-a9bd90f3a8",
     "expression": "～ドリュー",
     "reading": "",
     "types": [
@@ -29930,7 +30074,7 @@
     "raw_hash": "b0341ca9fa0cffae7cab4d720eaceea6a205930a3b998e6f2554eddaa34c94a4"
   },
   {
-    "id": "capsule-0595-fa6b80c072",
+    "id": "capsule-0598-fa6b80c072",
     "expression": "ドレミの歌",
     "reading": "どれみのうた",
     "types": [
@@ -29978,7 +30122,7 @@
     "raw_hash": "8458c0a07521a2086984df4d4aadefe75c42a540d66fc3005255242bed9f07eb"
   },
   {
-    "id": "capsule-0596-5b7ad454af",
+    "id": "capsule-0599-5b7ad454af",
     "expression": "ドロンする",
     "reading": "",
     "types": [
@@ -30026,7 +30170,7 @@
     "raw_hash": "3586df4b64bccb02e66c0ee03d6d4ba700433da49ab71f888add1b5ca39affb9"
   },
   {
-    "id": "capsule-0597-988a3190b9",
+    "id": "capsule-0600-988a3190b9",
     "expression": "ドン勝",
     "reading": "どんかち",
     "types": [
@@ -30074,7 +30218,7 @@
     "raw_hash": "6b9cea6efa281654b2a6789c20df8398d8457291a5ecf91bb73b84c6cf6d9d4a"
   },
   {
-    "id": "capsule-0599-5f1f4a0744",
+    "id": "capsule-0602-5f1f4a0744",
     "expression": "なぁぜなぁぜ",
     "reading": "",
     "types": [
@@ -30122,7 +30266,7 @@
     "raw_hash": "ac3cfeef24a8ccf384c554d8c292719d96144d1945c6379a3a1b36dbf3fc3cfe"
   },
   {
-    "id": "capsule-0600-8fc036efb7",
+    "id": "capsule-0603-8fc036efb7",
     "expression": "ナイスパ",
     "reading": "",
     "types": [
@@ -30188,7 +30332,55 @@
     "raw_hash": "8d21098356b961e4838b5bf49a6117ed35ec745d40cdf1de7be6e27b6663c675"
   },
   {
-    "id": "capsule-0601-ea9911089c",
+    "id": "capsule-0604-d139fc4ca1",
+    "expression": "泣けなくて死ぬ",
+    "reading": "なけなくてしぬ",
+    "types": [
+      {
+        "number": null,
+        "value": "Phrase"
+      }
+    ],
+    "meanings": [
+      {
+        "number": null,
+        "value": "While literally meaning “I can’t cry and so I’m dead”, this is used to blow off sadness by expressing how funny it is that you can’t even be sad about something which is supposed to make you sad"
+      }
+    ],
+    "examples": [
+      {
+        "number": null,
+        "value": "彼氏と別れたけど、泣けなくて死ぬ (I broke up with my boyfriend lmao can’t even feel sad about it)"
+      }
+    ],
+    "notes": [],
+    "field_sequence": [
+      {
+        "kind": "type",
+        "number": null,
+        "value": "Phrase"
+      },
+      {
+        "kind": "meaning",
+        "number": null,
+        "value": "While literally meaning “I can’t cry and so I’m dead”, this is used to blow off sadness by expressing how funny it is that you can’t even be sad about something which is supposed to make you sad"
+      },
+      {
+        "kind": "example",
+        "number": null,
+        "value": "彼氏と別れたけど、泣けなくて死ぬ (I broke up with my boyfriend lmao can’t even feel sad about it)"
+      }
+    ],
+    "source": {
+      "url": "https://wesleycrobertson.wordpress.com/2026/12/08/explaining-the-2026-gyaru-words-of-the-year-list/#Nocry",
+      "post_id": 26724,
+      "fragment": "Nocry"
+    },
+    "raw_source_url": "https://wesleycrobertson.wordpress.com/?p=26724#Nocry",
+    "raw_hash": "504edc2147937c5a5d936916074d8642a2c47ad6e7ebfb61ecafaea700210fc9"
+  },
+  {
+    "id": "capsule-0605-ea9911089c",
     "expression": "生主",
     "reading": "なまぬし",
     "types": [
@@ -30236,55 +30428,7 @@
     "raw_hash": "522064a3547014ea7a63c7851f3fce1714301169ea97434af2cc8c4f6fecc33d"
   },
   {
-    "id": "capsule-0602-93f9e9273d",
-    "expression": "猫耳ピース",
-    "reading": "ねこみみぴーす",
-    "types": [
-      {
-        "number": null,
-        "value": "Noun"
-      }
-    ],
-    "meanings": [
-      {
-        "number": null,
-        "value": "To turn your fingers into peace signs and put them on your head to create cat ears"
-      }
-    ],
-    "examples": [
-      {
-        "number": null,
-        "value": "はい、猫耳ピースで写真撮ろう！ (Let’s do a cat-ear-peace picture)"
-      }
-    ],
-    "notes": [],
-    "field_sequence": [
-      {
-        "kind": "type",
-        "number": null,
-        "value": "Noun"
-      },
-      {
-        "kind": "meaning",
-        "number": null,
-        "value": "To turn your fingers into peace signs and put them on your head to create cat ears"
-      },
-      {
-        "kind": "example",
-        "number": null,
-        "value": "はい、猫耳ピースで写真撮ろう！ (Let’s do a cat-ear-peace picture)"
-      }
-    ],
-    "source": {
-      "url": "https://wesleycrobertson.wordpress.com/2024/04/30/japanese-slang-review-april-2024/#Neko",
-      "post_id": 11943,
-      "fragment": "Neko"
-    },
-    "raw_source_url": "https://wesleycrobertson.wordpress.com/?p=11943#Neko",
-    "raw_hash": "6a547fcd12d98a494732c701f0b3bd6f00db23b668191d67ba2993886861d15b"
-  },
-  {
-    "id": "capsule-0603-5ae6edbcc8",
+    "id": "capsule-0606-5ae6edbcc8",
     "expression": "投げ銭",
     "reading": "なげせん・なげぜに",
     "types": [
@@ -30332,7 +30476,7 @@
     "raw_hash": "ea63b502ed62fe71ecc6902bc9d0152105e102ae293e50997c0a5c09d8ced481"
   },
   {
-    "id": "capsule-0604-a36b7013cb",
+    "id": "capsule-0607-a36b7013cb",
     "expression": "夏厨",
     "reading": "なつちゅう",
     "types": [
@@ -30380,7 +30524,7 @@
     "raw_hash": "2c355f7b5385712297a51db97be2befcb471d2ea68296281e8d22039b9dfab05"
   },
   {
-    "id": "capsule-0605-e00ee9c492",
+    "id": "capsule-0608-e00ee9c492",
     "expression": "何を四天王",
     "reading": "なにをしてんのう",
     "types": [
@@ -30428,7 +30572,7 @@
     "raw_hash": "4f0d663a8c6dce2209f42aacc6113de1fd6115dba00b03517c77453bc1b72076"
   },
   {
-    "id": "capsule-0606-b802186a97",
+    "id": "capsule-0609-b802186a97",
     "expression": "何も起きないはずがなく",
     "reading": "なにもおきないはずがなく",
     "types": [
@@ -30476,7 +30620,7 @@
     "raw_hash": "678c03ce08034c613068c33263ae872a2f383c809dc40732c1a9da77d93fc4a8"
   },
   {
-    "id": "capsule-0607-d6b50a0990",
+    "id": "capsule-0610-d6b50a0990",
     "expression": "生首ヘアゴム",
     "reading": "なまくびへあごむ",
     "types": [
@@ -30524,7 +30668,7 @@
     "raw_hash": "43d8596e3e9166b55a2a42cfb0c5190a8f44891348f2666cf777deac6a0e6a27"
   },
   {
-    "id": "capsule-0608-f575b9705a",
+    "id": "capsule-0611-f575b9705a",
     "expression": "ナマポ",
     "reading": "",
     "types": [
@@ -30572,7 +30716,7 @@
     "raw_hash": "a2b75d151197acc3bf43f948ba0e04f1f3e871fd7be5b4e71a37606f56723eb3"
   },
   {
-    "id": "capsule-0609-87a68cab3e",
+    "id": "capsule-0612-87a68cab3e",
     "expression": "生モノ",
     "reading": "なまもの",
     "types": [
@@ -30620,7 +30764,7 @@
     "raw_hash": "1549df39e7bb66cb9737dbdd8771359addfe889fb5c0ab7756ecfbfd8167bcbc"
   },
   {
-    "id": "capsule-0610-9216cea140",
+    "id": "capsule-0613-9216cea140",
     "expression": "ナムジャドル",
     "reading": "",
     "types": [
@@ -30668,7 +30812,7 @@
     "raw_hash": "a6a7b9fff7bfcc5af9e2b913081e8b0c3bbc5a2f0a8d4b6a26251da1700192fc"
   },
   {
-    "id": "capsule-0611-77ba285a38",
+    "id": "capsule-0614-77ba285a38",
     "expression": "ナムジャ病",
     "reading": "なむじゃびょう",
     "types": [
@@ -30726,7 +30870,7 @@
     "raw_hash": "8070d0bb9c29cae880c7614ae21f687f001aa780f8c8a432cbd9b3db593da6f6"
   },
   {
-    "id": "capsule-0612-07d88aaffe",
+    "id": "capsule-0615-07d88aaffe",
     "expression": "舐めプ",
     "reading": "なめぷ",
     "types": [
@@ -30784,7 +30928,7 @@
     "raw_hash": "0ec5f9148ed76099d9fd033008b8c381f06be620399c0b66fe0c36f11bc56552"
   },
   {
-    "id": "capsule-0613-63b51cf1f1",
+    "id": "capsule-0616-63b51cf1f1",
     "expression": "なるはやで",
     "reading": "",
     "types": [
@@ -30832,7 +30976,7 @@
     "raw_hash": "2ecec5522226955ac299b02050573461bf4ec2883fa76a301c79f2f4b20dfbe8"
   },
   {
-    "id": "capsule-0614-9564d6d87d",
+    "id": "capsule-0617-9564d6d87d",
     "expression": "ナレシ",
     "reading": "",
     "types": [
@@ -30880,7 +31024,7 @@
     "raw_hash": "aafd99f9f509ffcf87fd65ef085db408248fa4980b6c5bc5779aba6fead05aac"
   },
   {
-    "id": "capsule-0615-1db14d1f8a",
+    "id": "capsule-0618-1db14d1f8a",
     "expression": "なろう系",
     "reading": "なろうけい",
     "types": [
@@ -30928,7 +31072,7 @@
     "raw_hash": "7b1471059711e4f606fb3cf2a8635ef5740da26b9db2587db9a73ed25323400b"
   },
   {
-    "id": "capsule-0616-31508c4ed4",
+    "id": "capsule-0619-31508c4ed4",
     "expression": "なんだが",
     "reading": "",
     "types": [
@@ -30976,7 +31120,7 @@
     "raw_hash": "c7457ea37cbf0c4b610069495dc8a098edf861502c5e5b41c495b469ea9d024b"
   },
   {
-    "id": "capsule-0617-aa377d82b2",
+    "id": "capsule-0620-aa377d82b2",
     "expression": "握る",
     "reading": "にぎる",
     "types": [
@@ -31024,7 +31168,7 @@
     "raw_hash": "25735fe3c4707c27bb51ef567c7221bed342d5e619b8034d8c8b751e31e1e448"
   },
   {
-    "id": "capsule-0618-90de812f7c",
+    "id": "capsule-0621-90de812f7c",
     "expression": "ニコイチ",
     "reading": "",
     "types": [
@@ -31082,7 +31226,7 @@
     "raw_hash": "5c6b53e0f2ef20854bbd8f8dea296d911a31537897376159799ff382cf09e032"
   },
   {
-    "id": "capsule-0619-55965bc4dd",
+    "id": "capsule-0622-55965bc4dd",
     "expression": "ニコ厨",
     "reading": "にこちゅう",
     "types": [
@@ -31139,7 +31283,7 @@
     "raw_hash": "fa448b3d1383f077dfac9aabf8d93a05af1fedcfa2a80ff76df632c77c6498d9"
   },
   {
-    "id": "capsule-0620-6d0b454393",
+    "id": "capsule-0623-6d0b454393",
     "expression": "ニシパ",
     "reading": "",
     "types": [
@@ -31187,7 +31331,7 @@
     "raw_hash": "3fa97e1ab879287cc9a0267216c5874a56ab043a7335bb2ebab244129a49a539"
   },
   {
-    "id": "capsule-0621-525a891e86",
+    "id": "capsule-0624-525a891e86",
     "expression": "二大禁",
     "reading": "にだいきん",
     "types": [
@@ -31235,7 +31379,7 @@
     "raw_hash": "6b75c0ae015ea1e5bf678cb065d0283a95db9ce94ea041b40a71b9038537cce9"
   },
   {
-    "id": "capsule-0622-deebe2bef1",
+    "id": "capsule-0625-deebe2bef1",
     "expression": "にわか",
     "reading": "",
     "types": [
@@ -31283,7 +31427,64 @@
     "raw_hash": "ce965f5aaa590a17c3495961df7a4602ba81163ae7213f5582825375ff4e05db"
   },
   {
-    "id": "capsule-0623-70c9a64923",
+    "id": "capsule-0626-595d800337",
+    "expression": "にゃす",
+    "reading": "",
+    "types": [
+      {
+        "number": null,
+        "value": "Sentence ending, utterance"
+      }
+    ],
+    "meanings": [
+      {
+        "number": 1,
+        "value": "A meaningless ending attached to sentences to make them cuter or lighter sounding (see also にょ)"
+      },
+      {
+        "number": 2,
+        "value": "An utterance expressing understanding or confirmation"
+      }
+    ],
+    "examples": [
+      {
+        "number": null,
+        "value": "「ありがとにゃーす！」「にゃーす！」(“Thanks!” “Yup!”)"
+      }
+    ],
+    "notes": [],
+    "field_sequence": [
+      {
+        "kind": "type",
+        "number": null,
+        "value": "Sentence ending, utterance"
+      },
+      {
+        "kind": "meaning",
+        "number": 1,
+        "value": "A meaningless ending attached to sentences to make them cuter or lighter sounding (see also にょ)"
+      },
+      {
+        "kind": "meaning",
+        "number": 2,
+        "value": "An utterance expressing understanding or confirmation"
+      },
+      {
+        "kind": "example",
+        "number": null,
+        "value": "「ありがとにゃーす！」「にゃーす！」(“Thanks!” “Yup!”)"
+      }
+    ],
+    "source": {
+      "url": "https://wesleycrobertson.wordpress.com/2026/12/08/explaining-the-2026-gyaru-words-of-the-year-list/#Nya",
+      "post_id": 26724,
+      "fragment": "Nya"
+    },
+    "raw_source_url": "https://wesleycrobertson.wordpress.com/?p=26724#Nya",
+    "raw_hash": "94953c82777177a5a08e4f8234a4dfae776a44d898778610676dc0ca1ac9223b"
+  },
+  {
+    "id": "capsule-0627-70c9a64923",
     "expression": "にゃんにゃん",
     "reading": "",
     "types": [
@@ -31340,7 +31541,7 @@
     "raw_hash": "cf4f66c52c605e3e38ba218375d94b4b80b31cfe00183f70c0e0af98fe269df3"
   },
   {
-    "id": "capsule-0624-6a65663780",
+    "id": "capsule-0628-6a65663780",
     "expression": "入村",
     "reading": "にゅうそん",
     "types": [
@@ -31398,7 +31599,64 @@
     "raw_hash": "6cdbecb6cb2bcef05a95505d19c93e362755de8d13c67d19beff0a6255f59554"
   },
   {
-    "id": "capsule-0625-acc83e345a",
+    "id": "capsule-0629-77af01a242",
+    "expression": "にょ",
+    "reading": "",
+    "types": [
+      {
+        "number": null,
+        "value": "Sentence ending, utterance"
+      }
+    ],
+    "meanings": [
+      {
+        "number": 1,
+        "value": "A meaningless ending attached to sentences to make them cuter or lighter sounding (see also にゃす)"
+      },
+      {
+        "number": 2,
+        "value": "An utterance expressing understanding or confirmation"
+      }
+    ],
+    "examples": [
+      {
+        "number": null,
+        "value": "「おはにょ! 今日は駅でいい？」「にょ」(“Good morning! Is the station okay for today?” “Yup”)"
+      }
+    ],
+    "notes": [],
+    "field_sequence": [
+      {
+        "kind": "type",
+        "number": null,
+        "value": "Sentence ending, utterance"
+      },
+      {
+        "kind": "meaning",
+        "number": 1,
+        "value": "A meaningless ending attached to sentences to make them cuter or lighter sounding (see also にゃす)"
+      },
+      {
+        "kind": "meaning",
+        "number": 2,
+        "value": "An utterance expressing understanding or confirmation"
+      },
+      {
+        "kind": "example",
+        "number": null,
+        "value": "「おはにょ! 今日は駅でいい？」「にょ」(“Good morning! Is the station okay for today?” “Yup”)"
+      }
+    ],
+    "source": {
+      "url": "https://wesleycrobertson.wordpress.com/2026/12/08/explaining-the-2026-gyaru-words-of-the-year-list/#Nya",
+      "post_id": 26724,
+      "fragment": "Nya"
+    },
+    "raw_source_url": "https://wesleycrobertson.wordpress.com/?p=26724#Nya",
+    "raw_hash": "81abf66993c09431c0254962853cf51dbce393d7d10def1ad73872714f314d58"
+  },
+  {
+    "id": "capsule-0630-acc83e345a",
     "expression": "ぬい",
     "reading": "",
     "types": [
@@ -31456,7 +31714,7 @@
     "raw_hash": "12f1bf30ccb42d1f78d35d518836ceeb007f9309040dab6a3078c0f1fdcfd79d"
   },
   {
-    "id": "capsule-0626-6a6e4749ce",
+    "id": "capsule-0631-6a6e4749ce",
     "expression": "ぬい服",
     "reading": "ぬいふく",
     "types": [
@@ -31504,7 +31762,7 @@
     "raw_hash": "09b3d157c59404f172ebd2dc772d27ff9a5a16e34ca7c8220e63843107329073"
   },
   {
-    "id": "capsule-0627-4a48613dbf",
+    "id": "capsule-0632-4a48613dbf",
     "expression": "ぬいポーチ",
     "reading": "",
     "types": [
@@ -31552,7 +31810,7 @@
     "raw_hash": "6e9646e487c136f5e038b35a940cd78ed19f90977b230a47c707afee181ce88f"
   },
   {
-    "id": "capsule-0628-b2576d4433",
+    "id": "capsule-0633-b2576d4433",
     "expression": "ヌクモリティ",
     "reading": "",
     "types": [
@@ -31600,7 +31858,7 @@
     "raw_hash": "16231082a219a9b364bde6062c747a58bab98495f826d32759a15b66b184f1ad"
   },
   {
-    "id": "capsule-0629-b41524f8a7",
+    "id": "capsule-0634-b41524f8a7",
     "expression": "ぬこ",
     "reading": "",
     "types": [
@@ -31648,7 +31906,7 @@
     "raw_hash": "8df8022be27b54a1bab7a278063bd1e7f764ef5d246b83dd3f914613c0bf4282"
   },
   {
-    "id": "capsule-0630-c75eba5347",
+    "id": "capsule-0635-c75eba5347",
     "expression": "ヌッパン",
     "reading": "",
     "types": [
@@ -31696,7 +31954,7 @@
     "raw_hash": "0f2d0f7d85c2be40b0627b19c27d199498c8e57adcb9baa2bd0049825cc5468a"
   },
   {
-    "id": "capsule-0631-e821069309",
+    "id": "capsule-0636-e821069309",
     "expression": "沼",
     "reading": "ぬま",
     "types": [
@@ -31762,7 +32020,7 @@
     "raw_hash": "82caaf5219a7ef1aedde774049a00a12c18ddd9d7c95dfc7f0b6b83bc7fd6225"
   },
   {
-    "id": "capsule-0632-e6bc1013e9",
+    "id": "capsule-0637-e6bc1013e9",
     "expression": "ヌルゲー",
     "reading": "",
     "types": [
@@ -31828,7 +32086,7 @@
     "raw_hash": "3720d92f45d5befc414d34cd19a8a56b260aed2a7190af8b58b3e0672dbc43c9"
   },
   {
-    "id": "capsule-0633-bdb34bcc80",
+    "id": "capsule-0638-bdb34bcc80",
     "expression": "ぬるぽ",
     "reading": "",
     "types": [
@@ -31885,7 +32143,7 @@
     "raw_hash": "48e16ec6af870112b325210a288df38fcb1f5c9f1995fa47066be5d4be34558a"
   },
   {
-    "id": "capsule-0634-f81999d121",
+    "id": "capsule-0639-f81999d121",
     "expression": "ヌン活",
     "reading": "ぬんかつ",
     "types": [
@@ -31933,7 +32191,7 @@
     "raw_hash": "023473fdf665b5a7bfd32882634548c726258facca660875b10e094cdac30e94"
   },
   {
-    "id": "capsule-0635-7b2b660f50",
+    "id": "capsule-0640-7b2b660f50",
     "expression": "ねぇハドラー、どうなってるの？",
     "reading": "",
     "types": [
@@ -31981,7 +32239,7 @@
     "raw_hash": "e58e4dbdc6831fd9338bafa84dec18d1c6c3579a2777e7b3110a23a045cf2227"
   },
   {
-    "id": "capsule-0636-1f5bd10068",
+    "id": "capsule-0641-1f5bd10068",
     "expression": "ネカマ",
     "reading": "",
     "types": [
@@ -32029,7 +32287,7 @@
     "raw_hash": "ff30e5e4209b61a80bb89eea80acd75a35f0b6327ec5df41b3b62a75f71e2287"
   },
   {
-    "id": "capsule-0637-8b39173dc2",
+    "id": "capsule-0642-8b39173dc2",
     "expression": "猫系女子",
     "reading": "ねこけいじょし",
     "types": [
@@ -32077,7 +32335,7 @@
     "raw_hash": "578aaaee2138ac71496a98ac038d1eb0f04f6006564aa58593d230243c0f2609"
   },
   {
-    "id": "capsule-0638-68cfa4544c",
+    "id": "capsule-0643-68cfa4544c",
     "expression": "猫吸い",
     "reading": "ねこすい",
     "types": [
@@ -32125,7 +32383,55 @@
     "raw_hash": "3562d03a8c0110f509ba181061035018340fb28a88b0fcdcde812b1dd9a742d5"
   },
   {
-    "id": "capsule-0639-472644abb4",
+    "id": "capsule-0644-93f9e9273d",
+    "expression": "猫耳ピース",
+    "reading": "ねこみみぴーす",
+    "types": [
+      {
+        "number": null,
+        "value": "Noun"
+      }
+    ],
+    "meanings": [
+      {
+        "number": null,
+        "value": "To turn your fingers into peace signs and put them on your head to create cat ears"
+      }
+    ],
+    "examples": [
+      {
+        "number": null,
+        "value": "はい、猫耳ピースで写真撮ろう！ (Let’s do a cat-ear-peace picture)"
+      }
+    ],
+    "notes": [],
+    "field_sequence": [
+      {
+        "kind": "type",
+        "number": null,
+        "value": "Noun"
+      },
+      {
+        "kind": "meaning",
+        "number": null,
+        "value": "To turn your fingers into peace signs and put them on your head to create cat ears"
+      },
+      {
+        "kind": "example",
+        "number": null,
+        "value": "はい、猫耳ピースで写真撮ろう！ (Let’s do a cat-ear-peace picture)"
+      }
+    ],
+    "source": {
+      "url": "https://wesleycrobertson.wordpress.com/2024/04/30/japanese-slang-review-april-2024/#Neko",
+      "post_id": 11943,
+      "fragment": "Neko"
+    },
+    "raw_source_url": "https://wesleycrobertson.wordpress.com/?p=11943#Neko",
+    "raw_hash": "6a547fcd12d98a494732c701f0b3bd6f00db23b668191d67ba2993886861d15b"
+  },
+  {
+    "id": "capsule-0645-472644abb4",
     "expression": "ネット乞食",
     "reading": "ねっとこじき",
     "types": [
@@ -32173,7 +32479,7 @@
     "raw_hash": "3990cf360402f2cdd2424940ee13206f30a30c401b75eb8fd8a56f6361f82f49"
   },
   {
-    "id": "capsule-0640-7137d7eca2",
+    "id": "capsule-0646-7137d7eca2",
     "expression": "ネップリ",
     "reading": "",
     "types": [
@@ -32221,7 +32527,7 @@
     "raw_hash": "3eb41e0405bace4c1c83d8539c364ef43bbb3f01895ad1fce32632e5f347cdae"
   },
   {
-    "id": "capsule-0641-449b7c51cb",
+    "id": "capsule-0647-449b7c51cb",
     "expression": "ネナベ",
     "reading": "",
     "types": [
@@ -32269,7 +32575,7 @@
     "raw_hash": "4e503456d613120649d8ccf9f926d74879d38758b30bdfebecff41a6eedee003"
   },
   {
-    "id": "capsule-0642-df508b5139",
+    "id": "capsule-0648-df508b5139",
     "expression": "ネ喪",
     "reading": "ねも",
     "types": [
@@ -32317,7 +32623,7 @@
     "raw_hash": "55c06f1edac215e0495540e8872b69b48b798dcdbe0f733e11a21e62a31b4977"
   },
   {
-    "id": "capsule-0643-3b98580654",
+    "id": "capsule-0649-3b98580654",
     "expression": "年間パス#年生",
     "reading": "ねんかんパス「＃」ねんせい",
     "types": [
@@ -32365,7 +32671,7 @@
     "raw_hash": "9894fd16b96d6f327633bf42e871fb398e84c962d5f63ce788ad5bcd39e8079c"
   },
   {
-    "id": "capsule-0644-510979bf74",
+    "id": "capsule-0650-510979bf74",
     "expression": "年齢操作",
     "reading": "ねんれいそうさ",
     "types": [
@@ -32413,7 +32719,7 @@
     "raw_hash": "4d4cd174152720411f2b8d1fc80c58a171de951ed7311c8293b0b1cf4ac9241c"
   },
   {
-    "id": "capsule-0645-ec97b76d3f",
+    "id": "capsule-0651-ec97b76d3f",
     "expression": "寝技",
     "reading": "ねわざ",
     "types": [
@@ -32461,7 +32767,7 @@
     "raw_hash": "1839d49775ab5831a1cbb4b6d2254b1a4896c469f59ec45e2a850376f193766d"
   },
   {
-    "id": "capsule-0646-82a6927101",
+    "id": "capsule-0652-82a6927101",
     "expression": "脳死周回",
     "reading": "のうししゅうかい",
     "types": [
@@ -32509,7 +32815,7 @@
     "raw_hash": "ad42ba4f8da3a32c8322f1ec489d52d4b5e4445d48a9f71eb4e1289fd821c555"
   },
   {
-    "id": "capsule-0647-c4859975ff",
+    "id": "capsule-0653-c4859975ff",
     "expression": "[Xは]飲みもの・飲める[X]",
     "reading": "のみもの・のめる",
     "types": [
@@ -32557,7 +32863,7 @@
     "raw_hash": "1b0029935a0d3debe86b36bc34e488fac56b1ec454b576131723f028b96cc5fb"
   },
   {
-    "id": "capsule-0648-ec7698ff38",
+    "id": "capsule-0654-ec7698ff38",
     "expression": "野良",
     "reading": "のら",
     "types": [
@@ -32605,7 +32911,7 @@
     "raw_hash": "ebea151c4c3e2bfb72427de42599a850b16dfb3496a4c1f74318048ff85eac22"
   },
   {
-    "id": "capsule-0649-73f87939ef",
+    "id": "capsule-0655-73f87939ef",
     "expression": "ノリサメ",
     "reading": "",
     "types": [
@@ -32653,7 +32959,7 @@
     "raw_hash": "ad133794d8a558b258ffa1384b1b22c473678ae43251ac064e7ac6a5b09fd683"
   },
   {
-    "id": "capsule-0651-fa99198679",
+    "id": "capsule-0657-fa99198679",
     "expression": "ハートの中に入ったよポーズ",
     "reading": "はーとのなかにはいったよぽーず",
     "types": [
@@ -32701,7 +33007,7 @@
     "raw_hash": "a9d546844abcb2fe274ae6abb7f02af5436303b22110db386fd0c77a08ce3944"
   },
   {
-    "id": "capsule-0652-d4acd97846",
+    "id": "capsule-0658-d4acd97846",
     "expression": "[NOUN]廃人",
     "reading": "はいじん",
     "types": [
@@ -32759,7 +33065,7 @@
     "raw_hash": "f38dfbe1e480dd0ffb6351a6fb9aeb6229110bfbab7617a165ca14886f98fd92"
   },
   {
-    "id": "capsule-0653-75b5cc4b9d",
+    "id": "capsule-0659-75b5cc4b9d",
     "expression": "配布芸",
     "reading": "はいふげい",
     "types": [
@@ -32807,7 +33113,7 @@
     "raw_hash": "fdf2e994c671ceb67714549aa208dc988b0e8de5b2bddb76b28d2ba7cf241f3a"
   },
   {
-    "id": "capsule-0654-d68809fa63",
+    "id": "capsule-0660-d68809fa63",
     "expression": "好きハオ",
     "reading": "はお",
     "types": [
@@ -32936,7 +33242,7 @@
     "raw_hash": "57ecb4bed76c616e1b030e351e0e8c29fbaad71421f7e51104a3d40dff43e917"
   },
   {
-    "id": "capsule-0655-c5b8c759d8",
+    "id": "capsule-0661-c5b8c759d8",
     "expression": "はかコス",
     "reading": "",
     "types": [
@@ -32984,7 +33290,7 @@
     "raw_hash": "0485f5757b701f7f2c210296404c034f0ea4b4fc224186c514a39b881266a9c4"
   },
   {
-    "id": "capsule-0656-bff8831bf1",
+    "id": "capsule-0662-bff8831bf1",
     "expression": "箱推し",
     "reading": "はこおし",
     "types": [
@@ -33032,7 +33338,7 @@
     "raw_hash": "20059a099e9ce9d535239b06f18ca28a5a254c9927b85c62e94167bf56c1e3c5"
   },
   {
-    "id": "capsule-0657-e17dbfda74",
+    "id": "capsule-0663-e17dbfda74",
     "expression": "働きたくないでござる",
     "reading": "はたらきたくないでござる",
     "types": [
@@ -33080,7 +33386,7 @@
     "raw_hash": "a2e7f0405a5798a8d85d949d443186234f3dfa2d567820993b002a5bf3c12710"
   },
   {
-    "id": "capsule-0658-0dd92b8050",
+    "id": "capsule-0664-0dd92b8050",
     "expression": "花吐き病",
     "reading": "はなはきびょう",
     "types": [
@@ -33128,7 +33434,7 @@
     "raw_hash": "7e3b992bf316b43fa24013623ec1165c254b2a7abb20bf485a7d65b05ad30c25"
   },
   {
-    "id": "capsule-0659-6684b9712a",
+    "id": "capsule-0665-6684b9712a",
     "expression": "羽ばたいてるね",
     "reading": "はばたいてるね",
     "types": [
@@ -33176,7 +33482,7 @@
     "raw_hash": "76dc251e3db57884934e46d8b1def517f7e6a44db09975f88e2bf73ce18801ae"
   },
   {
-    "id": "capsule-0660-a0d3fd559e",
+    "id": "capsule-0666-a0d3fd559e",
     "expression": "はみ出していく",
     "reading": "",
     "types": [
@@ -33224,7 +33530,7 @@
     "raw_hash": "142cf633158b59666a278d7bc3b162c95a0b1aa1683a4b0da840e9668d11e15b"
   },
   {
-    "id": "capsule-0661-8afcf0f568",
+    "id": "capsule-0667-8afcf0f568",
     "expression": "半ドン",
     "reading": "はんどん",
     "types": [
@@ -33272,7 +33578,7 @@
     "raw_hash": "99322128cbb8a638eda3dc89fe031379b3465ac3cfb1258e563dcb7369983a16"
   },
   {
-    "id": "capsule-0662-27155c0c2d",
+    "id": "capsule-0668-27155c0c2d",
     "expression": "バチギレ案件",
     "reading": "ばちぎれあんけん",
     "types": [
@@ -33320,7 +33626,7 @@
     "raw_hash": "6537f7314922777bee7e1b866f3e58733249192473f2bcffaa6364ec13657ae0"
   },
   {
-    "id": "capsule-0663-6681e24d86",
+    "id": "capsule-0669-6681e24d86",
     "expression": "板",
     "reading": "ばん",
     "types": [
@@ -33368,7 +33674,7 @@
     "raw_hash": "896f2aa2a418e0f037a03899749d1e3acc43295cc1c6b66ccff92f2e0dae988f"
   },
   {
-    "id": "capsule-0664-ee35b01c0e",
+    "id": "capsule-0670-ee35b01c0e",
     "expression": "パモさん構文",
     "reading": "パモさんこうぶん",
     "types": [
@@ -33416,7 +33722,7 @@
     "raw_hash": "57f3b7d1a5665bbaa713613883a834ac884e09bfd9fa1a95540c3262c188c3c2"
   },
   {
-    "id": "capsule-0665-a8bc3d5470",
+    "id": "capsule-0671-a8bc3d5470",
     "expression": "ひとカラ",
     "reading": "",
     "types": [
@@ -33464,7 +33770,7 @@
     "raw_hash": "01e6b76f507464def7fc3051732c605a36d195628dee889816203825b7875f50"
   },
   {
-    "id": "capsule-0666-927c5dccd0",
+    "id": "capsule-0672-927c5dccd0",
     "expression": "バーボンハウス",
     "reading": "",
     "types": [
@@ -33512,7 +33818,7 @@
     "raw_hash": "42e9538e24eee4ff3711e016aa2139aec945e5bbdbb8d9c93d1f88b0f8fd5a81"
   },
   {
-    "id": "capsule-0667-732769a17f",
+    "id": "capsule-0673-732769a17f",
     "expression": "バイブス",
     "reading": "",
     "types": [
@@ -33570,7 +33876,55 @@
     "raw_hash": "366a5c18ce638b9c12e6a96c038853ca40340b5a163579ea81ef9cffa3277493"
   },
   {
-    "id": "capsule-0668-e17ba77484",
+    "id": "capsule-0674-feb3f1c364",
+    "expression": "バ嫌",
+    "reading": "ばいや・ばけん",
+    "types": [
+      {
+        "number": null,
+        "value": "Phrase"
+      }
+    ],
+    "meanings": [
+      {
+        "number": null,
+        "value": "Disliking your part time job"
+      }
+    ],
+    "examples": [
+      {
+        "number": null,
+        "value": "まだバ嫌じゃないけど最近あまり楽しくない (I don’t hate my part-time gig yet but it’s not fun lately)"
+      }
+    ],
+    "notes": [],
+    "field_sequence": [
+      {
+        "kind": "type",
+        "number": null,
+        "value": "Phrase"
+      },
+      {
+        "kind": "meaning",
+        "number": null,
+        "value": "Disliking your part time job"
+      },
+      {
+        "kind": "example",
+        "number": null,
+        "value": "まだバ嫌じゃないけど最近あまり楽しくない (I don’t hate my part-time gig yet but it’s not fun lately)"
+      }
+    ],
+    "source": {
+      "url": "https://wesleycrobertson.wordpress.com/2026/05/31/japanese-slang-review-may-2026/#Notbasashi",
+      "post_id": 23768,
+      "fragment": "Notbasashi"
+    },
+    "raw_source_url": "https://wesleycrobertson.wordpress.com/?p=23768&preview=true#Notbasashi",
+    "raw_hash": "00db0edbc89755ff4580b371147df30e3fff2ec3d5b92b94efde094d1a87ac99"
+  },
+  {
+    "id": "capsule-0675-e17ba77484",
     "expression": "バウムクーヘンエンド",
     "reading": "",
     "types": [
@@ -33618,7 +33972,55 @@
     "raw_hash": "b917e72c912a1536ed42599424ba43c525ad221dd3b5367d0e033acb599889fd"
   },
   {
-    "id": "capsule-0669-cecd697cd9",
+    "id": "capsule-0676-7e64bc696e",
+    "expression": "バおわ",
+    "reading": "ばおわ",
+    "types": [
+      {
+        "number": null,
+        "value": "Phrase"
+      }
+    ],
+    "meanings": [
+      {
+        "number": null,
+        "value": "Part time job is done"
+      }
+    ],
+    "examples": [
+      {
+        "number": null,
+        "value": "バおわだからすぐ行くよ (Just got of my part-time job, heading over now)"
+      }
+    ],
+    "notes": [],
+    "field_sequence": [
+      {
+        "kind": "type",
+        "number": null,
+        "value": "Phrase"
+      },
+      {
+        "kind": "meaning",
+        "number": null,
+        "value": "Part time job is done"
+      },
+      {
+        "kind": "example",
+        "number": null,
+        "value": "バおわだからすぐ行くよ (Just got of my part-time job, heading over now)"
+      }
+    ],
+    "source": {
+      "url": "https://wesleycrobertson.wordpress.com/2026/05/31/japanese-slang-review-may-2026/#Notbasashi",
+      "post_id": 23768,
+      "fragment": "Notbasashi"
+    },
+    "raw_source_url": "https://wesleycrobertson.wordpress.com/?p=23768&preview=true#Notbasashi",
+    "raw_hash": "269ccca07bb6e63189fb874094b118d0a541cdb65004d35c9648db29d58b3f4e"
+  },
+  {
+    "id": "capsule-0677-cecd697cd9",
     "expression": "バウンドコーデ",
     "reading": "",
     "types": [
@@ -33666,7 +34068,7 @@
     "raw_hash": "0671f3d285e12dcb6448a39f9b718c4e5329ff38e939d671cf267fcbd2216c6b"
   },
   {
-    "id": "capsule-0670-8b7992d2c6",
+    "id": "capsule-0678-8b7992d2c6",
     "expression": "バカッタ",
     "reading": "",
     "types": [
@@ -33714,7 +34116,7 @@
     "raw_hash": "fd6dd3b53c70fc999bc0d7c14f25d66b98aae4524bf2c84c8a475612e37017ee"
   },
   {
-    "id": "capsule-0671-464226d4cc",
+    "id": "capsule-0679-464226d4cc",
     "expression": "爆イケ",
     "reading": "ばくいけ",
     "types": [
@@ -33762,7 +34164,7 @@
     "raw_hash": "3ff73e3db023319fdd548edb34e11ac8c0485438e7f18a8d6f1cc1eb8c259619"
   },
   {
-    "id": "capsule-0672-b6bc0e1946",
+    "id": "capsule-0680-b6bc0e1946",
     "expression": "爆死する",
     "reading": "ばくし",
     "types": [
@@ -33810,7 +34212,7 @@
     "raw_hash": "0c228b8f839b215e9e7f41244b80a75f2ccbd8534ca468f90053e2f645b46e9d"
   },
   {
-    "id": "capsule-0673-69437a5d64",
+    "id": "capsule-0681-69437a5d64",
     "expression": "爆誕する",
     "reading": "ばくたん",
     "types": [
@@ -33894,103 +34296,7 @@
     "raw_hash": "11c8b948bc8aa41c8fd69450ac14f94661644f38f7502ccffdffcdf13e2fc934"
   },
   {
-    "id": "capsule-0674-feb3f1c364",
-    "expression": "バ嫌",
-    "reading": "ばいや・ばけん",
-    "types": [
-      {
-        "number": null,
-        "value": "Phrase"
-      }
-    ],
-    "meanings": [
-      {
-        "number": null,
-        "value": "Disliking your part time job"
-      }
-    ],
-    "examples": [
-      {
-        "number": null,
-        "value": "まだバ嫌じゃないけど最近あまり楽しくない (I don’t hate my part-time gig yet but it’s not fun lately)"
-      }
-    ],
-    "notes": [],
-    "field_sequence": [
-      {
-        "kind": "type",
-        "number": null,
-        "value": "Phrase"
-      },
-      {
-        "kind": "meaning",
-        "number": null,
-        "value": "Disliking your part time job"
-      },
-      {
-        "kind": "example",
-        "number": null,
-        "value": "まだバ嫌じゃないけど最近あまり楽しくない (I don’t hate my part-time gig yet but it’s not fun lately)"
-      }
-    ],
-    "source": {
-      "url": "https://wesleycrobertson.wordpress.com/2026/05/31/japanese-slang-review-may-2026/#Notbasashi",
-      "post_id": 23768,
-      "fragment": "Notbasashi"
-    },
-    "raw_source_url": "https://wesleycrobertson.wordpress.com/?p=23768&preview=true#Notbasashi",
-    "raw_hash": "00db0edbc89755ff4580b371147df30e3fff2ec3d5b92b94efde094d1a87ac99"
-  },
-  {
-    "id": "capsule-0675-7e64bc696e",
-    "expression": "バおわ",
-    "reading": "ばおわ",
-    "types": [
-      {
-        "number": null,
-        "value": "Phrase"
-      }
-    ],
-    "meanings": [
-      {
-        "number": null,
-        "value": "Part time job is done"
-      }
-    ],
-    "examples": [
-      {
-        "number": null,
-        "value": "バおわだからすぐ行くよ (Just got of my part-time job, heading over now)"
-      }
-    ],
-    "notes": [],
-    "field_sequence": [
-      {
-        "kind": "type",
-        "number": null,
-        "value": "Phrase"
-      },
-      {
-        "kind": "meaning",
-        "number": null,
-        "value": "Part time job is done"
-      },
-      {
-        "kind": "example",
-        "number": null,
-        "value": "バおわだからすぐ行くよ (Just got of my part-time job, heading over now)"
-      }
-    ],
-    "source": {
-      "url": "https://wesleycrobertson.wordpress.com/2026/05/31/japanese-slang-review-may-2026/#Notbasashi",
-      "post_id": 23768,
-      "fragment": "Notbasashi"
-    },
-    "raw_source_url": "https://wesleycrobertson.wordpress.com/?p=23768&preview=true#Notbasashi",
-    "raw_hash": "269ccca07bb6e63189fb874094b118d0a541cdb65004d35c9648db29d58b3f4e"
-  },
-  {
-    "id": "capsule-0676-9d5212aae4",
+    "id": "capsule-0682-9d5212aae4",
     "expression": "バ先",
     "reading": "ばさき",
     "types": [
@@ -34038,7 +34344,7 @@
     "raw_hash": "00722d7c609481243fcfd7e23a38b2020bcea7c97340df9c00bef02a5f241b3e"
   },
   {
-    "id": "capsule-0677-1b021f360c",
+    "id": "capsule-0683-1b021f360c",
     "expression": "バ向",
     "reading": "ばむ",
     "types": [
@@ -34086,7 +34392,7 @@
     "raw_hash": "2455d6d0267053e93bce9eff0a5139afd0ee0dc13c5c04d390ea7d168ef8866f"
   },
   {
-    "id": "capsule-0678-0582451e0a",
+    "id": "capsule-0684-0582451e0a",
     "expression": "バ畜",
     "reading": "ばちく",
     "types": [
@@ -34134,7 +34440,7 @@
     "raw_hash": "cd35972ce9b559b99cd2a83d27345264286d74b94fe31962666cd62ca2474909"
   },
   {
-    "id": "capsule-0679-b0dcdcf355",
+    "id": "capsule-0685-b0dcdcf355",
     "expression": "バ美肉",
     "reading": "ばびにく",
     "types": [
@@ -34182,7 +34488,7 @@
     "raw_hash": "9c5a9e45924bd62198d12bdec5dcff1d002475738a9cbdf23b33cc0f4a159318"
   },
   {
-    "id": "capsule-0680-ef6e737ac3",
+    "id": "capsule-0686-ef6e737ac3",
     "expression": "バブい",
     "reading": "",
     "types": [
@@ -34230,7 +34536,7 @@
     "raw_hash": "f020b3d6955ae1a907278627b4943e550469f1a9e15e910931209e2266f4be0f"
   },
   {
-    "id": "capsule-0681-f02e81fcf6",
+    "id": "capsule-0687-f02e81fcf6",
     "expression": "バブる",
     "reading": "",
     "types": [
@@ -34278,7 +34584,55 @@
     "raw_hash": "163a6780d38ef2cef027cb7bb915a0d4135a481881e25b5e5ac12e14a042e74b"
   },
   {
-    "id": "capsule-0682-c554220c22",
+    "id": "capsule-0688-713daad1a5",
+    "expression": "ばり気まずい",
+    "reading": "ばりきまずい",
+    "types": [
+      {
+        "number": null,
+        "value": "い Adjective"
+      }
+    ],
+    "meanings": [
+      {
+        "number": null,
+        "value": "Extremely uncomfortable, awkward, or cringe"
+      }
+    ],
+    "examples": [
+      {
+        "number": null,
+        "value": "デートで元カノとばったり会って、ばり気まずかった (I ran into my ex girlfriend on a date, totally awks)"
+      }
+    ],
+    "notes": [],
+    "field_sequence": [
+      {
+        "kind": "type",
+        "number": null,
+        "value": "い Adjective"
+      },
+      {
+        "kind": "meaning",
+        "number": null,
+        "value": "Extremely uncomfortable, awkward, or cringe"
+      },
+      {
+        "kind": "example",
+        "number": null,
+        "value": "デートで元カノとばったり会って、ばり気まずかった (I ran into my ex girlfriend on a date, totally awks)"
+      }
+    ],
+    "source": {
+      "url": "https://wesleycrobertson.wordpress.com/2026/12/08/explaining-the-2026-gyaru-words-of-the-year-list/#Bariki",
+      "post_id": 26724,
+      "fragment": "Bariki"
+    },
+    "raw_source_url": "https://wesleycrobertson.wordpress.com/?p=26724#Bariki",
+    "raw_hash": "cfc04afa1263967040b3011f0bdb01c84ce01077c2b332c60603b7fde016d0a7"
+  },
+  {
+    "id": "capsule-0689-c554220c22",
     "expression": "バリ３",
     "reading": "ばりさん",
     "types": [
@@ -34335,7 +34689,7 @@
     "raw_hash": "5f692e190708f7f0938e6e98d008cdcb5a619d2fd65ebb39e60965f47fb4e6ea"
   },
   {
-    "id": "capsule-0683-e4c8c44ff4",
+    "id": "capsule-0690-e4c8c44ff4",
     "expression": "バンギャ",
     "reading": "",
     "types": [
@@ -34393,7 +34747,7 @@
     "raw_hash": "2b8b76521fc732d95ce01847ff5cdeb2452072b37aa08eec68ee18fcaaad0365"
   },
   {
-    "id": "capsule-0684-aa3b7b9265",
+    "id": "capsule-0691-aa3b7b9265",
     "expression": "バンク",
     "reading": "",
     "types": [
@@ -34441,7 +34795,7 @@
     "raw_hash": "752f3b8aaa7653a65a42212b02c3c111d4f8178cd6fc83f1797d621026c2099c"
   },
   {
-    "id": "capsule-0685-1e920e32d3",
+    "id": "capsule-0692-1e920e32d3",
     "expression": "パイスラ・パイスラッシュ・π/",
     "reading": "",
     "types": [
@@ -34489,7 +34843,7 @@
     "raw_hash": "aafbecffbd1bebb1b4e1f555b54ee7261c2a7556d389cfb680b91298df35758b"
   },
   {
-    "id": "capsule-0686-f71aa95429",
+    "id": "capsule-0693-f71aa95429",
     "expression": "白湯メイク",
     "reading": "ぱいたんめいく",
     "types": [
@@ -34527,7 +34881,7 @@
     "raw_hash": "a61b420721c9b5a5d5f25ea281e475605396f27764ab75f9e562fb6858b8406a"
   },
   {
-    "id": "capsule-0687-b5ceaa5a22",
+    "id": "capsule-0694-b5ceaa5a22",
     "expression": "パワギラ",
     "reading": "",
     "types": [
@@ -34575,7 +34929,7 @@
     "raw_hash": "3d57820467143854be593c290a72061117d9de745c3f3b1b80ddeb0fa8c4ec24"
   },
   {
-    "id": "capsule-0688-bbb890eef2",
+    "id": "capsule-0695-bbb890eef2",
     "expression": "ポイポイナイス",
     "reading": "",
     "types": [
@@ -34623,7 +34977,7 @@
     "raw_hash": "514503b844f8c2d39796f6933f72611518d8915c58c8affd4b79d34747c910e0"
   },
   {
-    "id": "capsule-0689-4ae1741a5d",
+    "id": "capsule-0696-4ae1741a5d",
     "expression": "パキる",
     "reading": "",
     "types": [
@@ -34671,7 +35025,7 @@
     "raw_hash": "f5f538721f4d063eee6f0e172c5f297163344bd48c6927fef9d5111b48926ea7"
   },
   {
-    "id": "capsule-0690-eebcd12f4a",
+    "id": "capsule-0697-eebcd12f4a",
     "expression": "パフェいわし",
     "reading": "",
     "types": [
@@ -34719,7 +35073,7 @@
     "raw_hash": "83f860f3770c1e9e901a421aaddf7d8f3d09237a05650c325a09743b2b91d310"
   },
   {
-    "id": "capsule-0691-d699fa9d31",
+    "id": "capsule-0698-d699fa9d31",
     "expression": "パリィゲー",
     "reading": "",
     "types": [
@@ -34767,7 +35121,7 @@
     "raw_hash": "0faecd6110e7608d4880005c66252bf48be78f63ad661ad614123e8abb250a3c"
   },
   {
-    "id": "capsule-0692-8ebb2f7611",
+    "id": "capsule-0699-8ebb2f7611",
     "expression": "パン友",
     "reading": "ぱんとも",
     "types": [
@@ -34824,7 +35178,7 @@
     "raw_hash": "26428fabfa2af2b4f0e9f2d959f8d673057bf5b48fd3c2e7d2cd2b87d2bff909"
   },
   {
-    "id": "capsule-0693-1674c5a070",
+    "id": "capsule-0700-1674c5a070",
     "expression": "パンピー",
     "reading": "",
     "types": [
@@ -34872,7 +35226,7 @@
     "raw_hash": "9083f71e28c2d5eed8e6fdd3e1a7a87135fd321cb4db495c35277e6781767303"
   },
   {
-    "id": "capsule-0694-8a9244882f",
+    "id": "capsule-0701-8a9244882f",
     "expression": "光の腐女子",
     "reading": "ひかりのふじょし",
     "types": [
@@ -34920,7 +35274,7 @@
     "raw_hash": "b586f70338e0107a5f40562d0310b3f748dc338006aa9baa770d70097d6ef4dd"
   },
   {
-    "id": "capsule-0695-00af032cf9",
+    "id": "capsule-0702-00af032cf9",
     "expression": "ピキる",
     "reading": "",
     "types": [
@@ -34977,7 +35331,7 @@
     "raw_hash": "78e4fa20b9481f5efa6da425767b06a349d698733de87a1f0c0e222010c8fd18"
   },
   {
-    "id": "capsule-0696-ec4379a4f0",
+    "id": "capsule-0703-ec4379a4f0",
     "expression": "左側",
     "reading": "ひだりがわ",
     "types": [
@@ -35025,7 +35379,7 @@
     "raw_hash": "89d986d3f35308b78039949341413f8c5c2064c815802853df5d9ef9fec885e8"
   },
   {
-    "id": "capsule-0697-40e65ef110",
+    "id": "capsule-0704-40e65ef110",
     "expression": "人の心とかないんか",
     "reading": "ひとのこころとかないんか",
     "types": [
@@ -35073,7 +35427,7 @@
     "raw_hash": "4419ad7ea66f6c9c92b58d703de93c8aeb5efb5898f7922e92ebdd04484a4c76"
   },
   {
-    "id": "capsule-0698-2ad68fd236",
+    "id": "capsule-0705-2ad68fd236",
     "expression": "ひな？やった！",
     "reading": "",
     "types": [
@@ -35111,7 +35465,7 @@
     "raw_hash": "091f7adac8448995e6f104dfa1fda7cac8294d0e5ccdb5340fc3d369424b2cc5"
   },
   {
-    "id": "capsule-0699-d4e35d79d3",
+    "id": "capsule-0706-d4e35d79d3",
     "expression": "姫カット",
     "reading": "ひめかっと",
     "types": [
@@ -35159,7 +35513,7 @@
     "raw_hash": "db92d52d17b8e9994f6910455b22297957099802bd5640cb4cbea6e5b6a2780a"
   },
   {
-    "id": "capsule-0700-188d5ce0a2",
+    "id": "capsule-0707-188d5ce0a2",
     "expression": "ひよってるやついる？",
     "reading": "",
     "types": [
@@ -35207,7 +35561,7 @@
     "raw_hash": "0ba4b360bd84b5e38898ff10916a0d60980b47c5b4c37691ff3dac1aaa2a1d2a"
   },
   {
-    "id": "capsule-0701-3827056bbc",
+    "id": "capsule-0708-3827056bbc",
     "expression": "ひy",
     "reading": "ひわい",
     "types": [
@@ -35255,7 +35609,7 @@
     "raw_hash": "3d05c1524a4a6632882106595b8d7c910cc00463c368ffff366dad6373667d29"
   },
   {
-    "id": "capsule-0702-2b7abed496",
+    "id": "capsule-0709-2b7abed496",
     "expression": "ヒンナ",
     "reading": "",
     "types": [
@@ -35303,7 +35657,7 @@
     "raw_hash": "71ac50088b3c832d759a050cfdbb691c21836e667c4ea572a8400f6c1ffe5733"
   },
   {
-    "id": "capsule-0703-922f2fdf7f",
+    "id": "capsule-0710-922f2fdf7f",
     "expression": "微浮気",
     "reading": "びうわき",
     "types": [
@@ -35351,7 +35705,7 @@
     "raw_hash": "04c7cf7b0dc1339eeccad6dbca6ef3a24ec5b906e9324d519e02c3de1caab7be"
   },
   {
-    "id": "capsule-0704-5bec7bac69",
+    "id": "capsule-0711-5bec7bac69",
     "expression": "ビジュイイじゃん",
     "reading": "",
     "types": [
@@ -35399,7 +35753,7 @@
     "raw_hash": "10715f932fc13b026a915077fd4fc9e2f7773fa6bccbe545bcf9aee57efbe576"
   },
   {
-    "id": "capsule-0705-af3593b06f",
+    "id": "capsule-0712-af3593b06f",
     "expression": "びっくりした、〇〇かと思った",
     "reading": "びっくりした、〇〇かとおもった",
     "types": [
@@ -35447,7 +35801,7 @@
     "raw_hash": "a981bb5f5f035c28709c1d99e04cb76150525a659d5c1e60d7ffdf9bc6fb3e97"
   },
   {
-    "id": "capsule-0706-a054a5b73a",
+    "id": "capsule-0713-a054a5b73a",
     "expression": "微レ存",
     "reading": "びれそん",
     "types": [
@@ -35495,7 +35849,7 @@
     "raw_hash": "4d6539ac977e6a7825bdd13032b8420121ed25f0c1feef78cf7c9425f0710bef"
   },
   {
-    "id": "capsule-0707-54fedbf777",
+    "id": "capsule-0714-54fedbf777",
     "expression": "ぴえんヶ丘どすこい之助",
     "reading": "ぴえんがおかどすこいのすけ",
     "types": [
@@ -35543,7 +35897,7 @@
     "raw_hash": "305f46dbdd072ed9d3461e5b9982611cd5287dd80466f5208da5927b2db2b3e3"
   },
   {
-    "id": "capsule-0708-ec4af1d3ea",
+    "id": "capsule-0715-ec4af1d3ea",
     "expression": "ピザ",
     "reading": "",
     "types": [
@@ -35591,7 +35945,7 @@
     "raw_hash": "efb0d2a7e3ff168e31840fbcf3de6214f84384e4cab900dcc72cc92d42940679"
   },
   {
-    "id": "capsule-0709-c2e3aa5c9c",
+    "id": "capsule-0716-c2e3aa5c9c",
     "expression": "ピンチケ",
     "reading": "",
     "types": [
@@ -35675,7 +36029,7 @@
     "raw_hash": "0b5adf363e0fd9d23c872085eb7eb060372ffb9cef41830aec766a13f0c010c5"
   },
   {
-    "id": "capsule-0710-5eb8a56d60",
+    "id": "capsule-0717-5eb8a56d60",
     "expression": "ファボる",
     "reading": "",
     "types": [
@@ -35723,7 +36077,7 @@
     "raw_hash": "898c6d1272e48b18f1919d7dcac93e0337903c79a27f6983a793276fc0e37e8f"
   },
   {
-    "id": "capsule-0711-5134fa1c2f",
+    "id": "capsule-0718-5134fa1c2f",
     "expression": "フィルターメイク",
     "reading": "",
     "types": [
@@ -35771,7 +36125,7 @@
     "raw_hash": "b3bc823695bc81dfb5e4e827b594adafb545357ab8e2266eb8ea9beb9445318f"
   },
   {
-    "id": "capsule-0712-09d880943f",
+    "id": "capsule-0719-09d880943f",
     "expression": "腐死鳥",
     "reading": "フェニックス",
     "types": [
@@ -35829,7 +36183,7 @@
     "raw_hash": "e469ce7c6272c352196ccb7c2385c2b009b2144cb7dafc30db1d28bc0ff35132"
   },
   {
-    "id": "capsule-0713-a97e999904",
+    "id": "capsule-0720-a97e999904",
     "expression": "フードファイト",
     "reading": "",
     "types": [
@@ -35877,7 +36231,7 @@
     "raw_hash": "bddc6ef79269289808e2a4a142b50c5b7b57a0cf0edd8a7586be115ff52a38a8"
   },
   {
-    "id": "capsule-0714-ea93a74bee",
+    "id": "capsule-0721-ea93a74bee",
     "expression": "布教",
     "reading": "ふきょう",
     "types": [
@@ -35925,7 +36279,7 @@
     "raw_hash": "7e9a4761322482930abd0b15f0a562cc606700406e55286f41b3f1ffa68238cc"
   },
   {
-    "id": "capsule-0715-d3d883fdd2",
+    "id": "capsule-0722-d3d883fdd2",
     "expression": "附近崩壊",
     "reading": "ふきんほうかい",
     "types": [
@@ -35973,7 +36327,7 @@
     "raw_hash": "93e6bf04525e5d5b2d04b54f93e6ff21687d7c083a0e15034de64387df0b2d92"
   },
   {
-    "id": "capsule-0716-3cc3f064ff",
+    "id": "capsule-0723-3cc3f064ff",
     "expression": "腐臭(が)する",
     "reading": "ふしゅうがする",
     "types": [
@@ -36031,7 +36385,7 @@
     "raw_hash": "b33e07d1d1a363ac816d63a154d24d76ef204d3d443dbac50b817ebd8b6c2e74"
   },
   {
-    "id": "capsule-0717-8885bafc38",
+    "id": "capsule-0724-8885bafc38",
     "expression": "ふじこる",
     "reading": "",
     "types": [
@@ -36079,7 +36433,7 @@
     "raw_hash": "189d03fc786ae17fa7733dcaa729ec0b5c101190b3d1c02ac104c26cbe164b25"
   },
   {
-    "id": "capsule-0718-1194cd5988",
+    "id": "capsule-0725-1194cd5988",
     "expression": "腐純",
     "reading": "ふじゅん",
     "types": [
@@ -36127,7 +36481,7 @@
     "raw_hash": "32258ff780ad6c3da6da6f7bcddd48383de0aba9392b9a5c834d2e56685c7ed2"
   },
   {
-    "id": "capsule-0719-8cd92e1a3e",
+    "id": "capsule-0726-8cd92e1a3e",
     "expression": "フッ軽",
     "reading": "ふっかる",
     "types": [
@@ -36175,7 +36529,7 @@
     "raw_hash": "cd5ce6562beed0a44dbcabf072da379c03f9d8556a13c8c1ce0bef0b315738e9"
   },
   {
-    "id": "capsule-0720-7148411c1a",
+    "id": "capsule-0727-7148411c1a",
     "expression": "ふてほど",
     "reading": "",
     "types": [
@@ -36223,7 +36577,7 @@
     "raw_hash": "ff950f2b5126b6f3751c868dc72bdf9a14cc831fee0dea875fbe2470fed38ec7"
   },
   {
-    "id": "capsule-0721-e8c2e4c0a7",
+    "id": "capsule-0728-e8c2e4c0a7",
     "expression": "不仲説プリ",
     "reading": "ふなかせつぷり",
     "types": [
@@ -36271,7 +36625,7 @@
     "raw_hash": "5189ad111dd1a38ffb5e3066ff9e0230d0b5814913d45389b43db77475986993"
   },
   {
-    "id": "capsule-0722-0fe7950d4d",
+    "id": "capsule-0729-0fe7950d4d",
     "expression": "踏めば助かるのに",
     "reading": "ふめばたすかるのに",
     "types": [
@@ -36319,7 +36673,7 @@
     "raw_hash": "86b7c7e9460fe9c6f366d6b1fa95e1fc1b1ef3049bf8fe08d584bf7c7cf6eadf"
   },
   {
-    "id": "capsule-0723-bb984c16ac",
+    "id": "capsule-0730-bb984c16ac",
     "expression": "フラスト",
     "reading": "",
     "types": [
@@ -36367,7 +36721,7 @@
     "raw_hash": "ddbd1845fca913de6252cec52157378e77d97e090b818ebb9a5eb6f2135aae8e"
   },
   {
-    "id": "capsule-0724-2174b1aa06",
+    "id": "capsule-0731-2174b1aa06",
     "expression": "フリ素",
     "reading": "ふりそ",
     "types": [
@@ -36451,7 +36805,7 @@
     "raw_hash": "ff531adc8c9e6d47456772df3a4f2cf3657a8ac4f769804c991561459b07906c"
   },
   {
-    "id": "capsule-0725-d7da975d4a",
+    "id": "capsule-0732-d7da975d4a",
     "expression": "フレネミー",
     "reading": "",
     "types": [
@@ -36499,7 +36853,7 @@
     "raw_hash": "0167f73dacdd4fbc43e469f4b41d0771f839598802533e0301d0e2e8369fbd62"
   },
   {
-    "id": "capsule-0726-93789d5ab1",
+    "id": "capsule-0733-93789d5ab1",
     "expression": "風呂キャンセル界隈",
     "reading": "ふろきゃんせるかいわい",
     "types": [
@@ -36557,7 +36911,7 @@
     "raw_hash": "e24e1fa38df758c828d101a48634e5af70276f8c4ca6ead17390b66a9dc90e40"
   },
   {
-    "id": "capsule-0727-b5796bf036",
+    "id": "capsule-0734-b5796bf036",
     "expression": "ふろりだ",
     "reading": "",
     "types": [
@@ -36605,7 +36959,7 @@
     "raw_hash": "581123f9d1ea8902719b5e7079ace1531b3c0455211219c84daa867a907369a9"
   },
   {
-    "id": "capsule-0728-8e9ff08a58",
+    "id": "capsule-0735-8e9ff08a58",
     "expression": "不気味の谷メーク",
     "reading": "ぶきみのたにメーク",
     "types": [
@@ -36643,7 +36997,7 @@
     "raw_hash": "a82ce3329cb3e7e3176373b98b7cdb42cdd53b72be959cf502385027775ff72c"
   },
   {
-    "id": "capsule-0729-8cffff66b5",
+    "id": "capsule-0736-8cffff66b5",
     "expression": "ブヒる",
     "reading": "",
     "types": [
@@ -36691,7 +37045,7 @@
     "raw_hash": "b092172befb6d79c1c320aa15a8b37b4f0f18b8d1c908dacb3a525d78462e9cd"
   },
   {
-    "id": "capsule-0730-e86626e587",
+    "id": "capsule-0737-e86626e587",
     "expression": "ブレ盛り",
     "reading": "ぶれもり",
     "types": [
@@ -36739,7 +37093,7 @@
     "raw_hash": "2ae39b272284e776545dacaf3ad73fc66fbf93377d90fc6d5fd3a34284913cf0"
   },
   {
-    "id": "capsule-0731-54f3298f8f",
+    "id": "capsule-0738-54f3298f8f",
     "expression": "ブロック大会",
     "reading": "ぶろっくたいかい",
     "types": [
@@ -36787,7 +37141,7 @@
     "raw_hash": "84d3a20a9432e6915dd3f231c387ac74c1b5fc0fb0d2f9759ffcbbac7eb780fe"
   },
   {
-    "id": "capsule-0732-8be4c2b790",
+    "id": "capsule-0739-8be4c2b790",
     "expression": "文鎮化する",
     "reading": "ぶんちんか",
     "types": [
@@ -36845,7 +37199,7 @@
     "raw_hash": "05d83a67c0b40adb4c4c1216c887ab4d6b007476cddf3d3660ec15770c1ccc4e"
   },
   {
-    "id": "capsule-0733-5f4873cf58",
+    "id": "capsule-0740-5f4873cf58",
     "expression": "ブンドド",
     "reading": "",
     "types": [
@@ -36893,7 +37247,7 @@
     "raw_hash": "ea34a27b345c7f44cfe72da5ab7053be2ac2db7424a6b60b7a1d25710573ca0d"
   },
   {
-    "id": "capsule-0734-2b0662b666",
+    "id": "capsule-0741-2b0662b666",
     "expression": "プインプインポーズ",
     "reading": "",
     "types": [
@@ -36941,7 +37295,7 @@
     "raw_hash": "40f6b1c091a451796ce73df1b78e1a4a2627ab41efe4eb08c9e944b158ebbb0b"
   },
   {
-    "id": "capsule-0735-1351f7e210",
+    "id": "capsule-0742-1351f7e210",
     "expression": "m9(^Д^)ﾌﾟｷﾞｬｰ",
     "reading": "",
     "types": [
@@ -36989,7 +37343,7 @@
     "raw_hash": "846ceccd5dc35fb69c9f65224078fbdb634349e9bceef56e7d8b443e057a83bd"
   },
   {
-    "id": "capsule-0736-5159d3da56",
+    "id": "capsule-0743-5159d3da56",
     "expression": "ぷくぷく界隈",
     "reading": "ぷくぷくかいわい",
     "types": [
@@ -37065,7 +37419,7 @@
     "raw_hash": "9218952b7816b121eba980aec2be187bbcf74a04ac25342b5c5a891423480039"
   },
   {
-    "id": "capsule-0737-8444442075",
+    "id": "capsule-0744-8444442075",
     "expression": "プチプラ",
     "reading": "",
     "types": [
@@ -37113,7 +37467,7 @@
     "raw_hash": "1adf5e1230f98ec6f8b48a2a37afea7bc92c5b7009a11625e248b4db23447500"
   },
   {
-    "id": "capsule-0738-56f750d6b4",
+    "id": "capsule-0745-56f750d6b4",
     "expression": "ぷちょへんざ",
     "reading": "",
     "types": [
@@ -37161,7 +37515,7 @@
     "raw_hash": "669f91b48dd18726801f476af5b62de67900fa1701a3dc6834355d8829fc1659"
   },
   {
-    "id": "capsule-0739-d0f0635476",
+    "id": "capsule-0746-d0f0635476",
     "expression": "プルい",
     "reading": "",
     "types": [
@@ -37227,7 +37581,7 @@
     "raw_hash": "fdca595eb955f7818a1ac957becc9246ed8ee09ba9ed3c1f616e8c66f5e53b27"
   },
   {
-    "id": "capsule-0740-4d031a34f9",
+    "id": "capsule-0747-4d031a34f9",
     "expression": "平成ギャル",
     "reading": "へいせいぎゃる",
     "types": [
@@ -37275,7 +37629,7 @@
     "raw_hash": "0664e01ef7ee2a63bc189ba25ff8b0b0e5e117352e7e7bc43a41906a17d39656"
   },
   {
-    "id": "capsule-0741-0953472275",
+    "id": "capsule-0748-0953472275",
     "expression": "ヘタレ",
     "reading": "",
     "types": [
@@ -37323,7 +37677,7 @@
     "raw_hash": "74ec87c8960ee02c61d93575e3551c7f28ad5189555f69d5bc97c0874abdd9ff"
   },
   {
-    "id": "capsule-0742-4d42baa82b",
+    "id": "capsule-0749-4d42baa82b",
     "expression": "ヘッドンホホ",
     "reading": "",
     "types": [
@@ -37371,7 +37725,7 @@
     "raw_hash": "f5ed8bc9af26ae40c7f3aae3fb03bd47c6df9dc3d71be0cdeb4da60b10358a0c"
   },
   {
-    "id": "capsule-0743-afddf956d8",
+    "id": "capsule-0750-afddf956d8",
     "expression": "蛇化現象",
     "reading": "へびかげんしょう",
     "types": [
@@ -37419,7 +37773,7 @@
     "raw_hash": "5118b97ee7b1992ec2bea3163b75c9ed6eb5fd6b322cd600bd7fcc3cdd8b91bf"
   },
   {
-    "id": "capsule-0744-ca2f15d6e8",
+    "id": "capsule-0751-ca2f15d6e8",
     "expression": "ヘラる",
     "reading": "",
     "types": [
@@ -37467,7 +37821,7 @@
     "raw_hash": "7ed66eb8ec36c5fa256caa430471ea209d25170ba64f167d2bd073d368399b61"
   },
   {
-    "id": "capsule-0745-247d3ff881",
+    "id": "capsule-0752-247d3ff881",
     "expression": "ペシかわ",
     "reading": "",
     "types": [
@@ -37515,7 +37869,7 @@
     "raw_hash": "bd8436d21987fdb7cf587e591d26349beecfec82671131806431f451de57c6aa"
   },
   {
-    "id": "capsule-0746-b71e7c741e",
+    "id": "capsule-0753-b71e7c741e",
     "expression": "ペテンスマイル",
     "reading": "",
     "types": [
@@ -37563,7 +37917,7 @@
     "raw_hash": "a6248b13f4b9e64bd711b612d20308df7ce9912292d530d7a2764ac80a4f4d97"
   },
   {
-    "id": "capsule-0747-80d645973b",
+    "id": "capsule-0754-80d645973b",
     "expression": "ペラい",
     "reading": "",
     "types": [
@@ -37611,7 +37965,7 @@
     "raw_hash": "3df27fd20ca92f16d4c783fb8492aa2cb090ba65b363e423c74ddbb3e55476d6"
   },
   {
-    "id": "capsule-0748-d9a2639bdb",
+    "id": "capsule-0755-d9a2639bdb",
     "expression": "ペライチ",
     "reading": "",
     "types": [
@@ -37659,7 +38013,7 @@
     "raw_hash": "3b1f3419083c165cefbb5aa8f992acf746aa0d90d9c128556787f1a4f771bad9"
   },
   {
-    "id": "capsule-0749-8f2d786227",
+    "id": "capsule-0756-8f2d786227",
     "expression": "へんふよ",
     "reading": "",
     "types": [
@@ -37707,7 +38061,7 @@
     "raw_hash": "a13f2f075e99beae4054dc8599aba456337614f05c0d94d4d47310c6ba7a1c28"
   },
   {
-    "id": "capsule-0750-4f584db4a3",
+    "id": "capsule-0757-4f584db4a3",
     "expression": "ほいで？",
     "reading": "",
     "types": [
@@ -37755,7 +38109,7 @@
     "raw_hash": "a822a87ca02225bc106dfc5cc8d0b1f3d73e68fae0d01408311f04dde33c1352"
   },
   {
-    "id": "capsule-0751-d2c421c1ba",
+    "id": "capsule-0758-d2c421c1ba",
     "expression": "放ディ",
     "reading": "ほうでぃ",
     "types": [
@@ -37803,7 +38157,7 @@
     "raw_hash": "7a17354791a7b85db696d434eb8c3d4e848379a2fcf6b2e443825e034857d0e3"
   },
   {
-    "id": "capsule-0752-f6ef9bbc16",
+    "id": "capsule-0759-f6ef9bbc16",
     "expression": "ほかる",
     "reading": "",
     "types": [
@@ -37851,7 +38205,7 @@
     "raw_hash": "34c67836f89de0f0def6506a6059dc183e41297ed7700b39e7ada67b466c20cd"
   },
   {
-    "id": "capsule-0753-8ecc827173",
+    "id": "capsule-0760-8ecc827173",
     "expression": "ほかてら・ほかいま・ほかえり・ほかあり",
     "reading": "",
     "types": [
@@ -37899,7 +38253,7 @@
     "raw_hash": "c41cd0d7e65348a045f8a5f7af13676139627b4b55f24d4a7e4b1b515bebb3d1"
   },
   {
-    "id": "capsule-0754-7493eece84",
+    "id": "capsule-0761-7493eece84",
     "expression": "ホカンス",
     "reading": "",
     "types": [
@@ -37947,7 +38301,7 @@
     "raw_hash": "3f952cc99792f228cd3564da7904754444328ef035609f7f14845a4be768d5b2"
   },
   {
-    "id": "capsule-0755-ceaef808da",
+    "id": "capsule-0762-ceaef808da",
     "expression": "干されヲタ",
     "reading": "ほされをた",
     "types": [
@@ -37995,7 +38349,7 @@
     "raw_hash": "45be59982d0369af9f1ea35d28c5324833f2a4c25c994ee52cde044b08fea4a5"
   },
   {
-    "id": "capsule-0756-ac4638559e",
+    "id": "capsule-0763-ac4638559e",
     "expression": "保守",
     "reading": "ほしゅ",
     "types": [
@@ -38033,7 +38387,7 @@
     "raw_hash": "5d72b530491b9fa422ad150da9641323b63bcb13a14579719132a68c4442f497"
   },
   {
-    "id": "capsule-0757-d12eec5efb",
+    "id": "capsule-0764-d12eec5efb",
     "expression": "本人不在誕生日会",
     "reading": "ほんにんふざいだんじょうびかい",
     "types": [
@@ -38081,7 +38435,7 @@
     "raw_hash": "efeec0f104f68f48c5c2a9f76ba0e045c7821867a8ff4c3dab60fda90ff444aa"
   },
   {
-    "id": "capsule-0758-bb2659f2e7",
+    "id": "capsule-0765-bb2659f2e7",
     "expression": "ほんmoney",
     "reading": "",
     "types": [
@@ -38129,7 +38483,7 @@
     "raw_hash": "f9cbe1d92cbbe416f4e33d12a6f40d42c2eac1b3a1cfe43bcdc4fd9cdba007a4"
   },
   {
-    "id": "capsule-0759-7da6f08289",
+    "id": "capsule-0766-7da6f08289",
     "expression": "ほん𝒎𝒐𝒏𝒆𝒚わかんのでskrrrrメロいちゃむ〜ドカ鬱横転ちゃんねるでしぬ〜セブンのカリカリ梅しか勝たんのやめれる",
     "reading": "ほんmoneyわかんのでskrrrめおいちゃむ～どかうつおうてんちゃねるでしぬ～せびんのかりかりうめしかかたんのやめれる",
     "types": [
@@ -38167,7 +38521,7 @@
     "raw_hash": "c45dea3b72cdd0cd40837b3e941723031348bb9c3fbf3f12a354e433468becbe"
   },
   {
-    "id": "capsule-0760-6d4eb11175",
+    "id": "capsule-0767-6d4eb11175",
     "expression": "母胎ソロ",
     "reading": "ぼたいそろ",
     "types": [
@@ -38225,7 +38579,7 @@
     "raw_hash": "b4f6abb74e0d8624ea35ae5ea2067c774f1dacc7bd5022012897c562ff30bdda"
   },
   {
-    "id": "capsule-0761-c8d77d1ea6",
+    "id": "capsule-0768-c8d77d1ea6",
     "expression": "ぽえん",
     "reading": "",
     "types": [
@@ -38283,7 +38637,7 @@
     "raw_hash": "6712ca66144ef7492f860f91b4c9a18dea153df545c3caab14b7b9a23a2c0417"
   },
   {
-    "id": "capsule-0762-3fc1e3c293",
+    "id": "capsule-0769-3fc1e3c293",
     "expression": "ポテチ姉貴",
     "reading": "ぽてちあねき",
     "types": [
@@ -38331,7 +38685,7 @@
     "raw_hash": "6b59bc5969eac11e49a631946196132d2ad195ada7b643cb6b68f12f5d6ad5bc"
   },
   {
-    "id": "capsule-0763-85a22581ed",
+    "id": "capsule-0770-85a22581ed",
     "expression": "ポテンヒット",
     "reading": "",
     "types": [
@@ -38379,7 +38733,7 @@
     "raw_hash": "0f915ebc0c87ff8499eeab6bc9ff5f7d7eb966950aa0846e01727954b466b4d2"
   },
   {
-    "id": "capsule-0764-8f55edf1f9",
+    "id": "capsule-0771-8f55edf1f9",
     "expression": "ポチャ",
     "reading": "",
     "types": [
@@ -38445,7 +38799,7 @@
     "raw_hash": "8789c870c987254f3c2c7707121f479c0ca90256a7c4cb17167a4ec92a96a45a"
   },
   {
-    "id": "capsule-0765-08152d7a39",
+    "id": "capsule-0772-08152d7a39",
     "expression": "ポチる",
     "reading": "",
     "types": [
@@ -38493,7 +38847,7 @@
     "raw_hash": "c6fa5f3eca3ecaa26ef5760f1f8144446d1661074cfd95f1e34c687b9a2fdd91"
   },
   {
-    "id": "capsule-0766-2d9df20649",
+    "id": "capsule-0773-2d9df20649",
     "expression": "ぽまえ・ぽまい",
     "reading": "",
     "types": [
@@ -38551,7 +38905,7 @@
     "raw_hash": "0449a4b5f641b82228eb8be72ad3a94c8f760a2eccee762046706c09c0007b9c"
   },
   {
-    "id": "capsule-0767-d74c45c599",
+    "id": "capsule-0774-d74c45c599",
     "expression": "ぽれ",
     "reading": "",
     "types": [
@@ -38599,7 +38953,7 @@
     "raw_hash": "ef71b423f05511c457a03b0fd1a25cd68b78197c4a859fa8f027c658a8e83818"
   },
   {
-    "id": "capsule-0768-8a624de818",
+    "id": "capsule-0775-8a624de818",
     "expression": "ぽよる",
     "reading": "",
     "types": [
@@ -38675,7 +39029,7 @@
     "raw_hash": "2b3c02bab7e756735d905d82620c1c6ba0cfa3c60716bafcf7a9f184d2436450"
   },
   {
-    "id": "capsule-0769-bd3e3e59ea",
+    "id": "capsule-0776-bd3e3e59ea",
     "expression": "ホワイトキック",
     "reading": "",
     "types": [
@@ -38723,7 +39077,7 @@
     "raw_hash": "4915c1c20a709181e8ea34f625f9b908a912a44d84e4e8a3ca74ea7bc0548b8f"
   },
   {
-    "id": "capsule-0770-2a8edec476",
+    "id": "capsule-0777-2a8edec476",
     "expression": "ポンチ絵",
     "reading": "ぽんちえ",
     "types": [
@@ -38771,7 +39125,7 @@
     "raw_hash": "c23f0b0fdb5aa28421829e1d36d20ba3a444a1b69534403099bbbefb4ccebd69"
   },
   {
-    "id": "capsule-0772-94604c620d",
+    "id": "capsule-0779-94604c620d",
     "expression": "マウンティング",
     "reading": "",
     "types": [
@@ -38819,7 +39173,7 @@
     "raw_hash": "3554298788045c0469745759b6bf7f039c9fc4b1aff2e45c4d762060ed6a3d01"
   },
   {
-    "id": "capsule-0773-03a2b2ba2d",
+    "id": "capsule-0780-03a2b2ba2d",
     "expression": "マクドナルド理論",
     "reading": "マクドナルドりろん",
     "types": [
@@ -38867,7 +39221,7 @@
     "raw_hash": "f7eaaa8f5a77dcea0934756b1ece0c0d77725f5482592b2247e5a4af6d43a985"
   },
   {
-    "id": "capsule-0774-fe31b0f444",
+    "id": "capsule-0781-fe31b0f444",
     "expression": "マコモ湯構文",
     "reading": "まこもゆこうぶん",
     "types": [
@@ -38915,7 +39269,7 @@
     "raw_hash": "1b27a40c313f79ec5e4fb35db029cffddf86730749a443a627c907f3897f4270"
   },
   {
-    "id": "capsule-0775-a2d80645ef",
+    "id": "capsule-0782-a2d80645ef",
     "expression": "まずは、ありがとう",
     "reading": "",
     "types": [
@@ -38963,7 +39317,7 @@
     "raw_hash": "988c2a5c51d01bb728deeee839ac55aa549b8c6abb0d1ba95be38500ef2d1996"
   },
   {
-    "id": "capsule-0776-e81d1c9676",
+    "id": "capsule-0783-e81d1c9676",
     "expression": "マジキチ",
     "reading": "",
     "types": [
@@ -39029,7 +39383,7 @@
     "raw_hash": "3587a4610090f94a403ac79017e52460468efc0492c6ac97bae9c7af3cedd650"
   },
   {
-    "id": "capsule-0777-298b79da9a",
+    "id": "capsule-0784-298b79da9a",
     "expression": "マジレス",
     "reading": "",
     "types": [
@@ -39077,7 +39431,7 @@
     "raw_hash": "6336c782b54074ff03bc967201282c871abe3ea0f0d5b73c7bde19f22b2cdcb0"
   },
   {
-    "id": "capsule-0778-4fa0e5df4b",
+    "id": "capsule-0785-4fa0e5df4b",
     "expression": "マジマジマジンガー",
     "reading": "",
     "types": [
@@ -39125,7 +39479,7 @@
     "raw_hash": "57317c5b1a1e88eb9d80dbf3a9a9e35c10c9460294505fe0b9267f849d0da9a0"
   },
   {
-    "id": "capsule-0779-a6421c58d1",
+    "id": "capsule-0786-a6421c58d1",
     "expression": "マヌかわいい",
     "reading": "",
     "types": [
@@ -39173,7 +39527,7 @@
     "raw_hash": "cc5664261c4e00337129423b95d80d6a34dad649a4b38fbe117f370a57328761"
   },
   {
-    "id": "capsule-0780-9a185d2021",
+    "id": "capsule-0787-9a185d2021",
     "expression": "マネギラ",
     "reading": "",
     "types": [
@@ -39221,7 +39575,7 @@
     "raw_hash": "1757cbc29f8c480554cb005fe0d4387ec9d19cf4982cfc1303e70fdb7f969ad9"
   },
   {
-    "id": "capsule-0781-b1514b201a",
+    "id": "capsule-0788-b1514b201a",
     "expression": "丸い",
     "reading": "まるい",
     "types": [
@@ -39269,7 +39623,7 @@
     "raw_hash": "139631dc56ee739742877a4a349fecf4df8d3f8aa746cf6eb0e39c4c5bd89258"
   },
   {
-    "id": "capsule-0782-12b0e4b07f",
+    "id": "capsule-0789-12b0e4b07f",
     "expression": "マル金",
     "reading": "まるきん",
     "types": [
@@ -39335,7 +39689,7 @@
     "raw_hash": "78b30a2e9ceb576536cc315ba607fbcac8a0b373d328f6596012befe92637d56"
   },
   {
-    "id": "capsule-0783-f97d99f78e",
+    "id": "capsule-0790-f97d99f78e",
     "expression": "マルビ",
     "reading": "",
     "types": [
@@ -39383,7 +39737,7 @@
     "raw_hash": "b09a39e7152f3a26ddd7d1f02c84a99bee6c94b11acb856210c87ae42438060a"
   },
   {
-    "id": "capsule-0784-a1cab2e30e",
+    "id": "capsule-0791-a1cab2e30e",
     "expression": "マルペ",
     "reading": "",
     "types": [
@@ -39431,7 +39785,7 @@
     "raw_hash": "175ce55fdfafc0118dc280d0c21fee8e162a1889bf58ff6a821b80db9d71a737"
   },
   {
-    "id": "capsule-0785-8ccc62fb2e",
+    "id": "capsule-0792-8ccc62fb2e",
     "expression": "マンスプ",
     "reading": "",
     "types": [
@@ -39479,7 +39833,7 @@
     "raw_hash": "bb1d1953ffb08ecaa4d5923c56a140104c7d2edb28aa08ee1ec6460729903f7e"
   },
   {
-    "id": "capsule-0786-27c91e1fb6",
+    "id": "capsule-0793-27c91e1fb6",
     "expression": "マンネ",
     "reading": "",
     "types": [
@@ -39527,7 +39881,7 @@
     "raw_hash": "520b7e7ac966feab5207a23432f0f0f60be3a6a0be2137c22581412da4e58ee6"
   },
   {
-    "id": "capsule-0787-ebf100bc9c",
+    "id": "capsule-0794-ebf100bc9c",
     "expression": "回します界隈",
     "reading": "まわしますかいわい",
     "types": [
@@ -39575,7 +39929,7 @@
     "raw_hash": "9b6caff86a5269e8723eeb983e9db409f9de024b1cf815ba185627f9a3d47adc"
   },
   {
-    "id": "capsule-0788-103d2f1b37",
+    "id": "capsule-0795-103d2f1b37",
     "expression": "見せ歩き",
     "reading": "みせあるき",
     "types": [
@@ -39623,7 +39977,7 @@
     "raw_hash": "a8bfa0084dd4ae94ec54000e01fe856d1ce4e469ed58e14e6a6145545d0df193"
   },
   {
-    "id": "capsule-0789-75784cdb2d",
+    "id": "capsule-0796-75784cdb2d",
     "expression": "水色界隈",
     "reading": "みずいろかいわい",
     "types": [
@@ -39671,7 +40025,7 @@
     "raw_hash": "889cab723313f365d35bfd3595befef86450d3166f7564483247740d2fba1adb"
   },
   {
-    "id": "capsule-0790-257938915d",
+    "id": "capsule-0797-257938915d",
     "expression": "見たらグイ",
     "reading": "みたらぐい",
     "types": [
@@ -39719,7 +40073,7 @@
     "raw_hash": "a72a2c6ac2842b2c0b782034e2a1aba9796b816288173aa57afa80f6853504a1"
   },
   {
-    "id": "capsule-0791-8d63eb3f7d",
+    "id": "capsule-0798-8d63eb3f7d",
     "expression": "ミツグくん",
     "reading": "",
     "types": [
@@ -39767,7 +40121,7 @@
     "raw_hash": "9156f3e12a7e0421ae7c6466af42310f31be1d77e0b7a30ddbca6f151929ad71"
   },
   {
-    "id": "capsule-0792-0c706cecb0",
+    "id": "capsule-0799-0c706cecb0",
     "expression": "見なよ、オレの司",
     "reading": "みなよ、おれのつかさ",
     "types": [
@@ -39815,7 +40169,7 @@
     "raw_hash": "a413209fbc3752e4b575cd87ac94910de3a29922ab742bee02485d6f37eeddf9"
   },
   {
-    "id": "capsule-0793-53a83a940c",
+    "id": "capsule-0800-53a83a940c",
     "expression": "ミリしら",
     "reading": "",
     "types": [
@@ -39863,7 +40217,7 @@
     "raw_hash": "9efabeadf4c01dd1fda553774e914d07774eef130b7153c2b0bc20a8f4d880a1"
   },
   {
-    "id": "capsule-0794-a40c3196d1",
+    "id": "capsule-0801-a40c3196d1",
     "expression": "観る将",
     "reading": "みるしょう",
     "types": [
@@ -39921,7 +40275,7 @@
     "raw_hash": "f59b3b75776f4bf93ceec9043e456cd2cc23b04b2ee02600e1c3e79126dd8e02"
   },
   {
-    "id": "capsule-0795-9fdbdc4cfc",
+    "id": "capsule-0802-9fdbdc4cfc",
     "expression": "ムカつき式部",
     "reading": "むかつきしきぶ",
     "types": [
@@ -39979,7 +40333,7 @@
     "raw_hash": "a68a492c0ee25bb537157ec8466a92e99e1cfb131182a7d773e4f6bebab3a350"
   },
   {
-    "id": "capsule-0796-0a668ed38a",
+    "id": "capsule-0803-0a668ed38a",
     "expression": "無理ゲー",
     "reading": "むりげー",
     "types": [
@@ -40027,7 +40381,7 @@
     "raw_hash": "840e6d455cb984788530767e753382b506a39533620710a7108e3e3a4611d0bf"
   },
   {
-    "id": "capsule-0797-69c6bc5c0f",
+    "id": "capsule-0804-69c6bc5c0f",
     "expression": "メカメカしい",
     "reading": "",
     "types": [
@@ -40075,7 +40429,7 @@
     "raw_hash": "1d0c647478af0e5d887f7f1ce53173b64436901b3d1838470fbbdf5c36625fef"
   },
   {
-    "id": "capsule-0798-37e1f4e0c3",
+    "id": "capsule-0805-37e1f4e0c3",
     "expression": "めくれる",
     "reading": "",
     "types": [
@@ -40123,7 +40477,7 @@
     "raw_hash": "283642526c39cb32365e9836f418eb849571af73c949d290b9c1000ae40a47e7"
   },
   {
-    "id": "capsule-0799-1ef694622d",
+    "id": "capsule-0806-1ef694622d",
     "expression": "メシウマ",
     "reading": "",
     "types": [
@@ -40207,7 +40561,7 @@
     "raw_hash": "11d253fe4ba8ce4bbbcc66079db576eb286876469610767d60b2cbc6019b8982"
   },
   {
-    "id": "capsule-0800-3c62bda551",
+    "id": "capsule-0807-3c62bda551",
     "expression": "飯テロ",
     "reading": "めしてろ",
     "types": [
@@ -40255,7 +40609,7 @@
     "raw_hash": "07a0eece1392b7a30b3028939b1cdeebca644193269bd5d5013772da3f9efe44"
   },
   {
-    "id": "capsule-0801-8120fa4c86",
+    "id": "capsule-0808-8120fa4c86",
     "expression": "メシマズ",
     "reading": "",
     "types": [
@@ -40339,7 +40693,7 @@
     "raw_hash": "0d93eb21bae703dae7b82fdf2abd9689d181ce97342f8a39d5bd818dd488f1aa"
   },
   {
-    "id": "capsule-0802-186ec6c271",
+    "id": "capsule-0809-186ec6c271",
     "expression": "飯もく",
     "reading": "めしもく",
     "types": [
@@ -40387,7 +40741,7 @@
     "raw_hash": "5a5b81a5e63d877f546967806e89a1e293abc546cec4109c169618ed105981ec"
   },
   {
-    "id": "capsule-0803-4a9dccdb20",
+    "id": "capsule-0810-4a9dccdb20",
     "expression": "めじるしチャーム・めじるしアクセサリー",
     "reading": "",
     "types": [
@@ -40445,7 +40799,7 @@
     "raw_hash": "530780ab5882f3b5289e8a83092e0455e9151fec6f469b47d29c292c30559e9c"
   },
   {
-    "id": "capsule-0804-104c85e481",
+    "id": "capsule-0811-104c85e481",
     "expression": "滅なんだけど",
     "reading": "めつなんだけど",
     "types": [
@@ -40493,7 +40847,7 @@
     "raw_hash": "0c43bb16405c677c957aeb146fd317431ed70a37075a8efa54fae1333893145e"
   },
   {
-    "id": "capsule-0805-24a09a4f4c",
+    "id": "capsule-0812-24a09a4f4c",
     "expression": "メッシーくん",
     "reading": "",
     "types": [
@@ -40541,7 +40895,7 @@
     "raw_hash": "37efa23b7bec846b1cb2d77f2e12275fee1226a8cdb3c048e137b742566455ee"
   },
   {
-    "id": "capsule-0806-8053910792",
+    "id": "capsule-0813-8053910792",
     "expression": "メリバ",
     "reading": "",
     "types": [
@@ -40589,7 +40943,7 @@
     "raw_hash": "e86127e4f6b9c289aca04244128ac49710b84ebe4fce35df15b1c33554430291"
   },
   {
-    "id": "capsule-0807-14f65dfa00",
+    "id": "capsule-0814-14f65dfa00",
     "expression": "メロい",
     "reading": "",
     "types": [
@@ -40655,7 +41009,7 @@
     "raw_hash": "dd0ba74b15b1d940d5b0771a918e31eb19e5184665049b82618e39bbc4ad0e8d"
   },
   {
-    "id": "capsule-0808-946659d566",
+    "id": "capsule-0815-946659d566",
     "expression": "メンケア",
     "reading": "",
     "types": [
@@ -40703,7 +41057,7 @@
     "raw_hash": "78efe1b0394e10c774c2444b08fb2ad736703a5383445e2355cb0439a4a25d21"
   },
   {
-    "id": "capsule-0809-8d54bcfef2",
+    "id": "capsule-0816-8d54bcfef2",
     "expression": "メンブレ",
     "reading": "",
     "types": [
@@ -40751,7 +41105,7 @@
     "raw_hash": "21bef1f505a23e581c1ba9d4be2c7962e6e8bcd7d64ea7b5eb2120394d084f84"
   },
   {
-    "id": "capsule-0810-4a1a263ccf",
+    "id": "capsule-0817-4a1a263ccf",
     "expression": "モイ",
     "reading": "",
     "types": [
@@ -40799,7 +41153,7 @@
     "raw_hash": "b80679bb6401a3ae38fceaa30bdfb7f11ddbdaa1d761cea71901671c1c6c1a3d"
   },
   {
-    "id": "capsule-0811-8b2a28fff1",
+    "id": "capsule-0818-8b2a28fff1",
     "expression": "猛虎弁",
     "reading": "もうこべん",
     "types": [
@@ -40847,7 +41201,7 @@
     "raw_hash": "3565048da000d22c9bf539870a8a88f6f81a83c652e6971f0c1a6194f19ede95"
   },
   {
-    "id": "capsule-0812-072858e8ea",
+    "id": "capsule-0819-072858e8ea",
     "expression": "申淫N",
     "reading": "もうしわけないがいんむはノーグッド",
     "types": [
@@ -40885,7 +41239,7 @@
     "raw_hash": "9acfa5d7766764714e79207fe38f5643d33b5244763b60ba1194e5c821e714ec"
   },
   {
-    "id": "capsule-0813-ba5ddb0462",
+    "id": "capsule-0820-ba5ddb0462",
     "expression": "申レN",
     "reading": "もうしわけないがレスリングはノーグッド",
     "types": [
@@ -40923,7 +41277,7 @@
     "raw_hash": "3e6fa5257202ffc19796266aa5ede2b968994bda8cca12a33a5026a199e3653c"
   },
   {
-    "id": "capsule-0814-f05ce80653",
+    "id": "capsule-0821-f05ce80653",
     "expression": "もう付き合っちゃえよ！",
     "reading": "",
     "types": [
@@ -40971,7 +41325,7 @@
     "raw_hash": "cbd5a1c662d7783227cd54340d2a46996c1d8f88f68198652f73253df0d27b7c"
   },
   {
-    "id": "capsule-0815-d297769998",
+    "id": "capsule-0822-d297769998",
     "expression": "もう疲れちゃって全然動けなくてェ…",
     "reading": "もうつかれちゃってぜんぜんうごけなくてぇ…",
     "types": [
@@ -41028,7 +41382,7 @@
     "raw_hash": "3339be7ac16d67ed371e3badc3ce15b10664e195afc928e090129ccfc9874a14"
   },
   {
-    "id": "capsule-0816-93004dc508",
+    "id": "capsule-0823-93004dc508",
     "expression": "もうやめて[NAME]のライフはゼロよ！",
     "reading": "",
     "types": [
@@ -41076,7 +41430,7 @@
     "raw_hash": "7f1d5908002f9a7407c9f6de12c2b4ee946f7dc426e6fbb2018c48937dbcc55a"
   },
   {
-    "id": "capsule-0817-2ed9d03c45",
+    "id": "capsule-0824-2ed9d03c45",
     "expression": "萌え袖",
     "reading": "もえそで",
     "types": [
@@ -41124,7 +41478,7 @@
     "raw_hash": "92e40a71a7a182f765b712d1f25818f85a63a7bdf22699849255e2cdb53225fd"
   },
   {
-    "id": "capsule-0818-470e6ab06d",
+    "id": "capsule-0825-470e6ab06d",
     "expression": "喪男・喪女",
     "reading": "もおとこ・もおんな",
     "types": [
@@ -41172,7 +41526,7 @@
     "raw_hash": "3613f0e02c8702bffad37bb12155f607c03f2acdd38be327b71d546ab3301f9c"
   },
   {
-    "id": "capsule-0819-aef104ec88",
+    "id": "capsule-0826-aef104ec88",
     "expression": "モカムースメーク",
     "reading": "",
     "types": [
@@ -41210,7 +41564,7 @@
     "raw_hash": "32392b4dd396de5dec14a16b4a8164382afb83378379d9f3b23fd724f893885a"
   },
   {
-    "id": "capsule-0820-8eed11fe7a",
+    "id": "capsule-0827-8eed11fe7a",
     "expression": "もしトラ",
     "reading": "",
     "types": [
@@ -41258,7 +41612,7 @@
     "raw_hash": "8b544a438db777ca9e7ab4164d2fead0fd4b4bb9c7f76403477251ed306e3567"
   },
   {
-    "id": "capsule-0821-4022b45415",
+    "id": "capsule-0828-4022b45415",
     "expression": "もちつけ",
     "reading": "",
     "types": [
@@ -41306,7 +41660,7 @@
     "raw_hash": "51fa5e04776346323221081606b5c1ca37b9b6c5c4c3bdcb2fb87050e24905e0"
   },
   {
-    "id": "capsule-0822-6e3acfe9f8",
+    "id": "capsule-0829-6e3acfe9f8",
     "expression": "餅武器",
     "reading": "もちぶき",
     "types": [
@@ -41354,7 +41708,7 @@
     "raw_hash": "ef20829d57119fe4efc8c43fb738fbb3a1fa088ea0378cfa354abb99a6e840ba"
   },
   {
-    "id": "capsule-0823-cfab63e5fc",
+    "id": "capsule-0830-cfab63e5fc",
     "expression": "モテ期",
     "reading": "もてき",
     "types": [
@@ -41402,7 +41756,7 @@
     "raw_hash": "3344783b5eef6a9df292dee5c9c994ed8ee54eb25ab231dac8bec510b0637805"
   },
   {
-    "id": "capsule-0824-cf5114982d",
+    "id": "capsule-0831-cf5114982d",
     "expression": "モフる",
     "reading": "",
     "types": [
@@ -41450,7 +41804,7 @@
     "raw_hash": "3ebea016a8450067b1dccee0afd49bbf80063646545b6c5f9b7338da48cca839"
   },
   {
-    "id": "capsule-0825-97c6e5c218",
+    "id": "capsule-0832-97c6e5c218",
     "expression": "もみあげ手裏剣",
     "reading": "もみあげしゅりけん",
     "types": [
@@ -41498,7 +41852,7 @@
     "raw_hash": "912c88b673b887d429841b634c240eb4e6fff52f6be356da612f1c9839204d05"
   },
   {
-    "id": "capsule-0826-6147853cbe",
+    "id": "capsule-0833-6147853cbe",
     "expression": "文字パネル",
     "reading": "もじぱねる",
     "types": [
@@ -41556,7 +41910,7 @@
     "raw_hash": "394b05ce17d6ab506621190be77bcc63c5569eca91ea8a8601c24fa00a8d8407"
   },
   {
-    "id": "capsule-0827-58c2b01cb7",
+    "id": "capsule-0834-58c2b01cb7",
     "expression": "モムチャン",
     "reading": "",
     "types": [
@@ -41604,7 +41958,7 @@
     "raw_hash": "aee654542410aba189effdcb00d02438bef0b6d92f27df9cbd543362be39e150"
   },
   {
-    "id": "capsule-0828-18a7675d85",
+    "id": "capsule-0835-18a7675d85",
     "expression": "モロ出し",
     "reading": "",
     "types": [
@@ -41652,7 +42006,7 @@
     "raw_hash": "15ffb94fc4211d80c5831f3e4ab380c15aac55ea7af34c0a82f2a34bf560e015"
   },
   {
-    "id": "capsule-0829-59e97cc060",
+    "id": "capsule-0836-59e97cc060",
     "expression": "モロチン",
     "reading": "",
     "types": [
@@ -41718,7 +42072,7 @@
     "raw_hash": "8ae26e2881e9ffc3a1a8f233bd4d52a30efc46bdfd935fe89bc70d335f3fee69"
   },
   {
-    "id": "capsule-0831-2ceeba3abc",
+    "id": "capsule-0838-2ceeba3abc",
     "expression": "香具師",
     "reading": "やつ",
     "types": [
@@ -41766,7 +42120,7 @@
     "raw_hash": "34fafb3c25e44663a9ac1cd1283c2b4503a6d03f892d65bc22acdbdcab1df809"
   },
   {
-    "id": "capsule-0832-14c792cc4a",
+    "id": "capsule-0839-14c792cc4a",
     "expression": "やめれる？",
     "reading": "",
     "types": [
@@ -41814,7 +42168,7 @@
     "raw_hash": "c406a27045207f2f7b878862703f47e2a4a231a781a60670e5e9494e68718494"
   },
   {
-    "id": "capsule-0833-4d2c60b8f9",
+    "id": "capsule-0840-4d2c60b8f9",
     "expression": "やんのかステップ",
     "reading": "",
     "types": [
@@ -41862,7 +42216,7 @@
     "raw_hash": "26e9a29ef4c37109af1248036df06b9ea4986bc64fd9ab5ad8057275d0fbdb34"
   },
   {
-    "id": "capsule-0834-7a4e25af22",
+    "id": "capsule-0841-7a4e25af22",
     "expression": "ヤンママ",
     "reading": "",
     "types": [
@@ -41910,7 +42264,7 @@
     "raw_hash": "593d74102cb6822678760a8a2e1d71b363228402f3be858a8c3717e153fa12c5"
   },
   {
-    "id": "capsule-0835-8ef57b1c06",
+    "id": "capsule-0842-8ef57b1c06",
     "expression": "ユザネ",
     "reading": "",
     "types": [
@@ -41958,7 +42312,7 @@
     "raw_hash": "64f62997d45408c26accb289037e01e1eabd87a8fc410055b64c51005e367207"
   },
   {
-    "id": "capsule-0836-84439d3c77",
+    "id": "capsule-0843-84439d3c77",
     "expression": "百合営業",
     "reading": "ゆりえいぎょう",
     "types": [
@@ -42016,7 +42370,7 @@
     "raw_hash": "0cab6018c12fde20cba9b33228a74d5aa6a4747ec1f22b3c81930893839bd83a"
   },
   {
-    "id": "capsule-0837-269b6480f7",
+    "id": "capsule-0844-269b6480f7",
     "expression": "百合デート",
     "reading": "ゆりでーと",
     "types": [
@@ -42064,7 +42418,7 @@
     "raw_hash": "df4bacba32c36e24f6f7ff20031657a7952efcdbb0957844084b48f419a16c4f"
   },
   {
-    "id": "capsule-0838-bb99520503",
+    "id": "capsule-0845-bb99520503",
     "expression": "ゆるされへん",
     "reading": "",
     "types": [
@@ -42112,7 +42466,7 @@
     "raw_hash": "a19afc35bf75cd332df1cfab914894bebf7aa04758ba21c0d0450bc7bca0944e"
   },
   {
-    "id": "capsule-0839-75fc2dfbbf",
+    "id": "capsule-0846-75fc2dfbbf",
     "expression": "許せサスケ",
     "reading": "ゆるせさすけ",
     "types": [
@@ -42160,7 +42514,7 @@
     "raw_hash": "f500d7c8e79be72bb6a7353a829369fb06d16fe934da4ab78b4bf30596c11162"
   },
   {
-    "id": "capsule-0840-1d16db451d",
+    "id": "capsule-0847-1d16db451d",
     "expression": "ゆるぼ",
     "reading": "",
     "types": [
@@ -42218,7 +42572,7 @@
     "raw_hash": "7aa1272e1e61188f61c0d0dfed8b3ff361c68f654c0e8148edc4295e93c8d15c"
   },
   {
-    "id": "capsule-0841-38664a010c",
+    "id": "capsule-0848-38664a010c",
     "expression": "幼女じゃん",
     "reading": "ようじょじゃん",
     "types": [
@@ -42266,7 +42620,7 @@
     "raw_hash": "a5cc2c9f4908bdebb046dc8d05a307fe5fd83d4424358f9298b3efd8cd547cb3"
   },
   {
-    "id": "capsule-0842-99da034fa1",
+    "id": "capsule-0849-99da034fa1",
     "expression": "よきまるもんざえもん",
     "reading": "",
     "types": [
@@ -42314,7 +42668,7 @@
     "raw_hash": "af9517336fd36190ea41feea3f38ac506acdaebe9ec01d7e9386390d44e6fa72"
   },
   {
-    "id": "capsule-0843-c65a560dda",
+    "id": "capsule-0850-c65a560dda",
     "expression": "横攻め",
     "reading": "よこぜめ",
     "types": [
@@ -42380,7 +42734,45 @@
     "raw_hash": "9c64d19f217cd0d3b64a624c8fa1d8be18a30bd7bbb4b0c472385e8449147c13"
   },
   {
-    "id": "capsule-0844-fa6bd6978a",
+    "id": "capsule-0851-216fae0b22",
+    "expression": "横バウンス",
+    "reading": "よこばうんす",
+    "types": [
+      {
+        "number": null,
+        "value": "Noun, Verb via +する"
+      }
+    ],
+    "meanings": [
+      {
+        "number": null,
+        "value": "A dance made by jumping with feet stretched out from left to right in rhythm to music, often while making and un-making an X with your hands"
+      }
+    ],
+    "examples": [],
+    "notes": [],
+    "field_sequence": [
+      {
+        "kind": "type",
+        "number": null,
+        "value": "Noun, Verb via +する"
+      },
+      {
+        "kind": "meaning",
+        "number": null,
+        "value": "A dance made by jumping with feet stretched out from left to right in rhythm to music, often while making and un-making an X with your hands"
+      }
+    ],
+    "source": {
+      "url": "https://wesleycrobertson.wordpress.com/2026/12/08/explaining-the-2026-gyaru-words-of-the-year-list/#Yoko",
+      "post_id": 26724,
+      "fragment": "Yoko"
+    },
+    "raw_source_url": "https://wesleycrobertson.wordpress.com/?p=26724#Yoko",
+    "raw_hash": "ac7ba0c9be39faf3f6e135c0e2c3ff38acca24629e2e0e96ea8914f354cd4215"
+  },
+  {
+    "id": "capsule-0852-fa6bd6978a",
     "expression": "横を見るな、推しを見ろ",
     "reading": "よこをみるな、おしをみろ",
     "types": [
@@ -42418,7 +42810,7 @@
     "raw_hash": "e30d78d5c18d0d796639ac1eac5e72642c147ce7fe2ee89f7750938c99e9caa4"
   },
   {
-    "id": "capsule-0845-59afba67e0",
+    "id": "capsule-0853-59afba67e0",
     "expression": "よしなに",
     "reading": "",
     "types": [
@@ -42476,7 +42868,7 @@
     "raw_hash": "34ca6aed8cb8dffb7f356d959260ba821f95e3ba6be9c3d1c86524026a6cb9f4"
   },
   {
-    "id": "capsule-0846-82a1ac69bb",
+    "id": "capsule-0854-82a1ac69bb",
     "expression": "ヨジャドル",
     "reading": "",
     "types": [
@@ -42524,7 +42916,7 @@
     "raw_hash": "a467f6cf84917407252ab9baa9162cc1c5da18003377be62b306149d935a1e3d"
   },
   {
-    "id": "capsule-0847-7737b6fa28",
+    "id": "capsule-0855-7737b6fa28",
     "expression": "四つ耳",
     "reading": "よっつみみ",
     "types": [
@@ -42572,7 +42964,7 @@
     "raw_hash": "773f9eec147accd96b687ec182f776fbca55c145ddb76354802b5f723707deff"
   },
   {
-    "id": "capsule-0848-dc934e6750",
+    "id": "capsule-0856-dc934e6750",
     "expression": "嫁ニー",
     "reading": "よめにい",
     "types": [
@@ -42639,7 +43031,7 @@
     "raw_hash": "b9a57cad32724620098869229320f048be1a35096f9a39099b7cf39db513ca6e"
   },
   {
-    "id": "capsule-0849-d330a19a33",
+    "id": "capsule-0857-d330a19a33",
     "expression": "よわよわ",
     "reading": "",
     "types": [
@@ -42687,7 +43079,7 @@
     "raw_hash": "b868cb96cae9709120f25ef021c6d116e50256e682fa9474a0840cda7cd77bd4"
   },
   {
-    "id": "capsule-0851-418890ffae",
+    "id": "capsule-0859-418890ffae",
     "expression": "ラバスト",
     "reading": "",
     "types": [
@@ -42735,7 +43127,7 @@
     "raw_hash": "8cf5c59310f8838dce51c4670940dc80b70259d9aa22a3e9d36e1364bf969fdc"
   },
   {
-    "id": "capsule-0852-657629aced",
+    "id": "capsule-0860-657629aced",
     "expression": "ラブい",
     "reading": "",
     "types": [
@@ -42801,7 +43193,7 @@
     "raw_hash": "43bf8c54ae89c5d7e378418418a0815d9046d7ce6896ac9a1c05ff18782e1a9e"
   },
   {
-    "id": "capsule-0853-06d5fdfa77",
+    "id": "capsule-0861-06d5fdfa77",
     "expression": "ラテギャル",
     "reading": "",
     "types": [
@@ -42849,7 +43241,7 @@
     "raw_hash": "d2bfa02f0c73214f5b6c3f7a32dc58c313d3d425c99142e6a1cae5b89787291a"
   },
   {
-    "id": "capsule-0854-27421b63cb",
+    "id": "capsule-0862-27421b63cb",
     "expression": "らりる",
     "reading": "often ラリる",
     "types": [
@@ -42906,7 +43298,7 @@
     "raw_hash": "cd6b942b2314fd826bcdf1d60530889e7e3624c0608de8286f29046923f12196"
   },
   {
-    "id": "capsule-0855-13343ddcd5",
+    "id": "capsule-0863-13343ddcd5",
     "expression": "理あ彼",
     "reading": "りあかれ",
     "types": [
@@ -42954,7 +43346,7 @@
     "raw_hash": "120667853db5dd3cbf4420198f97960e980f77678f6f9e31178d360309d99332"
   },
   {
-    "id": "capsule-0856-9130f25a6c",
+    "id": "capsule-0864-9130f25a6c",
     "expression": "リア凸",
     "reading": "りあとつ",
     "types": [
@@ -43002,7 +43394,7 @@
     "raw_hash": "7a803e0846f0bb50c69986d8e95698535b0126155da1be587381d6c8926ebddf"
   },
   {
-    "id": "capsule-0857-04beb3e70e",
+    "id": "capsule-0865-04beb3e70e",
     "expression": "ライカントピニ",
     "reading": "",
     "types": [
@@ -43068,7 +43460,7 @@
     "raw_hash": "eb9dfa77f29dc35c917fb0b335a89b2886ea9edb91b59478c7900f970fc80f9f"
   },
   {
-    "id": "capsule-0858-2efb9faa2a",
+    "id": "capsule-0866-2efb9faa2a",
     "expression": "ラノベ",
     "reading": "",
     "types": [
@@ -43116,7 +43508,7 @@
     "raw_hash": "8177da1fd8668fd2d13e32155f8319932b4ea8f8e93de8548b4862cfad7b693c"
   },
   {
-    "id": "capsule-0859-ef5472fcc9",
+    "id": "capsule-0867-ef5472fcc9",
     "expression": "リアコ",
     "reading": "",
     "types": [
@@ -43164,7 +43556,7 @@
     "raw_hash": "36b3a9984f12810fd0b4a78fd04be6ca270f28b6c87eae15f8b82c25756d0ebd"
   },
   {
-    "id": "capsule-0860-3051e80220",
+    "id": "capsule-0868-3051e80220",
     "expression": "リアタイする",
     "reading": "",
     "types": [
@@ -43212,7 +43604,7 @@
     "raw_hash": "e8c9c8090ff53e6aa7b468efb740256f36d27b647a958dee20c3d9bbade942b9"
   },
   {
-    "id": "capsule-0861-578d443be5",
+    "id": "capsule-0869-578d443be5",
     "expression": "履修",
     "reading": "りしゅう",
     "types": [
@@ -43270,7 +43662,7 @@
     "raw_hash": "7400742f7c6e57310f0e795162bd20662a3bf77da209d038f204180180c99ac7"
   },
   {
-    "id": "capsule-0862-8cc2c9aebb",
+    "id": "capsule-0870-8cc2c9aebb",
     "expression": "リセマラ",
     "reading": "",
     "types": [
@@ -43318,7 +43710,7 @@
     "raw_hash": "6df27a09358eaf1d0ed0079127d6df8aa6f767f695cf0cf35feef9a385024186"
   },
   {
-    "id": "capsule-0863-90c47454a0",
+    "id": "capsule-0871-90c47454a0",
     "expression": "リタマラ",
     "reading": "",
     "types": [
@@ -43366,7 +43758,7 @@
     "raw_hash": "1be27fa1c49a9f8f8097546b622552b242e743c3910af1451bce3df8fddd9387"
   },
   {
-    "id": "capsule-0864-6469675698",
+    "id": "capsule-0872-6469675698",
     "expression": "リムる",
     "reading": "",
     "types": [
@@ -43414,7 +43806,7 @@
     "raw_hash": "c0f8cd737b387178a3d34a440d0ddc65aba43d636b0dbaac2c8a0d42427595b3"
   },
   {
-    "id": "capsule-0865-7f65a9bf90",
+    "id": "capsule-0873-7f65a9bf90",
     "expression": "リリイベ",
     "reading": "",
     "types": [
@@ -43462,7 +43854,7 @@
     "raw_hash": "f874a38790fd006b4cd5cd6a87d8e7fa135e1c99b72332ce36f067a01cb20958"
   },
   {
-    "id": "capsule-0866-1258160a91",
+    "id": "capsule-0874-1258160a91",
     "expression": "領域展開",
     "reading": "りょういきてんかい",
     "types": [
@@ -43510,7 +43902,7 @@
     "raw_hash": "b6cf5fd9e61c996cdef159c0e185666fc19cc5ac304f1b911d611d6368aa6915"
   },
   {
-    "id": "capsule-0867-c4fcfea33d",
+    "id": "capsule-0875-c4fcfea33d",
     "expression": "両想い",
     "reading": "りょうおもい",
     "types": [
@@ -43558,7 +43950,7 @@
     "raw_hash": "a7e8ef7307b2af08b6669f748fe600e02af5ab576058ce2183446a68b2dec905"
   },
   {
-    "id": "capsule-0868-3e8c60fa79",
+    "id": "capsule-0876-3e8c60fa79",
     "expression": "量産型",
     "reading": "りょうさんがた",
     "types": [
@@ -43606,7 +43998,7 @@
     "raw_hash": "a18830fa6668d95b7284f4af725a7972929e8843555c0a96887a80690e72099e"
   },
   {
-    "id": "capsule-0869-fd420a0f78",
+    "id": "capsule-0877-fd420a0f78",
     "expression": "両手に男です",
     "reading": "りょうてにおとこです",
     "types": [
@@ -43644,7 +44036,7 @@
     "raw_hash": "c464b1ff6e6e0dd4272e96057e4b2ce7c47564eab2124d3955447a1806f230df"
   },
   {
-    "id": "capsule-0870-186bfa5f58",
+    "id": "capsule-0878-186bfa5f58",
     "expression": "リンクコーデ",
     "reading": "",
     "types": [
@@ -43692,7 +44084,7 @@
     "raw_hash": "669ea5b661269d85a20038233d7fb6737fe2d38cd09b0cdfcdf60c0822c41ace"
   },
   {
-    "id": "capsule-0871-17395b36e9",
+    "id": "capsule-0879-17395b36e9",
     "expression": "冷笑系",
     "reading": "れいしょうけい",
     "types": [
@@ -43740,7 +44132,7 @@
     "raw_hash": "dc2d9d8f0ade3e4d28d079dc82fd2a265e440232ece58dc5e0a6baadcf771176"
   },
   {
-    "id": "capsule-0872-08c0ca7e97",
+    "id": "capsule-0880-08c0ca7e97",
     "expression": "レート",
     "reading": "",
     "types": [
@@ -43788,7 +44180,7 @@
     "raw_hash": "3eff7775c4bc02ebfeed1a2f4f8a57257c552c63d27167258da97dc0319f2f8d"
   },
   {
-    "id": "capsule-0873-50d9108713",
+    "id": "capsule-0881-50d9108713",
     "expression": "レート高い",
     "reading": "レートたかい",
     "types": [
@@ -43826,7 +44218,7 @@
     "raw_hash": "a0e2d6dac652a6c515580476c420d755a021b0040483687a3c2808fb7f8da0f5"
   },
   {
-    "id": "capsule-0874-15a7cc1c82",
+    "id": "capsule-0882-15a7cc1c82",
     "expression": "例の回",
     "reading": "れいのかい",
     "types": [
@@ -43874,7 +44266,7 @@
     "raw_hash": "f8ca5b2aaf09fdb311a4be302e6e69d805b59c2c8568a51b078f4cdf3a92e0d4"
   },
   {
-    "id": "capsule-0875-81af5c18a1",
+    "id": "capsule-0883-81af5c18a1",
     "expression": "レス",
     "reading": "",
     "types": [
@@ -43941,7 +44333,7 @@
     "raw_hash": "af8e9d6cb2c84914ed10479cd7c554656d8b0ad7b1ae5c18a25bcfcc0b57016d"
   },
   {
-    "id": "capsule-0876-01da8d80b7",
+    "id": "capsule-0884-01da8d80b7",
     "expression": "レスバ",
     "reading": "",
     "types": [
@@ -43989,7 +44381,7 @@
     "raw_hash": "20d020059483bc7ff26cf61c9956f9524f9fc0c076ca996a7ad77617766fc478"
   },
   {
-    "id": "capsule-0877-54ebe2e25b",
+    "id": "capsule-0885-54ebe2e25b",
     "expression": "レベチ",
     "reading": "",
     "types": [
@@ -44037,7 +44429,7 @@
     "raw_hash": "4a0430f0eb7b3f1e88a4174b737e4e633c73f8ddcc179464afae29e834b49e09"
   },
   {
-    "id": "capsule-0878-a1a77a8d95",
+    "id": "capsule-0886-a1a77a8d95",
     "expression": "レモン少年",
     "reading": "れもんしょうねん",
     "types": [
@@ -44085,7 +44477,7 @@
     "raw_hash": "b089d16f71d00520643a9b5330e0f97d3c7699e286b29145a5085977e3574dc9"
   },
   {
-    "id": "capsule-0879-f9ad05a790",
+    "id": "capsule-0887-f9ad05a790",
     "expression": "ログボ",
     "reading": "",
     "types": [
@@ -44133,7 +44525,7 @@
     "raw_hash": "acc4984011c8a0b09fb4837d207a8061bf92159cdfa6930a2ca2b23dc1bd7b2c"
   },
   {
-    "id": "capsule-0880-e94ebed1cd",
+    "id": "capsule-0888-e94ebed1cd",
     "expression": "ロハ",
     "reading": "",
     "types": [
@@ -44181,7 +44573,7 @@
     "raw_hash": "22e6999701c5ce46805bb1f879b990f572084d7ed93a5c4fdf100650e14ac394"
   },
   {
-    "id": "capsule-0881-c03b264e05",
+    "id": "capsule-0889-c03b264e05",
     "expression": "ロリデ",
     "reading": "",
     "types": [
@@ -44229,7 +44621,7 @@
     "raw_hash": "e7002d0979caf8a6057a45f7276cd6eb188664e6b8f4f2dbb561dedd168e7066"
   },
   {
-    "id": "capsule-0883-f187c7cbcc",
+    "id": "capsule-0891-f187c7cbcc",
     "expression": "わかのみほ",
     "reading": "",
     "types": [
@@ -44277,7 +44669,7 @@
     "raw_hash": "c5010ecaa9c59c00a1c73e9a343ec85cf3a6616093337314f82b86343f03eec9"
   },
   {
-    "id": "capsule-0884-10b9545acf",
+    "id": "capsule-0892-10b9545acf",
     "expression": "わかり手",
     "reading": "わかりて",
     "types": [
@@ -44343,7 +44735,7 @@
     "raw_hash": "f0551efbbc7f26d4312699b5c3ce0d785d96fd7f3d3a7ea5e9d4daad96ae2812"
   },
   {
-    "id": "capsule-0885-0d105da1c8",
+    "id": "capsule-0893-0d105da1c8",
     "expression": "わかりみ",
     "reading": "",
     "types": [
@@ -44391,7 +44783,7 @@
     "raw_hash": "e2eec6f3ad46ea551df51c4d908b77639351a971d92ac6b5e439849e0db4b757"
   },
   {
-    "id": "capsule-0886-7b9b817dc5",
+    "id": "capsule-0894-7b9b817dc5",
     "expression": "我が生涯に一片の悔いなし",
     "reading": "わがしょうがいにいっぺんのくいなし",
     "types": [
@@ -44439,7 +44831,7 @@
     "raw_hash": "0f9aadbbaab26b560ded32a53d24f77f7855266763688d73baf7dcebab41a2b0"
   },
   {
-    "id": "capsule-0887-92cd482091",
+    "id": "capsule-0895-92cd482091",
     "expression": "訳ワケメ",
     "reading": "わけわかめ",
     "types": [
@@ -44487,7 +44879,7 @@
     "raw_hash": "c965ff0fd64d4a73bd76ea28c65ea550af113528cd2e878bfd8b37c5849385d9"
   },
   {
-    "id": "capsule-0888-32c3948f0b",
+    "id": "capsule-0896-32c3948f0b",
     "expression": "和室界隈",
     "reading": "わしつかいわい",
     "types": [
@@ -44535,7 +44927,7 @@
     "raw_hash": "ae6dbc5bf8da933696a93a7b39779ca1f611450c59f8b7e628d884be183dc0de"
   },
   {
-    "id": "capsule-0889-3839eb5c7d",
+    "id": "capsule-0897-3839eb5c7d",
     "expression": "私、魔法のキキ！こっちは＿＿＿＿＿",
     "reading": "わたし、まほうのきき！",
     "types": [
@@ -44583,7 +44975,7 @@
     "raw_hash": "61dcd5156d165bd8c5aa141f4cc3ff899668506004615b3640bd18379e85093d"
   },
   {
-    "id": "capsule-0890-9fb1531de7",
+    "id": "capsule-0898-9fb1531de7",
     "expression": "ワホー",
     "reading": "",
     "types": [
@@ -44631,7 +45023,7 @@
     "raw_hash": "802140ef60d3301ffc5a5608974cae47e311741b8e0832b74c435787369e3cb0"
   },
   {
-    "id": "capsule-0891-af719d75da",
+    "id": "capsule-0899-af719d75da",
     "expression": "割れ・割れ物",
     "reading": "われ・われもの",
     "types": [
@@ -44679,7 +45071,7 @@
     "raw_hash": "6aa4bec89c63ce35fb5e66b29caa1bc3f2dc1456c9a780026c1f8b98022fc3b6"
   },
   {
-    "id": "capsule-0892-39c3a3d1cb",
+    "id": "capsule-0900-39c3a3d1cb",
     "expression": "ワンコ系",
     "reading": "わんこけい",
     "types": [
@@ -44727,7 +45119,7 @@
     "raw_hash": "da06356268ed951f9e040d202053f80af2b0a255f5ff04904a75b6d19a254728"
   },
   {
-    "id": "capsule-0893-8827eb051c",
+    "id": "capsule-0901-8827eb051c",
     "expression": "ワンチャンないで",
     "reading": "",
     "types": [
@@ -44775,7 +45167,7 @@
     "raw_hash": "e22e832e1ba927f6a08e83ff923eb778609cefd481aba9a55fe243eaaeff232f"
   },
   {
-    "id": "capsule-0894-b763ca5ec0",
+    "id": "capsule-0902-b763ca5ec0",
     "expression": "ヲチする・ヲチる",
     "reading": "",
     "types": [
@@ -44823,7 +45215,7 @@
     "raw_hash": "af1fd19fedf4404fb2f3453905efe14ebb9ca6d82d49aa37582c9379f441c008"
   },
   {
-    "id": "capsule-0895-6c8fb33810",
+    "id": "capsule-0903-6c8fb33810",
     "expression": "~ンゴ",
     "reading": "",
     "types": [
@@ -44871,7 +45263,7 @@
     "raw_hash": "fcc640b18378e62b55e8aa12d6ec9c0891e42db0d20dd716148e395510493c22"
   },
   {
-    "id": "capsule-0897-eec9311dbe",
+    "id": "capsule-0905-eec9311dbe",
     "expression": "100枚つけま",
     "reading": "ひゃくまいつけま",
     "types": [
@@ -44919,7 +45311,7 @@
     "raw_hash": "9152546f9073138b915b05de907b209223359c8c5605fa74bd92b7f60f350705"
   },
   {
-    "id": "capsule-0898-0afbd26f8f",
+    "id": "capsule-0906-0afbd26f8f",
     "expression": "19.2秒のチラ見せ",
     "reading": "じゅうきゅうてんにびょうのちらみせ",
     "types": [
@@ -44967,7 +45359,7 @@
     "raw_hash": "01e815b9340374e0b00e9f47fad094b93e67afc4b5a16c257896b55bbae14623"
   },
   {
-    "id": "capsule-0899-eb64a497b4",
+    "id": "capsule-0907-eb64a497b4",
     "expression": "3150",
     "reading": "さいこう",
     "types": [
@@ -45015,7 +45407,7 @@
     "raw_hash": "83c184caa58a9c27898ecff255351498cd70d8a0fd5ce11c18288c93809e0338"
   },
   {
-    "id": "capsule-0900-6989550e95",
+    "id": "capsule-0908-6989550e95",
     "expression": "24する",
     "reading": "つーふぉーする・つうほうする",
     "types": [
